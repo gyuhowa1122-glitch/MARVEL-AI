@@ -1,0 +1,295 @@
+[
+  {
+    "id": "fox-src-x1",
+    "content": "出典作品: X-Men (2000)（FOX版X-MEN映画シリーズ本編）。ミュータント差別と登録法案を背景に、ローグとウルヴァリンがX-MENに合流し、マグニートーの計画に立ち向かうシリーズ第1作。",
+    "related_works": [
+      "X-Men (2000)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men (2000)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men (2000)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。"
+  },
+  {
+    "id": "fox-src-x2",
+    "content": "出典作品: X2: X-Men United (2003)（FOX版X-MEN映画シリーズ本編）。ストライカー大佐のミュータント殲滅計画と学園襲撃を描く続編。",
+    "related_works": [
+      "X2: X-Men United (2003)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X2: X-Men United (2003)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X2: X-Men United (2003)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。"
+  },
+  {
+    "id": "fox-src-x3",
+    "content": "出典作品: X-Men: The Last Stand (2006)（FOX版X-MEN映画シリーズ本編）。ミュータント治療薬キュアの開発とフェニックス化するジーンを巡る旧三部作の完結編。",
+    "related_works": [
+      "X-Men: The Last Stand (2006)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men: The Last Stand (2006)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men: The Last Stand (2006)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "X-MEN：ファイナル ディシジョン",
+      "ラストスタンド"
+    ]
+  },
+  {
+    "id": "fox-src-origins",
+    "content": "出典作品: X-Men Origins: Wolverine (2009)（FOX版X-MEN映画シリーズ本編）。ローガンの過去とウェポンX計画、兄セイバートゥースとの因縁を描く前日譚。",
+    "related_works": [
+      "X-Men Origins: Wolverine (2009)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men Origins: Wolverine (2009)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men Origins: Wolverine (2009)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "ウルヴァリン：X-MEN ZERO",
+      "オリジンズ"
+    ]
+  },
+  {
+    "id": "fox-src-first",
+    "content": "出典作品: X-Men: First Class (2011)（FOX版X-MEN映画シリーズ本編）。1962年のキューバ危機を背景に、若きエグゼビアとマグニートーの出会いと決別を描く前日譚シリーズ第1作。",
+    "related_works": [
+      "X-Men: First Class (2011)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men: First Class (2011)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men: First Class (2011)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "X-MEN：ファースト・ジェネレーション",
+      "ファーストクラス"
+    ]
+  },
+  {
+    "id": "fox-src-wol",
+    "content": "出典作品: The Wolverine (2013)（FOX版X-MEN映画シリーズ本編）。日本を舞台に、再生能力を奪われかけたローガンが矢志田家とシルバーサムライを巡る争いに巻き込まれる。",
+    "related_works": [
+      "The Wolverine (2013)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "The Wolverine (2013)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "The Wolverine (2013)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "ウルヴァリン：SAMURAI"
+    ]
+  },
+  {
+    "id": "fox-src-dofp",
+    "content": "出典作品: X-Men: Days of Future Past (2014)（FOX版X-MEN映画シリーズ本編）。センチネルに支配された未来を変えるため、ローガンの意識が1973年の自分へ送られる。新旧キャストが共演する。",
+    "related_works": [
+      "X-Men: Days of Future Past (2014)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men: Days of Future Past (2014)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men: Days of Future Past (2014)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "X-MEN：フューチャー＆パスト",
+      "デイズ・オブ・フューチャー・パスト",
+      "DOFP"
+    ]
+  },
+  {
+    "id": "fox-src-dead",
+    "content": "出典作品: Deadpool (2016)（FOX版X-MEN映画シリーズ本編）。末期癌のウェイド・ウィルソンが非合法実験で再生能力を得てデッドプールとなる、R指定のメタコメディ。",
+    "related_works": [
+      "Deadpool (2016)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "Deadpool (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "Deadpool (2016)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。"
+  },
+  {
+    "id": "fox-src-apo",
+    "content": "出典作品: X-Men: Apocalypse (2016)（FOX版X-MEN映画シリーズ本編）。古代ミュータントのアポカリプスが復活し、若きX-MENが再結成されて立ち向かう。",
+    "related_works": [
+      "X-Men: Apocalypse (2016)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "X-Men: Apocalypse (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "X-Men: Apocalypse (2016)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "X-MEN：アポカリプス"
+    ]
+  },
+  {
+    "id": "fox-src-logan",
+    "content": "出典作品: Logan (2017)（FOX版X-MEN映画シリーズ本編）。衰えたローガンが少女ローラら子どもたちを守って戦う、シリーズの締めくくり的な作品。",
+    "related_works": [
+      "Logan (2017)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "Logan (2017)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "Logan (2017)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "LOGAN／ローガン"
+    ]
+  },
+  {
+    "id": "fox-src-dead2",
+    "content": "出典作品: Deadpool 2 (2018)（FOX版X-MEN映画シリーズ本編）。未来から来たケーブルが少年ラッセルを狙い、デッドプールがXフォースを結成して対抗する。",
+    "related_works": [
+      "Deadpool 2 (2018)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "Deadpool 2 (2018)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "Deadpool 2 (2018)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。"
+  },
+  {
+    "id": "fox-src-dark",
+    "content": "出典作品: Dark Phoenix (2019)（FOX版X-MEN映画シリーズ本編）。宇宙任務でフェニックスの力を受けたジーン・グレイの暴走を描く、FOX版X-MEN本編の最終作。",
+    "related_works": [
+      "Dark Phoenix (2019)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "Dark Phoenix (2019)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "Dark Phoenix (2019)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "X-MEN：ダーク・フェニックス",
+      "ダークフェニックス"
+    ]
+  },
+  {
+    "id": "fox-src-new",
+    "content": "出典作品: The New Mutants (2020)（FOX版X-MEN映画シリーズ本編）。若きミュータント5人が閉鎖施設で自らの恐怖と向き合うホラー寄りの作品。",
+    "related_works": [
+      "The New Mutants (2020)"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "The New Mutants (2020)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "The New Mutants (2020)",
+    "url": null,
+    "note": "URL未確認のため記載なし。作品本編を一次出典とする。",
+    "aliases": [
+      "ニュー・ミュータント",
+      "ニューミュータンツ"
+    ]
+  },
+  {
+    "id": "fox-unknown-nightcrawler-parentage",
+    "kind": "event",
+    "content": "ナイトクローラーとミスティークの親子関係はFOX映画本編では明言されていない。原作コミックではミスティークとアザゼルの息子で、ミスティークは母。ただしFOX映画本編では親子関係は明言されておらず示唆止まり（『アポカリプス』でミスティークが若いカートを救出する等）。映画版と原作は分けて考える。",
+    "related_works": [
+      "X2: X-Men United (2003)",
+      "X-Men: Apocalypse (2016)"
+    ],
+    "related_characters": [
+      "fox-char-nightcrawler",
+      "fox-char-mystique"
+    ],
+    "classification": "UNKNOWN",
+    "source": "X2: X-Men United (2003)",
+    "confidence": "low",
+    "updated_at": "2026-12-17",
+    "title": "ナイトクローラーとミスティークの親子関係（未明言）"
+  },
+  {
+    "id": "fox-unknown-cable-parentage",
+    "kind": "event",
+    "content": "ケーブルとサイクロップス／ジーンの親子関係はDeadpool 2本編では明言されていない。",
+    "related_works": [
+      "Deadpool 2 (2018)"
+    ],
+    "related_characters": [
+      "fox-char-cable"
+    ],
+    "classification": "UNKNOWN",
+    "source": "Deadpool 2 (2018)",
+    "confidence": "low",
+    "updated_at": "2026-12-17",
+    "title": "ケーブルの親子関係（未明言）"
+  },
+  {
+    "id": "fox-inference-timeline-split",
+    "kind": "event",
+    "content": "DOFPの歴史改変により、旧三部作・The Wolverineの出来事（ジーン/スコット/エグゼビアの死等）は新世界線では起きていないと解釈できる。Loganの位置づけは別未来として扱うのが安全。",
+    "related_works": [
+      "X-Men: Days of Future Past (2014)",
+      "Logan (2017)"
+    ],
+    "related_characters": [],
+    "classification": "INFERENCE",
+    "source": "X-Men: Days of Future Past (2014)",
+    "confidence": "medium",
+    "updated_at": "2026-12-17",
+    "title": "FOX X-MENタイムライン分岐の整理"
+  },
+  {
+    "id": "fox-external-series-scope",
+    "kind": "event",
+    "content": "FOX版シリーズは2000年X-Menから2020年The New Mutantsまで。MCUとは別世界であり、設定を混同しない。",
+    "related_works": [
+      "X-Men (2000)",
+      "The New Mutants (2020)"
+    ],
+    "related_characters": [],
+    "classification": "EXTERNAL",
+    "source": "FOX版X-MEN映画シリーズ公開情報",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "title": "FOX X-MENシリーズの範囲"
+  }
+]

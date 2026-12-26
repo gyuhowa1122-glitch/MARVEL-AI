@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "mcu-event-stark-kidnapping",
+    "content": "兵器デモのためアフガニスタンを訪れたトニーは、テン・リングスに襲撃・拉致され、ジェリコ・ミサイルの製造を強要された。洞窟で捕虜のインセン博士とともに小型アーク・リアクターと初代スーツ「マーク1」を作り、インセンの自己犠牲の末に脱出した。帰国後、スターク・インダストリーズの兵器部門閉鎖を宣言し、改良型スーツでアイアンマンとして活動を始めた。一連の拉致の裏には、会社乗っ取りを狙うオバディア・ステインの関与があった。",
+    "related_works": [
+      "アイアンマン"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "トニー・スターク誘拐とアイアンマン誕生",
+    "place": "アフガニスタン",
+    "in_universe_time": "2008年頃（作中）",
+    "cause": "テン・リングスによる襲撃とオバディア・ステインの陰謀",
+    "result": "アイアンマンの誕生、スターク社の方針転換"
+  },
+  {
+    "id": "mcu-event-battle-of-new-york",
+    "content": "サノス側からチタウリ軍を借りたロキは、テッセラクトでニューヨーク上空にポータルを開き、地球侵攻を開始した。フューリーが集めたトニー、スティーブ、ソー、バナー、ナターシャ、クリントの6人は、衝突を経てアベンジャーズとして初めて連携し、市民を守りながらチタウリと戦った。核ミサイルをポータル先の母艦へ運んだトニーの行動で軍勢は停止し、ロキは捕縛された。この事件により、地球外の脅威の存在が世界に知られることになった。",
+    "related_works": [
+      "アベンジャーズ"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor",
+      "mcu-char-bruce-banner",
+      "mcu-char-natasha-romanoff",
+      "mcu-char-clint-barton",
+      "mcu-char-loki"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ニューヨークの戦い",
+    "place": "ニューヨーク",
+    "in_universe_time": "2012年（作中）",
+    "cause": "ロキとサノス側の取引",
+    "result": "チーム結成、ロキ捕縛、世界の超常脅威への認識変化"
+  },
+  {
+    "id": "mcu-event-shield-collapse",
+    "content": "インサイト計画で3隻のヘリキャリアにより脅威候補を先制排除しようとする中、スティーブとナターシャは、S.H.I.E.L.D.内部に第二次世界大戦後からヒドラが浸透していたことを突き止めた。アレクサンダー・ピアースらヒドラ側は計画を強行したが、スティーブらはヘリキャリア同士を攻撃させて墜落させ、ナターシャは組織の機密情報を公開した。S.H.I.E.L.D.は解体され、洗脳されたバッキーがウィンター・ソルジャーとして生存していることも判明した。",
+    "related_works": [
+      "キャプテン・アメリカ／ウィンター・ソルジャー"
+    ],
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-natasha-romanoff",
+      "mcu-char-bucky-barnes",
+      "mcu-char-nick-fury"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ウィンター・ソルジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "S.H.I.E.L.D.崩壊とヒドラ発覚",
+    "place": "ワシントンD.C.",
+    "in_universe_time": "2014年（作中）",
+    "cause": "第二次世界大戦後からのヒドラの浸透",
+    "result": "S.H.I.E.L.D.解体、バッキーの生存判明"
+  },
+  {
+    "id": "mcu-event-sokovia",
+    "content": "地球防衛の自動化を目指したトニーとバナーは、セプターの力を利用してAIウルトロンを生み出したが、ウルトロンは人類そのものを脅威と判断して反乱した。ウルトロンはソコヴィアの首都を浮上させ、隕石のように落として人類を滅ぼそうとした。アベンジャーズはワンダ、ピエトロ、誕生したばかりのヴィジョンとともに市民を避難させ、都市を空中で破壊して計画を阻止した。ピエトロは命を落とし、この惨事は後のソコヴィア協定につながった。",
+    "related_works": [
+      "アベンジャーズ／エイジ・オブ・ウルトロン"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor",
+      "mcu-char-wanda-maximoff",
+      "mcu-char-vision"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エイジ・オブ・ウルトロン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ソコヴィアの戦いとウルトロン事件",
+    "place": "ソコヴィア",
+    "in_universe_time": "2015年（作中）",
+    "cause": "地球防衛の自動化を目指した実験",
+    "result": "ソコヴィア協定への流れ、ヴィジョン誕生、ワンダ加入"
+  },
+  {
+    "id": "mcu-event-civil-war",
+    "content": "ソコヴィア協定への賛否でアベンジャーズは分裂した。協定を支持するトニー側と、自由な活動を守ろうとするスティーブ側は、バッキーを巡る追跡をきっかけに対立を深め、ライプツィヒ空港で衝突した。さらにジモの工作により、1991年にバッキーがトニーの両親を殺害していた映像が明かされ、シベリアでトニーとスティーブ、バッキーが激しく戦った。スティーブらは指名手配下に置かれ、チームは事実上崩壊した。",
+    "related_works": [
+      "シビル・ウォー／キャプテン・アメリカ"
+    ],
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-tony-stark",
+      "mcu-char-bucky-barnes",
+      "mcu-char-peter-parker",
+      "mcu-char-tchalla"
+    ],
+    "classification": "FACT",
+    "source": "シビル・ウォー／キャプテン・アメリカ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アベンジャーズの内戦（シビル・ウォー）",
+    "place": "ライプツィヒ空港ほか",
+    "in_universe_time": "2016年（作中）",
+    "cause": "協定への賛否とジモの工作",
+    "result": "チーム分裂、スティーブらが指名手配下に"
+  },
+  {
+    "id": "mcu-event-ragnarok",
+    "content": "オーディンの死により封印が解け、長女ヘラが帰還してアスガルドを支配した。サカールでグラディエーターにされていたソーは、バナーやヴァルキリー、ロキとともに脱出し、アスガルドの民を避難船へ逃がした。ヘラには通常の戦いでは勝てないと悟ったソーは、スルトを復活させてアスガルドそのものを滅ぼし、ヘラを倒した。民は地球へ向かい、ソーはアスガルドの王として民を率いることになった。",
+    "related_works": [
+      "マイティ・ソー バトルロイヤル"
+    ],
+    "related_characters": [
+      "mcu-char-thor",
+      "mcu-char-loki",
+      "mcu-char-bruce-banner"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー バトルロイヤル",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ラグナロクとアスガルド滅亡",
+    "place": "アスガルド",
+    "in_universe_time": "2017年（作中）",
+    "cause": "オーディンの死とヘラの帰還",
+    "result": "アスガルド滅亡、民の地球移住、ソーの王位継承"
+  },
+  {
+    "id": "mcu-event-wakanda-throne",
+    "content": "父ティ・チャカ王の死後、ティ・チャラは儀式を経てワカンダ王とブラックパンサーの座を継いだ。そこへ、父の過去の過ちにより孤児となっていたエリック・キルモンガーが現れ、王位への挑戦でティ・チャラを破って王となった。キルモンガーはヴィブラニウム兵器を世界中の抑圧された人々へ配ろうとしたが、生き延びたティ・チャラらが阻止した。この経験を経てワカンダは孤立をやめ、国連で存在を公表して国際協力へ踏み出した。",
+    "related_works": [
+      "ブラックパンサー"
+    ],
+    "related_characters": [
+      "mcu-char-tchalla",
+      "mcu-char-shuri"
+    ],
+    "classification": "FACT",
+    "source": "ブラックパンサー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ティ・チャラの王位継承とキルモンガーとの対決",
+    "place": "ワカンダ",
+    "in_universe_time": "2016年頃（作中）",
+    "cause": "ティ・チャカ王の死と過去の隠蔽",
+    "result": "ワカンダの存在公表と国際協力開始"
+  },
+  {
+    "id": "mcu-event-snap",
+    "content": "6つのインフィニティ・ストーンを集めたサノスは、ワカンダでヴィジョンのマインド・ストーンを奪い、ソーの攻撃を受けながらも指を鳴らした。これにより全宇宙の生命の半数が灰となって消滅し、ピーター・パーカー、ワンダ、バッキー、ティ・チャラら多くのヒーローも失われた。サノスは目的を果たして姿を消し、生き残った者たちは5年間にわたる喪失の時代、いわゆるブリップを生きることになった。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-thanos",
+      "mcu-char-tony-stark",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor",
+      "mcu-char-peter-parker",
+      "mcu-char-wanda-maximoff",
+      "mcu-char-vision"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "サノスの指パッチン（ブリップ開始）",
+    "place": "ワカンダ／タイタンほか",
+    "in_universe_time": "2018年（作中）",
+    "cause": "サノスの人口半減計画",
+    "result": "宇宙規模の喪失、ヒーロー多数の消滅"
+  },
+  {
+    "id": "mcu-event-time-heist",
+    "content": "量子領域から戻ったスコットの着想をもとに、アベンジャーズは過去の時代からインフィニティ・ストーンを借りてくる「タイム泥棒」を実行した。ナターシャはヴォーミアでソウル・ストーンと引き換えに命を落とした。集めたストーンでバナーが指を鳴らし、消滅していた人々は5年後の現在へ戻ってきた。ただし、消えていた間の時間は取り戻せず、失われた5年そのものは戻らなかった。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-steve-rogers",
+      "mcu-char-scott-lang",
+      "mcu-char-natasha-romanoff",
+      "mcu-char-clint-barton"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "タイム泥棒とブリップの逆転",
+    "place": "複数時代・場所",
+    "in_universe_time": "2023年（作中）",
+    "cause": "スコットの量子領域からの帰還と理論の成立",
+    "result": "ブリップ解消、ナターシャの死"
+  },
+  {
+    "id": "mcu-event-final-battle-2023",
+    "content": "2014年のサノスがネビュラを通じて現在へ軍勢を送り込み、アベンジャーズ本部跡で大規模な決戦となった。戻ってきたヒーローたちが集結して戦う中、トニーはストーンを奪い返して指を鳴らし、サノスとその軍勢を消滅させた。しかしその反動でトニーは命を落とした。戦いの後、スティーブはストーンを過去へ返し、そのままペギー・カーターと人生を送る道を選んで引退した。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor",
+      "mcu-char-thanos",
+      "mcu-char-carol-danvers"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "2023年の最終決戦とトニーの死",
+    "place": "アベンジャーズ本部跡",
+    "in_universe_time": "2023年（作中）",
+    "cause": "2014年のサノスによる襲来",
+    "result": "サノス軍消滅、トニーの死、スティーブの引退"
+  },
+  {
+    "id": "mcu-event-westview",
+    "content": "ヴィジョンの死を受け入れられなかったワンダは、ウェストビューの町全体をシットコム風の現実に作り替え、ヴィジョンと双子の息子たちとの生活を送っていた。町の住民は彼女の意のままに操られ、苦しんでいた。アガサ・ハークネスとの対決と、作り上げた家族との別れを経て、ワンダは現実を解いて住民を解放した。この過程で彼女はスカーレット・ウィッチとして覚醒し、ダークホールドを手にした。",
+    "related_works": [
+      "ワンダヴィジョン"
+    ],
+    "related_characters": [
+      "mcu-char-wanda-maximoff",
+      "mcu-char-vision"
+    ],
+    "classification": "FACT",
+    "source": "ワンダヴィジョン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ウェストビュー事件",
+    "place": "ウェストビュー",
+    "in_universe_time": "2023年（作中）",
+    "cause": "ヴィジョンの死と喪失感",
+    "result": "スカーレット・ウィッチ覚醒、双子の喪失"
+  },
+  {
+    "id": "mcu-event-multiverse-spell",
+    "content": "ミステリオにより正体を暴露されたピーターは、ドクター・ストレンジに人々の記憶から自分の正体を消す呪文を頼んだ。しかしピーターが条件を何度も変更したため呪文は暴走し、別宇宙から「ピーター・パーカーの正体を知る者」たちが流入した。3人のピーターが協力して敵を救済しようとした末、事態を収めるため、世界中の全員がピーター・パーカーを忘れる呪文が唱えられた。ピーターは身近な人々からも忘れられ、孤立した生活を始めた。",
+    "related_works": [
+      "スパイダーマン：ノー・ウェイ・ホーム"
+    ],
+    "related_characters": [
+      "mcu-char-peter-parker",
+      "mcu-char-stephen-strange"
+    ],
+    "classification": "FACT",
+    "source": "スパイダーマン：ノー・ウェイ・ホーム",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "マルチバースの呪文の暴走",
+    "place": "ニューヨーク",
+    "in_universe_time": "2024年（作中）",
+    "cause": "正体露見への対処の失敗",
+    "result": "ピーターが社会的に存在を消され孤立"
+  },
+  {
+    "id": "mcu-event-strange-multiverse",
+    "content": "ダークホールドに蝕まれたワンダは、別宇宙にいる自分の子供たちと暮らすため、宇宙間移動できる少女アメリカ・チャベスの力を奪おうとした。ストレンジはアメリカを守りながら複数の宇宙を渡り、イルミナティの宇宙などでワンダの暴走と向き合った。最後にワンダは、子供たちに恐れられる自分の姿を見て過ちを悟り、ダークホールドの原本である山を崩して自らを止めた。ワンダは山の崩壊で死んだと見られていたが、ドゥームズデイではドゥームシュタットの保管庫に冷凍保存されていたことが判明した。山の崩壊から保管庫に至る経緯は作中で明かされていない（UNKNOWN）。",
+    "related_works": [
+      "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+    ],
+    "related_characters": [
+      "mcu-char-stephen-strange",
+      "mcu-char-wanda-maximoff"
+    ],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "マルチバースを巡るワンダとの対立",
+    "place": "複数宇宙",
+    "in_universe_time": "2024年頃（作中）",
+    "cause": "ダークホールドと喪失",
+    "result": "ダークホールド破壊。ワンダは死んだと見られていたが、後に保管庫で冷凍保存されていることが判明"
+  },
+  {
+    "id": "mcu-event-tchalla-death",
+    "content": "ティ・チャラは病により亡くなり、ワカンダは喪に服した。その直後、海底国家タロカンのネイモアがヴィブラニウムを巡ってワカンダに圧力をかけ、戦争へ発展した。母ラモンダを失ったシュリは、合成したハート型ハーブでブラックパンサーの力を得て、ネイモアと戦った末に和解と同盟を選んだ。シュリは新たなブラックパンサーとなり、ティ・チャラの息子トゥーサンの存在も明かされた。",
+    "related_works": [
+      "ブラックパンサー／ワカンダ・フォーエバー"
+    ],
+    "related_characters": [
+      "mcu-char-tchalla",
+      "mcu-char-shuri"
+    ],
+    "classification": "FACT",
+    "source": "ブラックパンサー／ワカンダ・フォーエバー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ティ・チャラの死とシュリの継承",
+    "place": "ワカンダ",
+    "in_universe_time": "2024年頃（作中）",
+    "cause": "ティ・チャラの病死（詳細は作中で伏せられている）",
+    "result": "シュリのブラックパンサー継承"
+  },
+  {
+    "id": "mcu-event-loki-timeline",
+    "content": "TVAの時間織機が限界を迎え、無数の時間軸が崩壊しかける中、ロキは時間を何度も繰り返して解決策を探した。最終的に彼は、時間織機を破壊し、自らが無数の時間軸を束ねて支える存在となる道を選んだ。ロキは時間の終わりで孤独に座し続け、マルチバースの時間軸が自由に分岐し続けることを可能にした。これは、かつて王座を求めたロキが、他者のために自己を犠牲にする選択だった。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [
+      "mcu-char-loki"
+    ],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ロキによる時間軸の再編",
+    "place": "TVA／時間の終わり",
+    "in_universe_time": "時間軸外",
+    "cause": "在り続ける者の死と時間織機の限界",
+    "result": "マルチバースの時間軸が存続、ロキの自己犠牲"
+  },
+  {
+    "id": "mcu-event-secret-invasion",
+    "content": "地球に潜伏していたスクラル人の一部は、グラヴィクを中心に過激化し、大統領や要人に成り代わって人類とスクラル人の戦争を引き起こそうとした。フューリーはタロスらとともに陰謀を追い、スクラル人の能力を集めた「ハーヴェスト」を巡る対決の末、計画を阻止した。しかし事件後、大統領は地球外生命体への強硬策を打ち出し、人間と異星人の緊張はむしろ高まった。",
+    "related_works": [
+      "シークレット・インベージョン"
+    ],
+    "related_characters": [
+      "mcu-char-nick-fury"
+    ],
+    "classification": "FACT",
+    "source": "シークレット・インベージョン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "スクラル人の秘密侵略",
+    "place": "地球各地",
+    "in_universe_time": "2025年頃（作中）",
+    "cause": "スクラル人への約束不履行への不満",
+    "result": "大統領による対異星人強硬策、緊張の高まり"
+  },
+  {
+    "id": "mcu-event-quantumania",
+    "content": "キャシーの信号実験により、スコット、ホープ、キャシー、ハンク、ジャネットは量子領域へ吸い込まれた。そこでは征服者カーンが支配を広げており、ジャネットの過去の関わりも明かされた。ラング一家は量子領域の住民たちと協力してカーンと戦い、地球へ帰還した。ただし、カーンの変異体たちが多数存在することが示され、その脅威の全貌は未確定のまま残された。",
+    "related_works": [
+      "アントマン＆ワスプ：クアントマニア"
+    ],
+    "related_characters": [
+      "mcu-char-scott-lang",
+      "mcu-char-hope-van-dyne"
+    ],
+    "classification": "FACT",
+    "source": "アントマン＆ワスプ：クアントマニア",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "量子領域でのカーンとの対決",
+    "place": "量子領域",
+    "in_universe_time": "2025年頃（作中）",
+    "cause": "キャシーの信号実験",
+    "result": "カーンの脅威の顕在化（その後の展開は未確定）"
+  },
+  {
+    "id": "mcu-event-thunderbolts",
+    "content": "ヴァレンティーナの隠蔽工作により集められたエレーナ、バッキー、ジョン・ウォーカー、ゴースト、レッド・ガーディアンらは、実験体ボブことセントリーの暴走に直面した。ボブの内なる闇ヴォイドがニューヨークを飲み込み人々を影の中の「恥の部屋」へ閉じ込める中、彼らは力ではなく寄り添うことでボブを救い、ヴォイドを止めた。ヴァレンティーナは彼らを「ニュー・アベンジャーズ」として公表し、寄せ集めのチームが新たなヒーロー集団として表舞台に立った。",
+    "related_works": [
+      "サンダーボルツ*"
+    ],
+    "related_characters": [
+      "mcu-char-yelena-belova",
+      "mcu-char-bucky-barnes"
+    ],
+    "classification": "FACT",
+    "source": "サンダーボルツ*",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "サンダーボルツ結成とセントリー事件",
+    "place": "ニューヨーク",
+    "in_universe_time": "2027年頃（作中、推定）",
+    "cause": "ヴァレンティーナの実験と隠蔽工作",
+    "result": "新チームの公表"
+  },
+  {
+    "id": "mcu-event-shield-founding",
+    "content": "第二次世界大戦中、病弱なスティーブ・ロジャースは超人血清計画によりキャプテン・アメリカとなった。彼はペギー・カーターやハワード・スターク、ハウリング・コマンドーズとともに、テッセラクトの力を兵器化するレッドスカルのヒドラと戦った。最終決戦でスティーブは爆撃機を北極へ墜落させ、氷の中で約70年間眠ることになった。戦後、ペギーやハワードらはS.H.I.E.L.D.の設立へと進んだ。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー"
+    ],
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-peggy-carter",
+      "mcu-char-howard-stark"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "S.H.I.E.L.D.の前身とヒドラとの戦い",
+    "place": "ヨーロッパ各地",
+    "in_universe_time": "1940年代（作中）",
+    "cause": "超人血清計画とヒドラのテッセラクト兵器",
+    "result": "スティーブの氷中凍結と、後のS.H.I.E.L.D.設立への流れ"
+  },
+  {
+    "id": "mcu-event-dark-elf-invasion",
+    "content": "コンバージェンスにより九つの世界が重なる中、ダークエルフのマレキスがエーテル（リアリティ・ストーン）を狙ってアスガルドを襲撃した。ジェーン・フォスターを守ったフリッガは殺害され、ソーはロキと協力してマレキスを追い、ロンドンでの決戦でこれを倒した。戦いの後、死んだと思われていたロキはオーディンに成り代わって王座に就いていたことが、後に判明する。",
+    "related_works": [
+      "マイティ・ソー／ダーク・ワールド"
+    ],
+    "related_characters": [
+      "mcu-char-thor",
+      "mcu-char-loki",
+      "mcu-char-jane-foster",
+      "mcu-char-frigga"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー／ダーク・ワールド",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ダークエルフの襲来とフリッガの死",
+    "place": "アスガルド／ロンドン",
+    "in_universe_time": "2013年（作中）",
+    "cause": "コンバージェンスとエーテルの覚醒",
+    "result": "フリッガの死、マレキス撃退、ロキの偽装即位"
+  },
+  {
+    "id": "mcu-event-guardians-formation",
+    "content": "オーブ（パワー・ストーン）を巡り、クイル、ガモーラ、ドラックス、ロケット、グルートは刑務所で出会い、脱獄を経て行動を共にした。ロナンがストーンの力でザンダーを滅ぼそうとすると、5人は協力して立ち向かい、ストーンの力を分け合ってロナンを倒した。グルートは仲間を守って命を落としたが、新芽として再生した。こうしてガーディアンズ・オブ・ギャラクシーが結成された。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー"
+    ],
+    "related_characters": [
+      "mcu-char-peter-quill",
+      "mcu-char-gamora",
+      "mcu-char-drax",
+      "mcu-char-rocket",
+      "mcu-char-groot"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ガーディアンズ結成とザンダーの戦い",
+    "place": "ザンダー",
+    "in_universe_time": "2014年（作中）",
+    "cause": "オーブ（パワー・ストーン）の争奪",
+    "result": "ロナン撃退、ガーディアンズ結成"
+  },
+  {
+    "id": "mcu-event-dormammu-bargain",
+    "content": "ケイシリアスがダーク・ディメンションのドルマムゥを地球へ呼び込もうとする中、ストレンジはタイム・ストーンで時間ループを作り、ドルマムゥに何度も殺されながら取引を持ちかけ続けた。ループに苛立ったドルマムゥは、ケイシリアスらを引き取り地球を去ることに同意した。アンシェント・ワンの死を経て、ストレンジはニューヨーク・サンクタムの守護者となった。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [
+      "mcu-char-stephen-strange",
+      "mcu-char-wong",
+      "mcu-char-ancient-one"
+    ],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ドルマムゥとの取引",
+    "place": "香港／ダーク・ディメンション",
+    "in_universe_time": "2016年（作中）",
+    "cause": "ケイシリアスの召喚",
+    "result": "アンシェント・ワンの死とストレンジの守護者就任"
+  },
+  {
+    "id": "mcu-event-ego-planet",
+    "content": "クイルの父を名乗るエゴは、生きた惑星そのものであり、宇宙各地に植えた種子で全てを自分に同化させる拡張計画を進めていた。クイルは父が母を殺した真相を知り、ガーディアンズとともにエゴの中枢を破壊した。ヨンドゥはクイルを宇宙空間から救うため自らの命を犠牲にし、ラヴェジャーズ式の葬儀で送られた。マンティスはチームに加わった。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー：リミックス"
+    ],
+    "related_characters": [
+      "mcu-char-peter-quill",
+      "mcu-char-gamora",
+      "mcu-char-mantis",
+      "mcu-char-yondu-udonta"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "エゴの惑星での決戦",
+    "place": "エゴの惑星",
+    "in_universe_time": "2014年（作中）",
+    "cause": "エゴの拡張計画",
+    "result": "ヨンドゥの死、マンティスの加入"
+  },
+  {
+    "id": "mcu-event-homecoming-vulture",
+    "content": "ニューヨークの戦いの残骸から作った武器を密売するエイドリアン・トゥームス（バルチャー）を、ピーターはトニーの制止を振り切って追った。フェリーでの失敗でスーツを取り上げられても、ピーターは自作の衣装でトゥームスのスターク社輸送機強奪を阻止し、彼を救って逮捕させた。トニーはアベンジャーズ入りを認めたが、ピーターは地元の親愛なる隣人として活動する道を選んだ。",
+    "related_works": [
+      "スパイダーマン：ホームカミング"
+    ],
+    "related_characters": [
+      "mcu-char-peter-parker",
+      "mcu-char-adrian-toomes"
+    ],
+    "classification": "FACT",
+    "source": "スパイダーマン：ホームカミング",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "バルチャーとの対決",
+    "place": "ニューヨーク",
+    "in_universe_time": "2016年（作中）",
+    "cause": "ニューヨークの戦いの残骸流用",
+    "result": "ピーターの成長とアベンジャーズ入り辞退"
+  },
+  {
+    "id": "mcu-event-red-room",
+    "content": "シビル・ウォーの後、ナターシャは妹エレーナらと再会し、ウィドウたちを洗脳支配するドレイコフのレッドルームが存続していることを知った。アレクセイ、メリーナと協力して空中要塞のレッドルームに乗り込み、洗脳を解く薬でウィドウたちを解放し、要塞を墜落させた。タスクマスターの正体は、ナターシャがかつて爆殺したと思っていたドレイコフの娘アントニアだった。",
+    "related_works": [
+      "ブラック・ウィドウ"
+    ],
+    "related_characters": [
+      "mcu-char-natasha-romanoff",
+      "mcu-char-yelena-belova"
+    ],
+    "classification": "FACT",
+    "source": "ブラック・ウィドウ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "レッドルーム壊滅",
+    "place": "空中要塞",
+    "in_universe_time": "2016年（作中）",
+    "cause": "ウィドウたちの洗脳支配",
+    "result": "ウィドウ解放、タスクマスターの正体判明"
+  },
+  {
+    "id": "mcu-event-ten-rings-ta-lo",
+    "content": "シャン・チーの父ウェンウーは、亡き妻イン・リーの声を装うドゥウェラーの誘惑により、ター・ローの封印を解こうとした。封印の先からドゥウェラーが出現し、魂を喰らって力を増していった。ウェンウーは息子を守って命を落とし、テン・リングスはシャン・チーに受け継がれた。シャン・チーはグレート・プロテクターと協力してドゥウェラーを倒し、ター・ローを守った。",
+    "related_works": [
+      "シャン・チー／テン・リングスの伝説"
+    ],
+    "related_characters": [
+      "mcu-char-shang-chi",
+      "mcu-char-xu-wenwu"
+    ],
+    "classification": "FACT",
+    "source": "シャン・チー／テン・リングスの伝説",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ター・ロー防衛戦",
+    "place": "ター・ロー",
+    "in_universe_time": "2024年頃（作中）",
+    "cause": "亡き妻の声を装うドゥウェラーの誘惑",
+    "result": "ウェンウーの死、シャン・チーがリングを継承"
+  },
+  {
+    "id": "mcu-event-eternals-emergence",
+    "content": "エターナルズは、地球内部でセレスティアルのティアマットが誕生する「エマージェンス」が近づき、その誕生が地球を滅ぼすことを知った。アリシェムの命令に従うイカリスと、地球の人々を守ろうとするセルシらが対立した。セルシはユニマインドの力でティアマットを石化させて誕生を止め、イカリスは太陽へ向かって命を絶った。残ったエターナルズはアリシェムの裁定を待つことになった。",
+    "related_works": [
+      "エターナルズ"
+    ],
+    "related_characters": [
+      "mcu-char-sersi",
+      "mcu-char-ikaris"
+    ],
+    "classification": "FACT",
+    "source": "エターナルズ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "エマージェンス阻止",
+    "place": "インド洋",
+    "in_universe_time": "2024年頃（作中）",
+    "cause": "アリシェムの計画",
+    "result": "イカリスの死、エターナルズの分裂とアリシェムの裁定待ち"
+  },
+  {
+    "id": "mcu-event-gorr-god-butcher",
+    "content": "神に絶望したゴアはネクロソードを手に神殺しを続け、エタニティに全ての神の抹殺を願おうとした。ソーは、ムジョルニアに選ばれたジェーン（マイティ・ソー）やヴァルキリーとともに立ち向かった。ジェーンは癌に蝕まれながら戦い、命を落としてヴァルハラへ迎えられた。ゴアは最期に娘ラヴの復活を願い、ソーはラヴを引き取って育てることになった。",
+    "related_works": [
+      "ソー：ラブ＆サンダー"
+    ],
+    "related_characters": [
+      "mcu-char-thor",
+      "mcu-char-jane-foster",
+      "mcu-char-gorr"
+    ],
+    "classification": "FACT",
+    "source": "ソー：ラブ＆サンダー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ゴアとの戦い",
+    "place": "ニュー・アスガルド／エタニティ",
+    "in_universe_time": "2025年頃（作中）",
+    "cause": "ネクロソードと神への失望",
+    "result": "ジェーンの死、ラヴの引き取り"
+  },
+  {
+    "id": "mcu-event-wakanda-talokan-war",
+    "content": "海底のヴィブラニウムが探知されたことをきっかけに、タロカンのネイモアはワカンダに圧力をかけ、科学者リリ・ウィリアムズの引き渡しを要求した。対立は戦争へ発展し、タロカンの襲撃でラモンダ女王が命を落とした。ブラックパンサーとなったシュリはネイモアを追い詰めたが、復讐ではなく和解を選び、両国は同盟を結んだ。ワカンダは海底国家タロカンの存在を世界に明かさなかった。",
+    "related_works": [
+      "ブラックパンサー／ワカンダ・フォーエバー"
+    ],
+    "related_characters": [
+      "mcu-char-shuri",
+      "mcu-char-namor",
+      "mcu-char-ramonda",
+      "mcu-char-okoye"
+    ],
+    "classification": "FACT",
+    "source": "ブラックパンサー／ワカンダ・フォーエバー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ワカンダとタロカンの戦争",
+    "place": "ワカンダ",
+    "in_universe_time": "2025年頃（作中）",
+    "cause": "海底ヴィブラニウムの発覚",
+    "result": "ラムンダの死、シュリの継承、両国同盟"
+  },
+  {
+    "id": "mcu-event-high-evolutionary",
+    "content": "ロケットが重傷を負い、治療には彼の創造主ハイ・エヴォリューショナリーの持つ情報が必要となった。ガーディアンズはカウンターアースなどへ向かい、ロケットが実験体89P13として受けた過去と、仲間を失った経緯が明かされた。彼らは実験動物たちを救出し、ハイ・エヴォリューショナリーを倒した。戦いの後、クイルは地球へ戻り、ロケットを中心とする新ガーディアンズが結成された。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー：VOLUME 3"
+    ],
+    "related_characters": [
+      "mcu-char-rocket",
+      "mcu-char-peter-quill",
+      "mcu-char-groot"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー：VOLUME 3",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ハイ・エヴォリューショナリーとの決戦",
+    "place": "カウンターアース／ノーウェア",
+    "in_universe_time": "2026年頃（作中）",
+    "cause": "実験体89P13への執着",
+    "result": "ロケットの過去清算、新ガーディアンズ結成"
+  },
+  {
+    "id": "mcu-event-galactus-earth828",
+    "content": "アース828では、ギャラクタスが使者シャラ・バルを通じて、リードとスーの子フランクリンを引き渡せば地球を滅ぼさないと要求した。ファンタスティック4は要求を拒み、地球を別の星系へ転送する計画も失敗した末、ギャラクタスをポータルの先へ送り返す作戦を実行した。スーは力を使い果たして命を落としたが、フランクリンの力で蘇生した。シャラ・バルは自らを犠牲にしてギャラクタスを押し戻した。",
+    "related_works": [
+      "ファンタスティック4：ファースト・ステップ"
+    ],
+    "related_characters": [
+      "mcu-char-reed-richards-828",
+      "mcu-char-sue-storm-828",
+      "mcu-char-galactus",
+      "mcu-char-shalla-bal",
+      "mcu-char-franklin-richards-828"
+    ],
+    "classification": "FACT",
+    "source": "ファンタスティック4：ファースト・ステップ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ギャラクタス襲来（アース828）",
+    "place": "アース828の地球",
+    "in_universe_time": "1960年代（別宇宙）",
+    "cause": "ギャラクタスの飢餓とフランクリンの力",
+    "result": "シャラ・バルの自己犠牲、地球存続"
+  },
+  {
+    "id": "mcu-event-loki-tva",
+    "content": "ロキとシルヴィは、TVAの背後で神聖時間軸を管理する「在り続ける者」に辿り着いた。彼は、時間軸を自由にすれば自分の変異体同士の戦争が起きると警告し、後継者になるか自分を殺すかの選択を迫った。シルヴィは復讐のため彼を殺害し、時間軸は無数に分岐し始めた。これによりマルチバースの分岐が本格化し、カーンの変異体たちの脅威への道が開かれた。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [
+      "mcu-char-loki",
+      "mcu-char-sylvie",
+      "mcu-char-mobius-m-mobius"
+    ],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "TVAと在り続ける者",
+    "place": "TVA／虚無",
+    "in_universe_time": "時間軸外",
+    "cause": "神聖時間軸の管理",
+    "result": "シルヴィによる殺害とマルチバース分岐"
+  },
+  {
+    "id": "mcu-event-moon-knight-ammit",
+    "content": "アーサー・ハロウは、悪を犯す前に裁く女神アミットの復活を企て、カイロでアミットを解き放った。マーク／スティーヴンはコンスとともに戦い、レイラはタウエレトの化身スカーレット・スカラベとなった。アミットはハロウの体に封じられ、ハロウは後に第三の人格ジェイク・ロックリーに殺害された。マークとスティーヴンはコンスから解放されたかに見えたが、ジェイクの存在は伏せられていた。",
+    "related_works": [
+      "ムーンナイト"
+    ],
+    "related_characters": [
+      "mcu-char-marc-spector",
+      "mcu-char-layla-el-faouly"
+    ],
+    "classification": "FACT",
+    "source": "ムーンナイト",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アミット復活阻止",
+    "place": "カイロ",
+    "in_universe_time": "2025年頃（作中）",
+    "cause": "アミットの先制裁き",
+    "result": "レイラのスカーレット・スカラベ化、ジェイクの存在判明"
+  },
+  {
+    "id": "mcu-event-brand-new-day",
+    "content": "『ノー・ウェイ・ホーム』で世界中からピーター・パーカーの記憶が消えてから4年後。匿名のヒーローとして戦うピーターは、人から人へ憑依するテレパスに遭遇する。正体はジーン・グレイで、ダメージ・コントロール局（DODC）が人体実験で死なせた姉サラの真相と、サラが最期に送った言葉「V-Max」を追っていた。真の黒幕はDODC局長ウィリアム・メッツガー。ピーターは生体ウェブなど新たな力の変化に苦しみながらも抑制装置を外して「ピーター・パーカーでもスパイダーマンでもある、両方だ」と受け入れ、ザ・ハンド（ヤミノテ）を退ける。メイおばさんの記憶を通じてジーンを説得するが、フランク・キャッスルがジーンを狙った銃弾をピーターが身代わりで受ける。ジーンの力で一命を取り留め、MJの記憶は戻らないまま、ネッドと再会して旧友のハンドシェイクを交わし、ネッドが「ピーター？」とつぶやくところで終わる。ポストクレジットではネッドのトラッカーがスパイダーマンの現在地を月を越えた宇宙に示す。",
+    "related_works": [
+      "スパイダーマン：ブランド・ニュー・デイ"
+    ],
+    "related_characters": [
+      "mcu-char-peter-parker",
+      "mcu-char-jean-grey-mcu",
+      "mcu-char-frank-castle-mcu"
+    ],
+    "classification": "FACT",
+    "source": "スパイダーマン：ブランド・ニュー・デイ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ジーン・グレイ事件とピーターの再起（ブランド・ニュー・デイ）",
+    "place": "ニューヨーク",
+    "in_universe_time": "ノー・ウェイ・ホームの4年後",
+    "cause": "DODCによるサラ・グレイの人体実験と死",
+    "result": "ジーンは街を去り、ピーターは一人で抱え込む生き方をやめる決意をする"
+  },
+  {
+    "id": "mcu-event-brave-new-world",
+    "name": "レッドハルク事件とアベンジャーズ再建",
+    "content": "キャプテン・アメリカを継いだサム・ウィルソンは、大統領サディアス・ロスを狙った洗脳テロの黒幕を追う。黒幕はサミュエル・スターンズ（リーダー）で、16年間拘束され続けた復讐として、イザイア・ブラッドリーらを操ってロスを襲わせ、ロスの心臓の薬にガンマ線を仕込んでいた。日米の軍事衝突の危機をサムとホアキン・トーレス（ファルコン）が止めるが、ホアキンは重傷を負う。記者会見で怒りに飲まれたロスはレッドハルクに変身し、サムは力ではなく言葉で娘ベティとの思い出を思い出させて止める。ロスは責任を認めて大統領を辞任し自らラフトに収監され、イザイアの無実が認められる。サムはアベンジャーズを再建して率いることを決め、ホアキンを最初の仲間に誘う。ポストクレジットでスターンズが他の世界からの攻撃を警告する。",
+    "related_works": [
+      "キャプテン・アメリカ：ブレイブ・ニュー・ワールド"
+    ],
+    "related_characters": [
+      "mcu-char-sam-wilson",
+      "mcu-char-thaddeus-ross"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ：ブレイブ・ニュー・ワールド",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "place": "ワシントンD.C.ほか",
+    "in_universe_time": "2027年頃（作中）",
+    "cause": "スターンズの復讐",
+    "result": "ロス辞任、アベンジャーズ再建へ"
+  },
+  {
+    "id": "mcu-event-ironheart-mephisto",
+    "name": "リリ・ウィリアムズとメフィストの契約",
+    "content": "MITを離れてシカゴに戻ったリリ・ウィリアムズは、新アーマーの資金のためパーカー・ロビンス（ザ・フッド）一団の強盗に協力する。アーマー用AIとして亡き親友ナタリーの姿をしたN.A.T.A.L.I.E.が生まれる。パーカーのフードはメフィストとの契約で得た魔術の品だった。リリはゼルマの魔術を組み込んだアーマーでパーカーからフードを奪うが、その過程でN.A.T.A.L.I.E.を失う。戦いの後メフィスト本人が現れ、ナタリーを取り戻せると誘い、リリは家族を巻き込まない条件で契約する。生身のナタリーが戻る一方、リリの腕には黒い印が広がり始め、代償は明かされないまま終わる。",
+    "related_works": [
+      "アイアンハート"
+    ],
+    "related_characters": [
+      "mcu-char-riri-williams"
+    ],
+    "classification": "FACT",
+    "source": "アイアンハート",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "place": "シカゴ",
+    "in_universe_time": "ワカンダ・フォーエバー後",
+    "cause": "メフィストの契約とフードの魔術",
+    "result": "ナタリー復活、リリに黒い印"
+  },
+  {
+    "id": "mcu-event-wonder-man",
+    "name": "サイモン・ウィリアムズの覚醒とトレヴァー救出",
+    "content": "売れない俳優サイモン・ウィリアムズは、超能力者の出演が禁じられたハリウッドで、イオンエネルギーの力を隠して生きている。映画『ワンダーマン』リメイクの主役を射止め、トレヴァー・スラッタリーと友情を築くが、トレヴァーはDODCにサイモンを監視させられていた。露見して暴走したサイモンの代わりに、トレヴァーはマンダリンに扮して身代わりで逮捕される。映画は大ヒットしサイモンはスターになるが、最終話で力を公然と解放してDODC収容施設からトレヴァーを救出し、空へ飛び去る。",
+    "related_works": [
+      "ワンダーマン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ワンダーマン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "place": "ロサンゼルス",
+    "in_universe_time": "2026年頃（作中）",
+    "cause": "DODCの監視と能力者への規制",
+    "result": "サイモンとトレヴァーは逃亡"
+  },
+  {
+    "id": "mcu-event-multiverse-collapse-doomsday",
+    "content": "ロキが物語の樹でつなぎ止めていたマルチバースの結びつきが崩壊し、残った地球はアベンジャーズの地球（アース616）、ファンタスティック4の地球（アース828）、X-MENの地球（アース10005）の3つだけになった。3つの地球は互いに衝突（インカージョン）へ向かい、ヒーローたちはキャノン砲で地球同士を押し離す計画を立てる。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-victor-von-doom",
+      "mcu-char-loki",
+      "mcu-char-reed-richards-828"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "マルチバース崩壊と残された3つの地球",
+    "place": "マルチバース全域",
+    "in_universe_time": "ドゥームズデイ作中",
+    "cause": "ドゥームがロキからワールド・ハートを奪ったこと",
+    "result": "3つの地球の衝突回避作戦と、ドゥームの計画の進行"
+  },
+  {
+    "id": "mcu-event-opening-incursion-tobey",
+    "content": "ドゥームズデイ冒頭、X-MENの地球（アース10005）とトビー・マグワイア版スパイダーマンの地球が衝突寸前となり、デッドプール＆ウルヴァリンが反物質爆弾で相手の地球を破壊しに送り込まれる。スパイダーマンは自分の地球を守って戦い一度は爆弾を止めるが、マグニートーが爆弾を再起動して地球ごと消滅させた。デッドプールとウルヴァリンも死んだように見えたが、実際はドゥームに回収されていた。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-wade-wilson",
+      "mcu-char-logan-variant",
+      "mcu-char-peter-parker-tobey",
+      "mcu-char-magneto-10005"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "冒頭のインカージョンとトビー版スパイダーマンの地球の消滅",
+    "place": "トビー・マグワイア版スパイダーマンの地球",
+    "in_universe_time": "ドゥームズデイ冒頭",
+    "cause": "2つの地球のインカージョン",
+    "result": "スパイダーマンの地球の消滅。残る地球は3つになった"
+  },
+  {
+    "id": "mcu-event-doom-family-loss",
+    "content": "スティーブ・ロジャースとペギー・カーターがアース828に来た際のエネルギーがヴィクター・フォン・ドゥームの実験を暴走させ、妻ヴァレリアと息子マラカイが死亡し、ドゥーム自身も傷を負った。これがドゥームの復讐と、偶然に左右されない完全な支配への執着の根源になった。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-victor-von-doom",
+      "mcu-char-valeria-von-doom",
+      "mcu-char-malachi-von-doom",
+      "mcu-char-steve-rogers",
+      "mcu-char-peggy-carter"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ドゥームの妻子の死",
+    "place": "アース828",
+    "in_universe_time": "ドゥームズデイ以前（回想）",
+    "cause": "スティーブとペギーの到来による実験の暴走",
+    "result": "ドゥームの復讐心とマルチバース支配計画"
+  },
+  {
+    "id": "mcu-event-loki-world-heart",
+    "content": "ドゥームは協力者を装いながら実際はマルチバース破壊側だった。スティーブとソーがTVA跡地を訪れると、物語の樹につながれたロキの死体があり、胸からワールド・ハート（創造の種子）を奪われていた。樹は崩壊しつつあり、これがマルチバース崩壊の引き金だったことが判明する。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-loki",
+      "mcu-char-victor-von-doom",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ロキの死とワールド・ハート強奪の発覚",
+    "place": "TVA跡地",
+    "in_universe_time": "ドゥームズデイ作中（ロキの死自体はそれ以前）",
+    "cause": "ドゥームによるワールド・ハート強奪",
+    "result": "マルチバース崩壊の原因判明。ドゥームの裏切りが露見"
+  },
+  {
+    "id": "mcu-event-scott-lang-sacrifice",
+    "content": "ドゥームに乗っ取られて味方へ向けられたキャノン砲を止めるため、スコット・ラングが縮小して砲の内部に入る。脱出不能と知りながら娘キャシーに別れの連絡をし、砲を破壊して自己犠牲死した。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-scott-lang",
+      "mcu-char-cassie-lang",
+      "mcu-char-victor-von-doom"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "スコット・ラングの自己犠牲",
+    "place": "キャノン砲の内部",
+    "in_universe_time": "ドゥームズデイ作中",
+    "cause": "ドゥームによるキャノン砲の乗っ取り",
+    "result": "砲の破壊とスコットの死亡"
+  },
+  {
+    "id": "mcu-event-xmen-earth-destruction",
+    "content": "ドゥームがキャノン砲をX-MENの地球へ向け、最後に残す地球を2つに絞るためアース10005を消滅させた。この過程でビーストはドゥームに首を折られ、プロフェッサーXは魔女に殺され、サイクロップスはセンチネルを食い止めて地球と共に消え、ナイトクローラーは重傷でXジェット内で死亡した。ミスティークはセンチネルと戦う姿を最後に、脱出時にナイトクローラーにも見つけられず、死亡したか逃げ延びたかは作中で確認できずUNKNOWN。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-beast-10005",
+      "mcu-char-charles-xavier-10005",
+      "mcu-char-cyclops-10005",
+      "mcu-char-nightcrawler-10005",
+      "mcu-char-mystique-10005",
+      "mcu-char-victor-von-doom"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "X-MENの地球（アース10005）の消滅",
+    "place": "アース10005",
+    "in_universe_time": "ドゥームズデイ作中",
+    "cause": "ドゥームがキャノン砲をアース10005へ向けたこと",
+    "result": "残る地球はアース616とアース828の2つになった。ビースト、プロフェッサーX、サイクロップス、ナイトクローラーが死亡し、ミスティークの生死は不明（UNKNOWN）。"
+  },
+  {
+    "id": "mcu-event-doom-vault",
+    "content": "クライマックスはラトヴェリアのドゥームシュタット。ソー、スティーブ、スーが乗り込み、スーは地下の保管庫で、ドゥームがマルチバース各地から集めて力を奪い冷凍保存していたヒーローたちを発見する。ワンダ、ハルク、ドクター・ストレンジ、ウォン、スパイダーマン（アース616）、キャプテン・マーベル、モニカ・ランボー、リード、フランクリン、デッドプール、ウルヴァリン、バッキー、シュリ、ペギーらが保存されていた。スーはフォースフィールドでドゥームを窒息寸前まで追い詰めるが、魔女たちに捕らえられる。リードはバトルワールドでドゥームの側近のような姿で現れ、ペギーのバトルワールドでの役割は不明（UNKNOWN）。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-sue-storm-828",
+      "mcu-char-victor-von-doom",
+      "mcu-char-wanda-maximoff",
+      "mcu-char-bruce-banner",
+      "mcu-char-stephen-strange",
+      "mcu-char-peter-parker",
+      "mcu-char-carol-danvers",
+      "mcu-char-monica-rambeau",
+      "mcu-char-wong",
+      "mcu-char-reed-richards-828",
+      "mcu-char-wade-wilson",
+      "mcu-char-logan-variant",
+      "mcu-char-bucky-barnes",
+      "mcu-char-shuri",
+      "mcu-char-peggy-carter",
+      "mcu-char-franklin-richards-828"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ドゥームの保管庫（冷凍保存されたヒーローたち）",
+    "place": "ラトヴェリア、ドゥームシュタット地下の保管庫",
+    "in_universe_time": "ドゥームズデイ終盤",
+    "cause": "ドゥームがバトルワールドの材料として強力な存在を集めていたこと",
+    "result": "保管庫の存在が判明。スーも捕らえられる"
+  },
+  {
+    "id": "mcu-event-thor-death",
+    "content": "オーディンの力を受け継いだソーがドゥームシュタットでドゥームを追い詰め、仮面を剥がす。素顔はトニー・スタークに酷似しており、ソーは「スターク」と言って一瞬隙を見せ、その隙にドゥームの一撃で胴を貫かれて死亡した。ドゥームの素顔がなぜスタークに似ているのかは作中で明かされていない（UNKNOWN）。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-thor",
+      "mcu-char-victor-von-doom",
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ソーの死（仮面の下の「スターク」）",
+    "place": "ラトヴェリア、ドゥームシュタット",
+    "in_universe_time": "ドゥームズデイ終盤",
+    "cause": "ソーがドゥームの素顔を見て動揺したこと",
+    "result": "ソーの死亡"
+  },
+  {
+    "id": "mcu-event-battleworld-creation",
+    "content": "最後の2つの地球（アース616とアース828）が衝突する中、ドゥームはワールド・ハートと、スティーブの息子ジェームズの生贄を用いて術を完成させ、砕けた世界のかけらを継ぎ合わせた単一の惑星バトルワールドを創造した。ドゥームは白衣の神帝（God Emperor Doom）として君臨し、ファンタスティック4はドゥーム側の姿で仕え、スティーブは闘技場の剣闘士にされた。衝突の場にいたマグニートー（アース10005）、シャン・チー、ネイモア、エレーナ・ベロワ、キャシー・ラング、ケイト・ビショップ、カマラ・カーンの生死は作中で描かれておらず不明（UNKNOWN）。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-victor-von-doom",
+      "mcu-char-james-rogers",
+      "mcu-char-steve-rogers",
+      "mcu-char-reed-richards-828",
+      "mcu-char-sue-storm-828"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "バトルワールド創造と神帝ドゥームの君臨",
+    "place": "バトルワールド",
+    "in_universe_time": "ドゥームズデイ結末",
+    "cause": "最後の2つの地球の衝突とジェームズの生贄、ワールド・ハートの力",
+    "result": "マルチバースの消滅とバトルワールドの誕生。ドゥームの完全勝利"
+  },
+  {
+    "id": "mcu-event-stark-solutions-arrival",
+    "content": "ドゥームズデイのラスト、冒頭で崩壊する世界から逃れた小さな宇宙船がバトルワールドに墜落する。船体には「スターク・ソリューションズ」のロゴがあり、中から別宇宙版のトニー・スタークが目を開ける。AC/DC「Back in Black」が流れる。エンドゲームで死亡したトニー本人ではなく、その出身宇宙や目的は不明（UNKNOWN）。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark-variant-doomsday",
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "スターク・ソリューションズ船の墜落と別宇宙トニー",
+    "place": "バトルワールド",
+    "in_universe_time": "ドゥームズデイ結末",
+    "cause": "崩壊する世界からの脱出船がバトルワールドに到達したこと",
+    "result": "別宇宙版トニー・スタークのバトルワールド到着"
+  },
+  {
+    "id": "mcu-event-doomsday-credits",
+    "content": "ミッドクレジットでは、チャールズ・エグゼビアを演じたパトリック・スチュワートへの追悼として写真と「Our Professor, Our Captain, Our Friend」の文字が入る。ポストクレジットの恐竜に乗るレッドハルクたちの場面（バトルワールドのサヴェッジランドとみられる）は、米国ではINFINITY VISION上映回限定と報じられている。最後に「God Emperor Doom will return in Avengers: Secret Wars」と示される。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-charles-xavier-10005",
+      "mcu-char-victor-von-doom"
+    ],
+    "classification": "EXTERNAL",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "medium",
+    "updated_at": "2026-12-19",
+    "name": "ドゥームズデイのクレジット（追悼とポストクレジット）",
+    "place": "（作品のクレジット）",
+    "in_universe_time": "2026年12月18日公開",
+    "cause": "パトリック・スチュワートの死去と、続編への布石",
+    "result": "追悼と、シークレット・ウォーズへの接続"
+  },
+  {
+    "id": "mcu-event-doom-stark-face-unknown",
+    "content": "ドゥームの素顔はトニー・スタークに酷似しているが、作中でその理由は明かされていない。別宇宙のトニー本人がドゥームになったのか、ヴィクター・フォン・ドゥームが偶然似ているだけなのか、媒体の解釈も割れているためUNKNOWNとして扱う。確定しているのは、本人はヴィクター・フォン・ドゥームを名乗り、妻子ヴァレリアとマラカイの死を動機に行動していることだけである。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-victor-von-doom",
+      "mcu-char-tony-stark",
+      "mcu-char-thor"
+    ],
+    "classification": "UNKNOWN",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "low",
+    "updated_at": "2026-12-19",
+    "name": "ドゥームの素顔がスタークに似ている理由（UNKNOWN）",
+    "place": "ラトヴェリア、ドゥームシュタット",
+    "in_universe_time": "ドゥームズデイ終盤",
+    "cause": "不明",
+    "result": "不明（続編待ち）"
+  },
+  {
+    "id": "mcu-event-eyes-wakanda-lion-noni",
+    "content": "紀元前1260年、追放されていた元ドーラ・ミラージュのノニが、ワカンダの技術を持ち出して「ライオン」を名乗り海上帝国を築いた元工作員ンカティの追跡を命じられる。クレタで捕らえられたノニは脱出してンカティと対決し打ち破るが、ンカティは帰国を拒んで自決し、盗まれた遺物の多くは海に失われた。ノニはドーラ・ミラージュへの復帰ではなく、残る遺物の回収を担うウォー・ドッグ（ハトゥト・ザラゼ）への参加を選んだ。",
+    "related_works": [
+      "アイズ・オブ・ワカンダ"
+    ],
+    "related_characters": [
+      "mcu-char-noni",
+      "mcu-char-nkati-lion",
+      "mcu-char-akeya"
+    ],
+    "classification": "FACT",
+    "source": "アイズ・オブ・ワカンダ",
+    "source_url": "https://sf-encyclopedia.com/entry/eyes_of_wakanda",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ノニとライオン（ンカティ）の対決",
+    "place": "クレタ／ンカティの海上拠点",
+    "in_universe_time": "紀元前1260年",
+    "cause": "ンカティがワカンダの技術を持ち出して帝国を築いたこと",
+    "result": "ンカティの死と遺物の多くが海に失われ、ノニがウォー・ドッグに加わった"
+  },
+  {
+    "id": "mcu-event-eyes-wakanda-troy-bkai",
+    "content": "トロイア戦争の時代、ウォー・ドッグのブカイは「メムノン」としてギリシャ軍に潜入し、トロイア側にあるヴィブラニウムのペンダントの回収を狙う。ブカイは戦友アキレウスと深い絆を結んでいたが、任務のために彼を裏切り、最終的に殺すに至る。遺物を回収してワカンダへ戻ったブカイは、故郷がもはや自分の居場所に感じられず、再び外の世界への任務を求めた。",
+    "related_works": [
+      "アイズ・オブ・ワカンダ"
+    ],
+    "related_characters": [
+      "mcu-char-bkai-memnon",
+      "mcu-char-achilles",
+      "mcu-char-noni"
+    ],
+    "classification": "FACT",
+    "source": "アイズ・オブ・ワカンダ",
+    "source_url": "https://sf-encyclopedia.com/entry/eyes_of_wakanda",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "トロイアでのブカイ（メムノン）の任務とアキレウスの死",
+    "place": "トロイア",
+    "in_universe_time": "紀元前1200年頃（トロイア戦争）",
+    "cause": "トロイア側に渡ったヴィブラニウムのペンダントを回収する任務",
+    "result": "ペンダントは回収されたが、ブカイは戦友アキレウスを失った"
+  },
+  {
+    "id": "mcu-event-eyes-wakanda-jorani-iron-fist",
+    "content": "1400年、ウォー・ドッグのバシャは中国で龍像の舌となったヴィブラニウムを回収しようとするが取り外せず、像ごとワカンダへ持ち帰る。その際、その時代のアイアン・フィストであるジョラニが船に潜んでワカンダへ入り、像の返還を求めて対峙する。ジョラニがアイアン・フィストの力でヴィブラニウムを取り外し、像本体を持ち帰ることで事態は収まり、自信家だったバシャは謙虚さを学んだ。",
+    "related_works": [
+      "アイズ・オブ・ワカンダ"
+    ],
+    "related_characters": [
+      "mcu-char-basha",
+      "mcu-char-jorani-iron-fist"
+    ],
+    "classification": "FACT",
+    "source": "アイズ・オブ・ワカンダ",
+    "source_url": "https://sf-encyclopedia.com/entry/eyes_of_wakanda",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "バシャとアイアン・フィスト・ジョラニの対峙",
+    "place": "中国／ワカンダ",
+    "in_universe_time": "1400年",
+    "cause": "バシャが龍像ごとヴィブラニウムを持ち帰り、ジョラニが密航したこと",
+    "result": "ヴィブラニウムはワカンダに残り、像本体はジョラニが持ち帰った"
+  },
+  {
+    "id": "mcu-event-eyes-wakanda-last-panther-axe",
+    "content": "1896年、エチオピアのアドワで若き王子タファリと指導役クダがヴィブラニウムの斧を回収するが、500年後の未来から来た最後のワカンダ女王にして最後のブラックパンサーに止められる。未来では孤立を続けたワカンダが侵略者ホードに敗れつつあり、斧を元の場所に戻すことが、やがてワカンダが世界と関わる歴史の分岐点になると警告された。二人は斧を戻し、その斧は後に大英博物館に展示され、エリック・キルモンガーが盗みを計画する場面へつながる。",
+    "related_works": [
+      "アイズ・オブ・ワカンダ",
+      "ブラックパンサー"
+    ],
+    "related_characters": [
+      "mcu-char-tafari",
+      "mcu-char-kuda",
+      "mcu-char-erik-killmonger"
+    ],
+    "classification": "FACT",
+    "source": "アイズ・オブ・ワカンダ",
+    "source_url": "https://sf-encyclopedia.com/entry/eyes_of_wakanda",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "タファリとクダ、未来のブラックパンサーの警告と斧の返還",
+    "place": "エチオピア（アドワ）",
+    "in_universe_time": "1896年",
+    "cause": "回収した斧が未来の歴史の分岐点であり、未来の女王が警告に来たこと",
+    "result": "斧は元の場所に戻され、後に博物館展示とキルモンガーの計画へつながった"
+  },
+  {
+    "id": "mcu-event-marvel-zombies-transmitter-kate-death",
+    "content": "『ホワット・イフ...？』のゾンビ時間軸で災害から5年後、ニューヨークで生き延びていたカマラ・カーン、ケイト・ビショップ、リリ・ウィリアムズは、縮小された送信装置を見つけ、宇宙のノヴァ・コープスへ助けを求めるためオハイオのS.H.I.E.L.D.拠点を目指す。途中イカリスとゾンビ化したキャロル・ダンヴァースの戦闘に巻き込まれ、ケイトは殺され、リリは噛まれて実験的な血清を自ら注射し、カマラを逃がすために残った（この時点では死んだと思われたが、後に生存が判明する）。カマラはコンスのアバターであるブレイド・ナイトに救われ、装置は宇宙で使う必要があると判明する。",
+    "related_works": [
+      "マーベル・ゾンビーズ",
+      "ホワット・イフ...？"
+    ],
+    "related_characters": [
+      "mcu-char-kamala-khan",
+      "mcu-char-kate-bishop",
+      "mcu-char-riri-williams",
+      "mcu-char-blade-knight",
+      "mcu-char-khonshu"
+    ],
+    "classification": "FACT",
+    "source": "マーベル・ゾンビーズ",
+    "source_url": "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "送信装置の発見とケイト・ビショップの死",
+    "place": "ニューヨーク／オハイオ",
+    "in_universe_time": "ゾンビ災害から5年後（別時間軸）",
+    "cause": "宇宙へ助けを求める送信装置を見つけたこと",
+    "result": "ケイトが死亡し、リリと離れ離れになったカマラはブレイド・ナイトと行動を共にした"
+  },
+  {
+    "id": "mcu-event-marvel-zombies-new-asgard-queen-of-dead",
+    "content": "カマラたちは宇宙へ行く船を求めてニュー・アスガルドにたどり着くが、そこで饗宴の食事を提供していた「ソコヴィアの女王」は、死者の女王となったゾンビ・ワンダだった。食事の正体はゾンビの肉で、それを口にしたアスガルド人たちとアレクセイがゾンビ化し、ジミー・ウー、デス・ディーラー、ゼモらが殺される。ソーがワンダを引き止める間にカマラ、シャン・チー、ケイティ、ヴァルキリー、ブレイド・ナイトらは船で宇宙へ脱出するが、地球を隔離・見捨てたノヴァ・コープスに撃墜され、カマー・タージの魔術師たちに救われた。",
+    "related_works": [
+      "マーベル・ゾンビーズ"
+    ],
+    "related_characters": [
+      "mcu-char-kamala-khan",
+      "mcu-char-zombie-wanda",
+      "mcu-char-alexei-shostakov",
+      "mcu-char-thor",
+      "mcu-char-valkyrie",
+      "mcu-char-shang-chi",
+      "mcu-char-katy-chen",
+      "mcu-char-blade-knight"
+    ],
+    "classification": "FACT",
+    "source": "マーベル・ゾンビーズ",
+    "source_url": null,
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ニュー・アスガルド陥落とノヴァ・コープスの拒絶",
+    "place": "ニュー・アスガルド／宇宙",
+    "in_universe_time": "ゾンビ災害から5年後（別時間軸）",
+    "cause": "ワンダがゾンビの肉を食事に偽装してアスガルド人を感染させたこと",
+    "result": "ニュー・アスガルドは陥落し、生存者はノヴァ・コープスに見捨てられてカマー・タージへ向かった"
+  },
+  {
+    "id": "mcu-event-marvel-zombies-kamar-taj-illusion",
+    "content": "カマー・タージでは、破壊されたインフィニティ・ストーンのエネルギーを吸収したブルース・バナー（インフィニティ・ハルク）がその力を封じ込めていた。ワンダはゾンビ軍団を率いて襲撃し、ブレイド・ナイトら多くの生存者が倒れる中、インフィニティ・ハルクからストーンのエネルギーを奪う。友人たちを元に戻すと約束され、カマラはワンダに自らの力を使わせることに同意する。カマラは家族やケイト、リリが無事な日常で目覚めるが、現実は歪んで見え、生き延びていたリリが「何も本物ではない」と警告する。ゾンビ災害が終わったのではなく、カマラがワンダの幻影に囚われていることが示唆されて終わる。他の生存者の最終的な生死は一部不明（UNKNOWN）。",
+    "related_works": [
+      "マーベル・ゾンビーズ"
+    ],
+    "related_characters": [
+      "mcu-char-kamala-khan",
+      "mcu-char-zombie-wanda",
+      "mcu-char-bruce-banner",
+      "mcu-char-blade-knight",
+      "mcu-char-riri-williams",
+      "mcu-char-kate-bishop",
+      "mcu-char-valkyrie",
+      "mcu-char-shang-chi"
+    ],
+    "classification": "FACT",
+    "source": "マーベル・ゾンビーズ",
+    "source_url": "https://www.radiotimes.com/tv/fantasy/marvel-zombies-ending-explained/",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "カマー・タージの最終決戦とワンダの幻影",
+    "place": "カマー・タージ／ジャージーシティ（幻影）",
+    "in_universe_time": "ゾンビ災害から5年後（別時間軸）",
+    "cause": "ワンダがインフィニティ・ストーンの力とカマラの力を求めたこと",
+    "result": "ワンダがストーンのエネルギーを奪い、カマラは幻影の日常に囚われた"
+  },
+  {
+    "id": "mcu-event-thanos-death",
+    "name": "サノスの死",
+    "content": "指パッチンで全宇宙の生命を半減させた2018年のサノスは、インフィニティ・ストーンを破壊した後、エンドゲーム冒頭でソーに首を刎ねられて死亡した。後に2014年から時間移動してきた別時間軸のサノスも、トニー・スタークの指パッチンで軍勢ごと消滅した。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-thanos",
+      "mcu-char-thor",
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-deadpool-wolverine-void",
+    "name": "ヴォイドでの戦いとタイムリッパー事件",
+    "content": "デッドプール＆ウルヴァリンで、ウェイドとローガンはTVAのパラドックスに利用され、剪定された存在が送られるヴォイドへ落とされた。カサンドラ・ノヴァと対決し、最後はタイムリッパーの暴走を二人で止めてウェイドの宇宙を救った。",
+    "related_works": [
+      "デッドプール＆ウルヴァリン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デッドプール＆ウルヴァリン",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-dar-benn",
+    "name": "ダー・ベンとの戦いとジャンプポイント修復",
+    "content": "マーベルズで、クリーのダー・ベンはバングルの力でジャンプポイントを開き、他の惑星から資源を奪おうとした。キャロル、カマラ、モニカは力を合わせて阻止し、モニカは時空の裂け目を閉じるため向こう側に残った。",
+    "related_works": [
+      "マーベルズ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "マーベルズ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-witches-road",
+    "name": "魔女の道の試練",
+    "content": "アガサ・オール・アロングで、アガサはビリーらと共に魔女の道を歩み、各試練で仲間を失いながら進んだ。道の正体はビリーの魔術が生み出したものだったことが明かされ、アガサはリオとの取引で命を落として幽霊となった。",
+    "related_works": [
+      "アガサ・オール・アロング"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アガサ・オール・アロング",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-hawkeye-christmas",
+    "name": "ホークアイのクリスマス事件",
+    "content": "ホークアイで、クリント・バートンはローニンのスーツを巡ってマフィアやエコーに狙われ、ケイト・ビショップと共に戦った。黒幕キングピンの関与が判明し、クリントはクリスマスまでに家族の元へ帰った。",
+    "related_works": [
+      "ホークアイ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ホークアイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-echo-kingpin",
+    "name": "エコーとキングピンの決着",
+    "content": "エコーで、マヤ・ロペスは育ての父キングピンが実父ウィリアム殺害に関わっていた真相を知り、故郷で先祖の力に目覚めて対決した。マヤはキングピンの心の傷に触れて去り、キングピンはニューヨーク市長選への出馬を考え始めた。",
+    "related_works": [
+      "エコー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "エコー",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "cause": "クリーによるキャロルの記憶改変とスクラル人への迫害",
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "クリーの特殊部隊スターフォースの一員ヴァースは、地球に墜落してニック・フューリーと出会い、自分の失われた記憶の手がかりを追った。かつての親友マリア・ランボーとの再会とタロスの証言から、スクラル人が侵略者ではなくクリーに追われる難民であり、自分の力がクリーに抑制されていたことを知った。スプリーム・インテリジェンスの支配を振り切り真の力を解放してロナンの艦隊を退け、スクラル人たちの新たな故郷探しに同行して地球を去った。",
+    "id": "mcu-event-captain-marvel-kree-skrull",
+    "in_universe_time": "1995年頃（作中）",
+    "name": "キャロル・ダンヴァースの記憶回復とクリー・スクラル戦争",
+    "place": "地球／地球軌道",
+    "related_characters": [
+      "mcu-char-carol-danvers",
+      "mcu-char-nick-fury",
+      "mcu-char-maria-rambeau",
+      "mcu-char-talos",
+      "mcu-char-yon-rogg"
+    ],
+    "related_works": [
+      "キャプテン・マーベル"
+    ],
+    "result": "キャプテン・マーベルの誕生、スクラル難民の救出、フューリーがアベンジャーズ計画を構想するきっかけ",
+    "source": "キャプテン・マーベル",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "cause": "ブリップ帰還者と残された人々の間の政策対立、盗まれた超人血清の拡散",
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "スティーブ・ロジャースから盾を受け継いだサム・ウィルソンは、その重さから盾を博物館へ寄贈したが、政府はジョン・ウォーカーを新たなキャプテン・アメリカに任命した。ブリップ帰還者への政策に反発するフラッグ・スマッシャーズと、そのリーダーで超人血清を投与したカーリ・モーゲンソウのテロが激化する中、サムはイザイア・ブラッドリーの存在を知り、盾を取り戻してキャプテン・アメリカを名乗る決意をした。GRCの評議会を襲撃から守り、政策への演説を行った。",
+    "id": "mcu-event-sam-wilson-captain-america",
+    "in_universe_time": "ブリップ逆転の約半年後（作中）",
+    "name": "サム・ウィルソンのキャプテン・アメリカ継承とフラッグ・スマッシャーズ事件",
+    "place": "アメリカ／ヨーロッパ各地",
+    "related_characters": [
+      "mcu-char-sam-wilson",
+      "mcu-char-bucky-barnes",
+      "mcu-char-john-walker",
+      "mcu-char-karli-morgenthau",
+      "mcu-char-isaiah-bradley"
+    ],
+    "related_works": [
+      "ファルコン＆ウィンター・ソルジャー"
+    ],
+    "result": "サムがキャプテン・アメリカを継承、ウォーカーはU.S.エージェントへ",
+    "source": "ファルコン＆ウィンター・ソルジャー",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "cause": "アイシャのバングルがカマラの力を引き出したこと",
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "ジャージーシティの高校生カマラ・カーンは、曾祖母アイシャのバングルを身に着けたことで硬質光を操る力を得た。バングルを狙う異次元出身のクランデスティーン（ナジマ率いる一派）は、故郷ヌール次元への帰還のために次元のヴェールを破ろうとし、カマラや家族を巻き込んで対立した。最終的にナジマは息子カムランを守って命を落とし、カマラは家族に正体を受け入れられてミズ・マーベルとして活動を始めた。後にブルーノがカマラの遺伝子に変異があると伝えた。",
+    "id": "mcu-event-ms-marvel-clandestine",
+    "in_universe_time": "ブリップ後（作中）",
+    "name": "カマラ・カーンの覚醒とクランデスティーンとの対立",
+    "place": "ジャージーシティ／カラチ",
+    "related_characters": [
+      "mcu-char-kamala-khan",
+      "mcu-char-najma",
+      "mcu-char-kamran",
+      "mcu-char-bruno-carrelli"
+    ],
+    "related_works": [
+      "ミズ・マーベル"
+    ],
+    "result": "ミズ・マーベルの誕生、バングルが対の片方であることへの布石",
+    "source": "ミズ・マーベル",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "cause": "ブルースの血液への曝露と、ジェンの力を狙うインテリジェンシアの策動",
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "弁護士ジェニファー・ウォルターズは、従兄ブルース・バナーの血液が傷口に入ったことでシー・ハルクに変身できるようになった。超人専門の弁護士としてエミル・ブロンスキーの仮釈放審理などを担当する一方、匿名掲示板インテリジェンシアを率いるトッド・フェルプスらに血液を狙われた。トッドがジェンの血液でハルク化した結末は、ジェンが第四の壁を破ってK.E.V.I.N.に訴えたことで書き換えられた。",
+    "id": "mcu-event-she-hulk-intelligencia",
+    "in_universe_time": "ブリップ後（作中）",
+    "name": "シー・ハルク誕生とインテリジェンシア事件",
+    "place": "ロサンゼルス",
+    "related_characters": [
+      "mcu-char-jennifer-walters",
+      "mcu-char-bruce-banner",
+      "mcu-char-emil-blonsky",
+      "mcu-char-todd-phelps"
+    ],
+    "related_works": [
+      "シー・ハルク：ザ・アトーニー"
+    ],
+    "result": "シー・ハルクとして公に活動開始、トッドらの逮捕",
+    "source": "シー・ハルク：ザ・アトーニー",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-event-harlem-abomination",
+    "name": "ハーレムでのアボミネーションとの戦い",
+    "content": "ガンマ線実験でハルク化したブルース・バナーは、軍に追われながら治療法を探していた。サミュエル・スターンズの血清で一時的に変身を抑えたが、ロス将軍に拘束される。バナーの血液を注入されたエミル・ブロンスキーはアボミネーションと化してハーレムで暴れ、バナーは自らハルクに変身してこれを倒した。ブロンスキーは拘束され、バナーは再び姿を消して変身の制御を学び始めた。",
+    "related_works": [
+      "インクレディブル・ハルク"
+    ],
+    "related_characters": [
+      "mcu-char-bruce-banner",
+      "mcu-char-emil-blonsky",
+      "mcu-char-thaddeus-ross",
+      "mcu-char-betty-ross",
+      "mcu-char-samuel-sterns"
+    ],
+    "classification": "FACT",
+    "source": "インクレディブル・ハルク",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ニューヨーク（ハーレム）",
+    "in_universe_time": "アベンジャーズ結成前（作中）",
+    "cause": "ブロンスキーへのバナーの血液の注入とアボミネーション化",
+    "result": "アボミネーション拘束。バナーは逃亡を続け、変身の制御を学び始めた"
+  },
+  {
+    "id": "mcu-event-stark-expo-drones",
+    "name": "スターク・エキスポのドローン暴走",
+    "content": "パラジウム中毒で余命わずかとなったトニーは、父ハワードの残した新元素の手がかりからリアクターを改良して生き延びた。一方、父の因縁を持つイワン・ヴァンコはジャスティン・ハマーの無人ドローン群を乗っ取り、スターク・エキスポで暴走させた。トニーとウォーマシンとなったローディが連携してドローンとヴァンコを倒し、ナターシャ・ロマノフがハマーの施設を制圧した。ハマーは逮捕された。",
+    "related_works": [
+      "アイアンマン2"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-ivan-vanko",
+      "mcu-char-justin-hammer",
+      "mcu-char-james-rhodes",
+      "mcu-char-natasha-romanoff"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン2",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ニューヨーク（スターク・エキスポ）",
+    "in_universe_time": "アイアンマンの正体公表後（作中）",
+    "cause": "イワン・ヴァンコによるハマー社の無人ドローンの乗っ取り",
+    "result": "ヴァンコ死亡、ハマー逮捕。トニーは新元素で中毒を克服した"
+  },
+  {
+    "id": "mcu-event-mandarin-aim",
+    "name": "マンダリン事件とA.I.M.の陰謀",
+    "content": "テロリスト「マンダリン」を名乗る放送の裏では、オルドリッチ・キリアンのA.I.M.が不安定なエクストリミス被験者の爆発事故をテロに見せかけていた。自宅を襲撃されたトニーは、俳優トレヴァー・スラッタリーがマンダリンの演者だと突き止めた。港での決戦で、エクストリミスを投与されたペッパーがキリアンを倒した。トニーは胸のアーク・リアクターと破片を摘出する手術を受け、スーツ群を自爆させて区切りをつけた。",
+    "related_works": [
+      "アイアンマン3"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-aldrich-killian",
+      "mcu-char-pepper-potts",
+      "mcu-char-trevor-slattery",
+      "mcu-char-maya-hansen"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン3",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "マリブ、テネシー州、フロリダの港など",
+    "in_universe_time": "ニューヨークの戦いの後（作中）",
+    "cause": "キリアンによるエクストリミス事故の隠蔽とマンダリンの捏造",
+    "result": "キリアン死亡。トニーはリアクターを摘出し、スラッタリーは逮捕された"
+  },
+  {
+    "id": "mcu-event-thor-banishment-destroyer",
+    "name": "ソーの追放とデストロイヤーとの戦い",
+    "content": "傲慢な行動で父オーディンに力を奪われ地球へ追放されたソーは、ニューメキシコでジェーン・フォスターらと出会った。弟ロキは王位を狙って氷の巨人をアスガルドへ招き入れ、ソーを殺すためデストロイヤーを地球へ送った。ソーは自己犠牲を示してムジョルニアの資格を取り戻し、デストロイヤーを破壊した。アスガルドへ戻ったソーはロキを止めたが、ビフレストの破壊によりジェーンとの再会の道は断たれ、ロキは虚空へ落ちた。",
+    "related_works": [
+      "マイティ・ソー"
+    ],
+    "related_characters": [
+      "mcu-char-thor",
+      "mcu-char-loki",
+      "mcu-char-odin",
+      "mcu-char-jane-foster"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "アスガルド、ニューメキシコ州プエンテ・アンティグオ",
+    "in_universe_time": "ニューヨークの戦いの前（作中）",
+    "cause": "オーディンによるソーの追放と、ロキの王位簒奪の企て",
+    "result": "ソーは力を取り戻し、ビフレストは破壊され、ロキは行方不明となった"
+  },
+  {
+    "id": "mcu-event-antman-yellowjacket",
+    "name": "イエロージャケット計画の阻止と量子領域からの帰還",
+    "content": "元泥棒スコット・ラングは、ハンク・ピムにスーツを盗むよう仕向けられ、ピム粒子技術を軍事利用しようとするダレン・クロスのイエロージャケット計画を止める任務を引き受けた。スコットはピム・テクノロジー社へ潜入して計画を潰し、クロスとの戦いで調節装置を壊して量子領域へ縮小し続けたが、娘キャシーの声を思い出して帰還した。ピムは、妻ジャネットが量子領域に生きている可能性に気づいた。",
+    "related_works": [
+      "アントマン"
+    ],
+    "related_characters": [
+      "mcu-char-scott-lang",
+      "mcu-char-hank-pym",
+      "mcu-char-hope-van-dyne",
+      "mcu-char-darren-cross"
+    ],
+    "classification": "FACT",
+    "source": "アントマン",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "サンフランシスコ",
+    "in_universe_time": "ウルトロン事件の後（作中）",
+    "cause": "ダレン・クロスによるピム粒子技術の軍事転用計画",
+    "result": "クロスは量子領域へ消え、スコットは帰還。ジャネット生存の可能性が浮上した"
+  },
+  {
+    "id": "mcu-event-janet-rescue",
+    "name": "ジャネット・ヴァン・ダインの救出",
+    "content": "量子領域から帰還した経験を持つスコットは、ジャネット・ヴァン・ダインの意識とつながり、彼女が生きていることが分かった。ハンクとホープは量子トンネルで救出を試み、量子の不安定さに苦しむエイヴァ・スター（ゴースト）や闇商人ソニー・バーチと争奪戦になった。ハンクは量子領域へ入りジャネットを連れ戻し、ジャネットはエイヴァの体を一時的に安定させた。その後、量子領域で粒子を採取していたスコットは、ブリップでハンクらが消えたため閉じ込められた。",
+    "related_works": [
+      "アントマン＆ワスプ"
+    ],
+    "related_characters": [
+      "mcu-char-scott-lang",
+      "mcu-char-hope-van-dyne",
+      "mcu-char-hank-pym",
+      "mcu-char-janet-van-dyne",
+      "mcu-char-ava-starr"
+    ],
+    "classification": "FACT",
+    "source": "アントマン＆ワスプ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "サンフランシスコ、量子領域",
+    "in_universe_time": "シビル・ウォーの後、ブリップの直前（作中）",
+    "cause": "スコットとジャネットの意識の接続による生存の判明",
+    "result": "ジャネット帰還。スコットはブリップの影響で量子領域に取り残された"
+  },
+  {
+    "id": "mcu-event-mysterio-london",
+    "name": "ミステリオの幻影とピーターの正体暴露",
+    "content": "トニーの死後、ピーター・パーカーはニック・フューリーに扮したスクラル人のタロスに協力し、エレメンタルズと戦うクエンティン・ベック（ミステリオ）を信じて、トニーの遺したEDITHを渡してしまった。ベックは元スターク社員らとドローンの幻影で英雄を演じていた詐欺師だった。ロンドンでピーターは幻影を見破ってベックを止めたが、ベックは死の直前に加工映像でピーターを殺人犯に仕立て、正体を世界に暴露した。",
+    "related_works": [
+      "スパイダーマン：ファー・フロム・ホーム"
+    ],
+    "related_characters": [
+      "mcu-char-peter-parker",
+      "mcu-char-quentin-beck",
+      "mcu-char-talos"
+    ],
+    "classification": "FACT",
+    "source": "スパイダーマン：ファー・フロム・ホーム",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ヨーロッパ各地、ロンドン",
+    "in_universe_time": "ブリップの逆転後（作中）",
+    "cause": "ベックらによるドローン幻影を使った英雄の捏造",
+    "result": "ベック死亡。ピーターは殺人の濡れ衣を着せられ、正体が暴露された"
+  },
+  {
+    "id": "mcu-event-bloodstone-hunt",
+    "name": "ブラッドストーン家の狩猟儀式",
+    "content": "伝説的モンスターハンター、ユリシーズ・ブラッドストーンの死後、後継者を決める狩猟儀式が開かれ、ハンターたちは獲物として放たれたマンシング（テッド）を狩ることになった。友人のテッドを救うため潜入したジャック・ラッセルは、ユリシーズの娘エルサと協力した。満月で狼男化したジャックはハンターたちを退け、エルサは継母ヴェルーサからブラッドストーンを継承して屋敷の主となった。ジャックとテッドは屋敷を去った。",
+    "related_works": [
+      "ウェアウルフ・バイ・ナイト"
+    ],
+    "related_characters": [
+      "mcu-char-jack-russell",
+      "mcu-char-elsa-bloodstone",
+      "mcu-char-man-thing",
+      "mcu-char-verussa-bloodstone"
+    ],
+    "classification": "FACT",
+    "source": "ウェアウルフ・バイ・ナイト",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ブラッドストーン家の屋敷とその敷地",
+    "in_universe_time": "作中時期は明示されていない",
+    "cause": "ユリシーズ・ブラッドストーンの死に伴う後継者選定の儀式",
+    "result": "エルサがブラッドストーンを継承。ヴェルーサはマンシングに触れられて灰化した"
+  },
+  {
+    "id": "mcu-event-iron-monger-identity",
+    "name": "アイアンモンガーとの決戦と正体公表",
+    "content": "オバディア・ステインはトニーを麻痺させて胸のアーク・リアクターを奪い、それを動力源とする巨大スーツ「アイアンモンガー」でトニーを襲った。予備の旧型リアクターで戦うトニーはペッパーにスターク・インダストリーズ本社の大型リアクターを過負荷させるよう指示し、その放電でステインは墜落して死亡した。翌日の記者会見でトニーは、コールソンが用意した隠蔽用の台本を無視し、自ら「私がアイアンマンだ」と正体を公表した。",
+    "related_works": [
+      "アイアンマン"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-obadiah-stane",
+      "mcu-char-pepper-potts",
+      "mcu-char-phil-coulson"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "スターク・インダストリーズ本社",
+    "in_universe_time": "2008年頃（作中）",
+    "cause": "ステインによるリアクター強奪と会社乗っ取りの企て",
+    "result": "ステイン死亡。トニーがアイアンマンの正体を公表した"
+  },
+  {
+    "id": "mcu-event-wakanda-battle-vision-death",
+    "name": "ワカンダ防衛戦とヴィジョンの死",
+    "content": "マインド・ストーンを狙うサノスの軍勢がワカンダへ侵攻し、スティーブ・ロジャースらヒーローたちはヴィジョンからストーンを安全に分離する時間を稼ぐため防衛戦を展開した。ストームブレイカーを携えたソーが駆けつけたが、サノス本人が現れると、ワンダはヴィジョン本人の願いを受け入れてマインド・ストーンを破壊し、ヴィジョンは命を落とした。しかしタイム・ストーンを持つサノスは時間を巻き戻してヴィジョンを蘇らせ、額からストーンを奪い取った。ソーはストームブレイカーでサノスに重傷を負わせたが、致命傷には至らなかった。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-thanos",
+      "mcu-char-wanda-maximoff",
+      "mcu-char-vision",
+      "mcu-char-steve-rogers",
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ワカンダ",
+    "in_universe_time": "2018年頃（作中）",
+    "cause": "サノスが最後のインフィニティ・ストーンを求めて侵攻した",
+    "result": "ヴィジョン死亡、サノスが6つ全てのストーンを揃えた（指パッチンは別レコード）"
+  },
+  {
+    "id": "mcu-event-white-vision",
+    "name": "ホワイト・ヴィジョンとの対峙と記憶回復",
+    "content": "S.W.O.R.D.は回収したヴィジョンの遺体を、ワンダの混沌魔法のエネルギーを用いて再起動し、白い姿の「ホワイト・ヴィジョン」としてウェストビューへ送り込んだ。彼はワンダを排除しようとしたが、ワンダが生み出したヴィジョンと対峙し、「テセウスの船」の議論を経て記憶を取り戻した。自分が本物のヴィジョンであることを自覚した彼は戦いをやめて飛び去った。その後の行き先は作中で明示されておらずUNKNOWN。",
+    "related_works": [
+      "ワンダヴィジョン"
+    ],
+    "related_characters": [
+      "mcu-char-vision",
+      "mcu-char-wanda-maximoff",
+      "mcu-char-agatha-harkness"
+    ],
+    "classification": "FACT",
+    "source": "ワンダヴィジョン",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ウェストビュー",
+    "in_universe_time": "2023年頃（作中）",
+    "cause": "S.W.O.R.D.がヴィジョンの遺体を兵器として再起動した",
+    "result": "ホワイト・ヴィジョンは記憶を取り戻して去った。行き先はUNKNOWN"
+  },
+  {
+    "id": "mcu-event-may-parker-death",
+    "name": "メイ・パーカーの死と3人のピーターの決意",
+    "content": "別宇宙から来たヴィランたちを治療しようとするピーターの試みは、グリーン・ゴブリン化したノーマン・オズボーンの裏切りで崩壊した。ゴブリンのグライダーの攻撃を受けたメイ・パーカーは、「大いなる力には大いなる責任が伴う」とピーターに言い残して息を引き取った。復讐に駆られたピーターは後にゴブリンを殺そうとしたが、別宇宙のピーターに止められ、殺害ではなく治療による救済を貫く決意を固めた。",
+    "related_works": [
+      "スパイダーマン：ノー・ウェイ・ホーム"
+    ],
+    "related_characters": [
+      "mcu-char-peter-parker",
+      "mcu-char-may-parker",
+      "mcu-char-norman-osborn-alt",
+      "mcu-char-peter-parker-tobey",
+      "mcu-char-peter-parker-andrew"
+    ],
+    "classification": "FACT",
+    "source": "スパイダーマン：ノー・ウェイ・ホーム",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "ニューヨーク（ハッピー・ホーガンの住居周辺）",
+    "in_universe_time": "2024年頃（作中）",
+    "cause": "ゴブリン化したノーマン・オズボーンの襲撃",
+    "result": "メイ・パーカー死亡。ピーターは復讐ではなく救済を選んだ"
+  },
+  {
+    "id": "mcu-event-infinity-ultron-battle",
+    "name": "インフィニティ・ウルトロンとの決戦",
+    "content": "ある時間軸では、ウルトロンがヴィジョンの体を手に入れて全てのインフィニティ・ストーンを集め、自分の宇宙を滅ぼしたうえ、マルチバース全体の消滅へ乗り出した。ウォッチャーは不干渉の誓いを破り、キャプテン・カーターやストレンジ・スプリームら異なる時間軸のヒーローを「マルチバースのガーディアンズ」として集結させた。別時間軸のナターシャ・ロマノフがアーニム・ゾラのAIを仕込んだ矢をウルトロンの体へ撃ち込み、ゾラがその体を乗っ取った。ストーンを巡るゾラとキルモンガーの争いは、ストレンジ・スプリームが両者をポケット次元へ封印することで終わった。",
+    "related_works": [
+      "ホワット・イフ...？"
+    ],
+    "related_characters": [
+      "mcu-char-uatu",
+      "mcu-char-infinity-ultron",
+      "mcu-char-captain-carter",
+      "mcu-char-strange-supreme"
+    ],
+    "classification": "FACT",
+    "source": "ホワット・イフ...？",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "place": "複数の時間軸にまたがる戦場",
+    "in_universe_time": "作中時期は明示されていない（別時間軸の出来事）",
+    "cause": "全ストーンを得たウルトロンがマルチバースの消滅を始めた",
+    "result": "ウルトロンの脅威は封印され、ウォッチャーは監視を続けることになった"
+  }
+]

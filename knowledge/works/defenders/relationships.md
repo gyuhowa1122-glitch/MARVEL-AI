@@ -1,0 +1,22 @@
+# 関係性
+
+- def-char-daredevil と def-char-foggy-nelson：親友・共同経営者
+- def-char-daredevil と def-char-karen-page：同僚・恋愛関係
+- def-char-daredevil と def-char-wilson-fisk：宿敵
+- def-char-daredevil と def-char-elektra：元恋人・共闘
+- def-char-daredevil と def-char-stick：師弟
+- def-char-daredevil と def-char-punisher：対立しつつ共闘
+- def-char-jessica-jones と def-char-kilgrave：支配者と被害者・宿敵
+- def-char-jessica-jones と def-char-luke-cage：恋愛関係（過去）・共闘
+- def-char-jessica-jones と def-char-trish-walker：義姉妹
+- def-char-luke-cage と def-char-cottonmouth：敵対
+- def-char-luke-cage と def-char-mariah-dillard：敵対
+- def-char-luke-cage と def-char-iron-fist：共闘・友人
+- def-char-iron-fist と def-char-colleen-wing：恋人・相棒
+- def-char-punisher と def-char-billy-russo：戦友から宿敵
+- def-char-punisher と def-char-karen-page：協力関係
+- def-char-claire-temple と def-char-luke-cage：恋愛関係
+- def-char-alexandra-reid と def-char-elektra：蘇生者と兵器
+- def-char-wilson-fisk と def-char-bullseye：利用者と手駒
+- def-char-misty-knight と def-char-colleen-wing：共闘
+- def-char-daredevil と def-char-claire-temple：治療者と患者・元恋愛関係

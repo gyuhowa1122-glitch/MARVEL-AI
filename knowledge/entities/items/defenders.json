@@ -1,0 +1,233 @@
+[
+ {
+  "id": "def-item-dragon-bone-substance",
+  "content": "ドラゴンの骨の物質：昆侖のドラゴンの骨から得られる物質で、死者蘇生と不死の鍵。ヤミノテの五本指が長寿を保ってきた源であり、供給が尽きかけたため、アレクサンドラらはニューヨーク地下に眠るドラゴンの骨を掘り出そうとミッドランド・サークルを建てた。蘇ったエレクトラ（ブラック・スカイ）もこの物質の力による。採掘を進めれば街が崩壊する危険があり、ディフェンダーズは地下への扉を封じてビルごと埋めることで阻止した。物質の正確な性質は作中では説明されていない（UNKNOWN）。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "name": "ドラゴンの骨の物質"
+ },
+ {
+  "id": "def-item-daredevil-suit",
+  "content": "デアデビルのスーツ：メルヴィン・ポッターが作った防刃・防弾性能を持つスーツ。ポッターはウィルソン・フィスクのスーツも仕立てていた職人で、マット・マードックが彼の弱みを握って製作を依頼した。黒い覆面姿で戦っていたマットが、シーズン1終盤に赤い角付きのスーツを完成させ、フィスクとの最終決戦に臨んだ。防御力はあるが万能ではなく、負傷を重ねながら戦う姿が描かれる。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "name": "デアデビルのスーツ"
+ },
+ {
+  "id": "def-item-judas-bullet",
+  "content": "ジューダス弾：チタウリの金属を使い、ルーク・ケイジの鋼鉄のような皮膚を貫ける特殊弾。ダイヤモンドバックが持ち込み、ルークを瀕死に追い込んだ。体内で炸裂して破片が残るため摘出が難しく、クレア・テンプルらが特殊な方法で治療にあたった。名前は、裏切り者ユダにちなんで付けられた。ルークのような存在への対抗手段として闇市場で取引される危険な兵器である。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "name": "ジューダス弾"
+ },
+ {
+  "id": "def-item-iron-fist-power",
+  "content": "アイアン・フィストの力：昆侖のドラゴン・シャオラオの心臓の気（チー）を拳に宿す力。ダニー・ランドが試練を経て受け継ぎ、拳を光らせて鉄をも砕く一撃を放てる。力の使用には気の集中が必要で、心が乱れると発揮できない。ダヴォスの策略で力を奪われる事態も起き、最終的にコリーン・ウィングへ力が移った。ヤミノテにとっては、ニューヨーク地下の扉を開ける「鍵」としても狙われた。",
+  "related_works": [
+   "アイアン・フィスト シーズン1",
+   "アイアン・フィスト シーズン2"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "name": "アイアン・フィストの力"
+ },
+ {
+  "id": "def-item-red-pill",
+  "content": "赤い強化薬：ウィル・シンプソンらが使う一時的な身体強化薬。IGHが供給する三色の薬のうちの一つで、赤は身体能力と攻撃性を高める代わりに精神を不安定にし、青で鎮め、白で安定させる運用がされていた。シンプソンは副作用で妄想と暴走を強め、トリシュ・ウォーカーらを危険にさらした。ジェシカ・ジョーンズの能力とも関わるIGHの実験の一端を示す存在である。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "name": "赤い強化薬"
+ },
+ {
+  "id": "def-item-tiger-amulet",
+  "name": "虎のお守り",
+  "content": "虎のお守り。ヘクター・アヤラが身につけるとホワイト・タイガーとして超人的な力を得るお守り。ボーン・アゲインでヘクターが殺された後、姪のアンジェラが受け継いだ。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "def-item-black-sky",
+  "name": "ブラック・スカイ",
+  "content": "ブラック・スカイ。ヤミノテが崇める存在・兵器の称号。エレクトラがその器として蘇生され、ディフェンダーズの決戦でマットたちと戦った。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "def-item-bullseye-suit",
+  "name": "ブルズアイの装備",
+  "content": "ブルズアイの装備。ベンジャミン・ポインデクスターが使う投擲武器全般。あらゆる物を正確に投げて武器にできる能力と組み合わせ、ボーン・アゲインではフォギーを殺害した。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "def-item-punisher-vest",
+  "name": "パニッシャーベスト",
+  "content": "パニッシャーベスト（パニッシャーのベスト）はフランク・キャッスルが着る防弾ベストで、胸に白いドクロが描かれている。家族を殺された復讐の象徴として知られる。",
+  "related_works": [
+   "デアデビル シーズン2",
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル シーズン2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "aliases": [
+   "ドクロのベスト"
+  ]
+ },
+ {
+  "id": "def-item-billy-club",
+  "name": "ビリー・クラブ",
+  "content": "ビリー・クラブはデアデビルの武器で、二本の棍をワイヤーでつないだ構造。投げて戻す、振り回す、登攀に使うなど多用途に使われる。",
+  "related_works": [
+   "デアデビル シーズン1",
+   "デアデビル シーズン2",
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-daredevil"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "aliases": [
+   "Billy Club"
+  ]
+ },
+ {
+  "id": "def-item-metro-general",
+  "name": "メトロゼネラル病院",
+  "content": "メトロゼネラル病院は、ニューヨークの病院。クレア・テンプルが看護師として働いていた場所で、マット・マードックら負傷したヒーローたちが運び込まれることもあった。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-item-harlem",
+  "name": "ハーレム",
+  "content": "ハーレムは、ニューヨーク・マンハッタン北部の地区。ルーク・ケイジが守る地元であり、コットンマウスやマライア・ディラードらが勢力を争った。ポップの理髪店やハーレムズ・パラダイスがある。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-item-seagate",
+  "name": "シーゲート刑務所",
+  "content": "シーゲート刑務所は、ルーク・ケイジが冤罪で収監されていた刑務所。ここで受けた実験によって、ルークは不死身に近い皮膚と怪力を得た。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-item-shao-lao",
+  "name": "シャオラオ",
+  "content": "シャオラオは、クン・ルンに棲む不死のドラゴン。アイアン・フィストの継承者はシャオラオの心臓に拳を浸す試練を経て、気を拳に集中させる力を得る。ダニー・ランドもこの試練を乗り越えた。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-item-josies-bar",
+  "name": "ジョシーズ・バー",
+  "content": "ジョシーズ・バーは、ヘルズ・キッチンにあるバー。マット・マードック、フォギー・ネルソン、カレン・ペイジらがよく集まる行きつけの店。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-item-rand-enterprises",
+  "name": "ランド・エンタープライズ",
+  "content": "ランド・エンタープライズは、ダニー・ランドの両親が創業した大企業。両親の死後、ミーチャム家が経営を担い、ダニーが帰還してから経営権を巡る争いが起きた。ヤミノテとの関わりも明かされた。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-20"
+ }
+]

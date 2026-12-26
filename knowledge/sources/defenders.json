@@ -1,0 +1,251 @@
+[
+  {
+    "id": "def-src-dd-s1",
+    "content": "デアデビル シーズン1（2015年、Netflix配信）。盲目の弁護士マット・マードックがヘルズ・キッチンでウィルソン・フィスクの犯罪網を追う、Defenders Saga第1作。",
+    "related_works": [
+      "デアデビル シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル シーズン1",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "デアデビル シーズン1"
+  },
+  {
+    "id": "def-src-jj-s1",
+    "content": "ジェシカ・ジョーンズ シーズン1（2015年、Netflix配信）。私立探偵ジェシカ・ジョーンズが、かつて自分を支配したキルグレイヴの再来と向き合う。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン1",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "ジェシカ・ジョーンズ シーズン1"
+  },
+  {
+    "id": "def-src-lc-s1",
+    "content": "ルーク・ケイジ シーズン1（2016年、Netflix配信）。防弾の体を持つルーク・ケイジがハーレムでコットンマウスらと対峙し、街を守る。",
+    "related_works": [
+      "ルーク・ケイジ シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン1",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "ルーク・ケイジ シーズン1"
+  },
+  {
+    "id": "def-src-if-s1",
+    "content": "アイアン・フィスト シーズン1（2017年、Netflix配信）。15年ぶりにニューヨークへ戻ったダニー・ランドが、ランド社の権利とヤミノテとの戦いに巻き込まれる。",
+    "related_works": [
+      "アイアン・フィスト シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン1",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "アイアン・フィスト シーズン1"
+  },
+  {
+    "id": "def-src-defenders",
+    "content": "ディフェンダーズ（2017年、Netflix配信）。マット、ジェシカ、ルーク、ダニーの4人がヤミノテに対抗するため集結するクロスオーバー。",
+    "related_works": [
+      "ディフェンダーズ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ディフェンダーズ",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "ディフェンダーズ"
+  },
+  {
+    "id": "def-src-punisher-s1",
+    "content": "パニッシャー シーズン1（2017年、Netflix配信）。フランク・キャッスルが家族殺害の真相を追い、旧友ビリー・ルッソの裏切りと向き合う。",
+    "related_works": [
+      "パニッシャー シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン1",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "パニッシャー シーズン1"
+  },
+  {
+    "id": "def-src-dd-s3",
+    "content": "デアデビル シーズン3（2018年、Netflix配信）。釈放されたフィスクとデアデビルに扮するポインデクスターを相手に、マットの信仰と再生を描く。",
+    "related_works": [
+      "デアデビル シーズン3"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル シーズン3",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "デアデビル シーズン3"
+  },
+  {
+    "id": "def-src-jj-s3",
+    "content": "ジェシカ・ジョーンズ シーズン3（2019年、Netflix配信）。連続殺人犯サリンジャーの事件と、能力を得たトリシュの暴走を描く最終シーズン。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン3"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン3",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-17",
+    "name": "ジェシカ・ジョーンズ シーズン3"
+  },
+  {
+    "id": "def-src-mcu-canon",
+    "kind": "event",
+    "content": "MCU公式タイムラインへのDefenders Saga編入（2024年、Marvel公式発表・Disney+のタイムライン表示）",
+    "related_works": [
+      "ディフェンダーズ"
+    ],
+    "related_characters": [],
+    "classification": "EXTERNAL",
+    "source": "ディフェンダーズ",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17",
+    "name": "MCU公式タイムラインへのDefenders Saga編入"
+  },
+  {
+    "id": "def-src-dd-s2",
+    "content": "デアデビル シーズン2（2016年、Netflix配信）。処刑人パニッシャーの登場と、エレクトラおよびヤミノテの再来を描く第2シーズン。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "デアデビル シーズン2"
+  },
+  {
+    "id": "def-src-jj-s2",
+    "content": "ジェシカ・ジョーンズ シーズン2（2018年、Netflix配信）。ジェシカが能力を得た経緯と、生きていた母アリサとの再会を描く第2シーズン。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン2",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "ジェシカ・ジョーンズ シーズン2"
+  },
+  {
+    "id": "def-src-lc-s2",
+    "content": "ルーク・ケイジ シーズン2（2018年、Netflix配信）。ブッシュマスターの襲来とマライアとのハーレムの覇権争いを描く第2シーズン。",
+    "related_works": [
+      "ルーク・ケイジ シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン2",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "ルーク・ケイジ シーズン2"
+  },
+  {
+    "id": "def-src-if-s2",
+    "content": "アイアン・フィスト シーズン2（2018年、Netflix配信）。ダヴォスとの対決と、コリーン・ウィングへのアイアン・フィスト継承を描く第2シーズン。",
+    "related_works": [
+      "アイアン・フィスト シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン2",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "アイアン・フィスト シーズン2"
+  },
+  {
+    "id": "def-src-punisher-s2",
+    "content": "パニッシャー シーズン2（2019年、Netflix配信）。シュルツ夫妻の刺客ピルグリムらに追われるフランクの戦いを描く第2シーズン。",
+    "related_works": [
+      "パニッシャー シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン2",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "パニッシャー シーズン2"
+  },
+  {
+    "id": "def-src-dd-born-again",
+    "content": "作品本編『デアデビル：ボーン・アゲイン』（2025年、Disney+ドラマ）。公開／配信済み。本アプリではDefenders枠で扱う。フォギーの死をきっかけに弁護士業へ専念したマットと、ニューヨーク市長となったフィスクの対立再燃を描く。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "デアデビル：ボーン・アゲイン",
+    "source_type": "作品本編",
+    "year": 2025,
+    "url": null,
+    "note": "URLは未登録（架空URL防止）"
+  },
+  {
+    "id": "def-src-dd-born-again-s2",
+    "content": "作品本編『デアデビル：ボーン・アゲイン シーズン2』（2026年、Disney+ドラマ）。公開／配信済み。本アプリではDefenders枠で扱う。市長フィスクとの対立を引き継ぐ、ボーン・アゲインの続編シーズン。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-19",
+    "name": "デアデビル：ボーン・アゲイン シーズン2",
+    "year": 2026
+  },
+  {
+    "id": "def-src-defenders-saga",
+    "content": "Defenders Sagaは、Netflixで配信されたマーベルドラマ群（デアデビル、ジェシカ・ジョーンズ、ルーク・ケイジ、アイアン・フィスト、ディフェンダーズ、パニッシャー）の総称。2024年にMCU公式タイムラインへ編入され、Disney+の『デアデビル：ボーン・アゲイン』へ続く。本アプリではボーン・アゲインを含めDefenders枠で扱う。",
+    "related_works": [
+      "デアデビル シーズン1",
+      "ジェシカ・ジョーンズ シーズン1",
+      "ルーク・ケイジ シーズン1",
+      "アイアン・フィスト シーズン1",
+      "ディフェンダーズ",
+      "パニッシャー シーズン1",
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "Defenders Saga",
+    "source_url": null,
+    "confidence": 0.99,
+    "updated_at": "2026-12-19",
+    "name": "Defenders Saga（ディフェンダーズ・サーガ）"
+  }
+]

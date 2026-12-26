@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARVEL AI — Marvel Knowledge Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="logo">MARVEL <span>AI</span></div>
+  <div class="subtitle">Marvel Knowledge Chat</div>
+  <button id="new-chat">＋ 新規チャット</button>
+  <input id="kb-search" type="search" placeholder="知識ベース検索" aria-label="知識ベース検索">
+  <div id="kb-results"></div>
+  <div id="chat-list"></div>
+  <div id="stats"></div>
+</aside>
+<main>
+  <header>
+    <button id="menu" aria-label="チャット一覧">☰</button>
+    <div class="logo small">MARVEL <span>AI</span></div>
+    <div id="provider"></div>
+  </header>
+  <div id="messages">
+    <div id="welcome">
+      <h1>MARVEL AI</h1>
+      <p>MCU・FOX版X-MEN・Defenders Sagaについて、友達と雑談するみたいに答えます。最新作ドゥームズデイも登録済み。</p>
+      <div class="examples">
+        <button>ドゥームズデイの結末を教えて</button>
+        <button>FOX版X-MENのウルヴァリンとMCUの違いは？</button>
+        <button>デアデビルとキングピンの関係は？</button>
+        <button>トニーは生きてる？</button>
+      </div>
+    </div>
+  </div>
+  <form id="input-form">
+    <textarea id="input" rows="1" maxlength="4000" aria-label="質問" placeholder="Marvelについて質問する…"></textarea>
+    <button type="submit" id="send">送信</button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

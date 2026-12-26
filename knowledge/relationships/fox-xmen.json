@@ -1,0 +1,1236 @@
+[
+ {
+  "id": "fox-rel-xavier-magneto",
+  "content": "チャールズ・エグゼビアとエリック・レーンシャーは1962年に出会って親友となり、セバスチャン・ショウに対抗して若いミュータントを集めた。しかし人間との共存を信じるエグゼビアと、人間への不信を深めるエリックは決別し、思想的に対立し続けた。",
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "X-Men (2000)",
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-xavier",
+   "fox-char-magneto"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-xavier",
+  "to_id": "fox-char-magneto",
+  "relation_type": "旧友・思想的対立"
+ },
+ {
+  "id": "fox-rel-xavier-mystique",
+  "content": "レイヴン・ダークホルムは子供の頃エグゼビア家に忍び込んだところをチャールズに見つかり、義理の兄妹のように育った。『ファースト・ジェネレーション』の終盤、レイヴンはエリックと共に去る道を選んだ。",
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [
+   "fox-char-xavier",
+   "fox-char-mystique"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-xavier",
+  "to_id": "fox-char-mystique",
+  "relation_type": "幼馴染・義理の兄妹的関係（First Class）"
+ },
+ {
+  "id": "fox-rel-magneto-mystique",
+  "content": "旧世界線ではミスティークはマグニートーの同志としてブラザーフッドで活動した。書き換えられた新世界線では、レイヴンはエグゼビア側に留まりX-MENの一員として戦った。",
+  "related_works": [
+   "X-Men (2000)",
+   "X-Men: The Last Stand (2006)",
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-magneto",
+   "fox-char-mystique"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-magneto",
+  "to_id": "fox-char-mystique",
+  "relation_type": "同志（旧世界線）→決別（新世界線）"
+ },
+ {
+  "id": "fox-rel-logan-jean",
+  "content": "ローガンはジーン・グレイに惹かれたが、ジーンの恋人はスコット・サマーズだった。フェニックスとして暴走したジーンを止めるため、ローガンは彼女の願いを受けて自らの手で命を絶った。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-jean"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-jean",
+  "relation_type": "惹かれ合うがジーンはスコットの恋人"
+ },
+ {
+  "id": "fox-rel-scott-jean",
+  "content": "スコット・サマーズとジーン・グレイは恋人同士で、X-MENの中心メンバーだった。ジーンはアルカリ湖で仲間を救って死に、後にフェニックスとして蘇った際にはスコットを殺害した。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [
+   "fox-char-cyclops",
+   "fox-char-jean"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-cyclops",
+  "to_id": "fox-char-jean",
+  "relation_type": "恋人・婚約"
+ },
+ {
+  "id": "fox-rel-logan-rogue",
+  "content": "ローガンは家出少女ローグを保護し、擬似的な父娘のような関係になった。ローグが重傷を負った際、ローガンは自分の再生能力を彼女に吸収させて救った。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-rogue"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-rogue",
+  "relation_type": "保護者・擬似父娘"
+ },
+ {
+  "id": "fox-rel-logan-victor",
+  "content": "『ウルヴァリン: X-MEN ZERO』では、ビクター・クリードはローガンの異母兄と描かれている。二人は長年にわたり共に戦争を戦ったが、ビクターの残忍さから決別した。",
+  "related_works": [
+   "X-Men Origins: Wolverine (2009)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-sabretooth"
+  ],
+  "classification": "FACT",
+  "source": "X-Men Origins: Wolverine (2009)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-sabretooth",
+  "relation_type": "異母兄弟（Origins）"
+ },
+ {
+  "id": "fox-rel-logan-stryker",
+  "content": "ウィリアム・ストライカーはローガンをウェポンX計画の実験台とし、骨格にアダマンチウムを注入した加害者である。ローガンはその実験で記憶の多くを失った。",
+  "related_works": [
+   "X-Men Origins: Wolverine (2009)",
+   "X2: X-Men United (2003)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-stryker"
+  ],
+  "classification": "FACT",
+  "source": "X-Men Origins: Wolverine (2009)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-stryker",
+  "relation_type": "実験の被害者と加害者"
+ },
+ {
+  "id": "fox-rel-logan-laura",
+  "content": "ローラ（X-23）はローガンのDNAから作られた遺伝子上の娘である。ローガンは彼女をトランシジェンの追跡から守り、命を落とす直前に父娘として認め合った。",
+  "related_works": [
+   "Logan (2017)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-laura"
+  ],
+  "classification": "FACT",
+  "source": "Logan (2017)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-laura",
+  "relation_type": "遺伝子上の父娘"
+ },
+ {
+  "id": "fox-rel-logan-xavier",
+  "content": "チャールズ・エグゼビアはローガンをX-MENに迎えた師であり、記憶を取り戻す手がかりを与えた。『LOGAN』では逆に、ローガンが認知症と発作に苦しむ老いたエグゼビアを介護していた。",
+  "related_works": [
+   "X-Men (2000)",
+   "Logan (2017)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-xavier"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-xavier",
+  "relation_type": "師弟・介護者と被介護者（Logan）"
+ },
+ {
+  "id": "fox-rel-quicksilver-magneto",
+  "content": "ピーター・マキシモフは、金属を操る男が自分の父だと母から聞かされていた。『アポカリプス』では父エリックを探して学園を訪れたが、本人に親子であることを明かさなかった。",
+  "related_works": [
+   "X-Men: Days of Future Past (2014)",
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-quicksilver",
+   "fox-char-magneto"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Days of Future Past (2014)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-quicksilver",
+  "to_id": "fox-char-magneto",
+  "relation_type": "親子（示唆・言及）"
+ },
+ {
+  "id": "fox-rel-bobby-rogue",
+  "content": "ボビー・ドレイクとローグは学園で出会って恋人同士になった。しかしローグの能力のため素肌に触れることができず、そのことが二人の関係の壁となった。",
+  "related_works": [
+   "X2: X-Men United (2003)",
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-iceman",
+   "fox-char-rogue"
+  ],
+  "classification": "FACT",
+  "source": "X2: X-Men United (2003)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-iceman",
+  "to_id": "fox-char-rogue",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "fox-rel-kitty-bobby",
+  "content": "センチネルに追われる未来の時間軸では、キティ・プライドとボビー・ドレイクは親密な関係にあり、共に生き残りのミュータントとして戦っていた。",
+  "related_works": [
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-kitty",
+   "fox-char-iceman"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Days of Future Past (2014)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-kitty",
+  "to_id": "fox-char-iceman",
+  "relation_type": "親密（DOFP未来）"
+ },
+ {
+  "id": "fox-rel-storm-xavier",
+  "content": "オロロ・マンロー（ストーム）はエグゼビアの弟子で、X-MENの中核として学園の運営を支えた。エグゼビアの死後も学園に残り、生徒たちを導いた。",
+  "related_works": [
+   "X-Men (2000)",
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-storm",
+   "fox-char-xavier"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-storm",
+  "to_id": "fox-char-xavier",
+  "relation_type": "弟子・後継校長格"
+ },
+ {
+  "id": "fox-rel-beast-xavier",
+  "content": "ハンク・マッコイはエグゼビアの盟友で、セレブロの開発など科学面を担った。エグゼビアが学園を閉ざしていた時期も、ハンクは彼に寄り添って支えた。",
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-beast",
+   "fox-char-xavier"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-beast",
+  "to_id": "fox-char-xavier",
+  "relation_type": "盟友・科学担当"
+ },
+ {
+  "id": "fox-rel-deadpool-colossus",
+  "content": "コロッサスはウェイド・ウィルソンを繰り返しX-MENに勧誘し、ヒーローとしての振る舞いを説いた。ウェイドは勧誘を拒みつつも、最終決戦ではコロッサスと共闘した。",
+  "related_works": [
+   "Deadpool (2016)",
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-deadpool",
+   "fox-char-colossus"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-deadpool",
+  "to_id": "fox-char-colossus",
+  "relation_type": "勧誘する側とされる側・共闘"
+ },
+ {
+  "id": "fox-rel-cable-deadpool",
+  "content": "未来から来たケーブルは、将来殺人者になる少年ラッセルを殺そうとしてデッドプールと敵対した。デッドプールがラッセルの未来を変えたことで、二人は共闘関係になった。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-cable",
+   "fox-char-deadpool"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-cable",
+  "to_id": "fox-char-deadpool",
+  "relation_type": "敵対→共闘"
+ },
+ {
+  "id": "fox-rel-apocalypse-horsemen",
+  "content": "アポカリプスは家族を殺されたエリック・レーンシャーの怒りにつけ込み、フォー・ホースメンの一人として勧誘した。エリックはアポカリプスの計画に加担したが、最終的には裏切ってX-MEN側についた。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-apocalypse",
+   "fox-char-magneto"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-apocalypse",
+  "to_id": "fox-char-magneto",
+  "relation_type": "フォー・ホースメンに勧誘"
+ },
+ {
+  "id": "fox-rel-shaw-erik",
+  "content": "セバスチャン・ショウは強制収容所で少年のエリックの母を殺害し、彼の能力を引き出した仇敵である。エリックは1962年、ショウの頭にコインを貫いて復讐を果たした。",
+  "related_works": [
+   "X-Men: First Class (2011)"
+  ],
+  "related_characters": [
+   "fox-char-shaw",
+   "fox-char-magneto"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-shaw",
+  "to_id": "fox-char-magneto",
+  "relation_type": "仇敵（母を殺害）"
+ },
+ {
+  "id": "fox-rel-darwin-shaw",
+  "content": "ダーウィンは適応能力を持つミュータントだったが、セバスチャン・ショウが体内にエネルギーを注ぎ込み、適応しきれずに死亡した。",
+  "related_works": [
+   "X-Men: First Class (2011)"
+  ],
+  "related_characters": [
+   "fox-char-darwin",
+   "fox-char-shaw"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-darwin",
+  "to_id": "fox-char-shaw",
+  "relation_type": "殺害された"
+ },
+ {
+  "id": "fox-rel-havok-cyclops",
+  "content": "アレックス・サマーズとスコット・サマーズは兄弟である。アレックスは能力を暴走させた弟スコットをエグゼビア学園へ連れて行った。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-havok",
+   "fox-char-cyclops"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-havok",
+  "to_id": "fox-char-cyclops",
+  "relation_type": "兄弟"
+ },
+ {
+  "id": "fox-rel-kayla-logan",
+  "content": "ケイラ・シルバーフォックスはローガンの恋人だったが、実はストライカーに雇われ、触れた相手を操る能力でローガンを監視していた。彼女は最終的にローガンを守って命を落とした。",
+  "related_works": [
+   "X-Men Origins: Wolverine (2009)"
+  ],
+  "related_characters": [
+   "fox-char-kayla",
+   "fox-char-wolverine"
+  ],
+  "classification": "FACT",
+  "source": "X-Men Origins: Wolverine (2009)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-kayla",
+  "to_id": "fox-char-wolverine",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "fox-rel-gambit-logan",
+  "content": "ローガンはストライカーの施設「アイランド」の場所を知るガンビットを訪ね、当初は戦いになった。その後ガンビットは飛行機でローガンを島まで運んで協力した。",
+  "related_works": [
+   "X-Men Origins: Wolverine (2009)"
+  ],
+  "related_characters": [
+   "fox-char-gambit",
+   "fox-char-wolverine"
+  ],
+  "classification": "FACT",
+  "source": "X-Men Origins: Wolverine (2009)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-gambit",
+  "to_id": "fox-char-wolverine",
+  "relation_type": "協力"
+ },
+ {
+  "id": "fox-rel-mariko-logan",
+  "content": "矢志田真理子は矢志田家の令嬢で、ローガンが日本でヤクザや父・信玄の陰謀から守った相手である。二人は恋愛関係になった。",
+  "related_works": [
+   "The Wolverine (2013)"
+  ],
+  "related_characters": [
+   "fox-char-mariko",
+   "fox-char-wolverine"
+  ],
+  "classification": "FACT",
+  "source": "The Wolverine (2013)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-mariko",
+  "to_id": "fox-char-wolverine",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "fox-rel-yashida-logan",
+  "content": "矢志田一郎は1945年の長崎でローガンに命を救われた。その後、老いた矢志田はローガンの再生能力を奪って延命しようと執着し、シルバー・サムライとして対峙した。",
+  "related_works": [
+   "The Wolverine (2013)"
+  ],
+  "related_characters": [
+   "fox-char-ichiro-yashida",
+   "fox-char-wolverine"
+  ],
+  "classification": "FACT",
+  "source": "The Wolverine (2013)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-ichiro-yashida",
+  "to_id": "fox-char-wolverine",
+  "relation_type": "命の恩人への執着"
+ },
+ {
+  "id": "fox-rel-trask-mystique",
+  "content": "ボリバル・トラスクはミュータント抹殺兵器センチネルの開発者で、ミスティークは1973年に彼を暗殺しようとした。彼女が捕らえられてDNAを解析されればセンチネルが完成する未来につながるため、ローガンらが阻止に動いた。",
+  "related_works": [
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-trask-dofp",
+   "fox-char-mystique"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Days of Future Past (2014)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-trask-dofp",
+  "to_id": "fox-char-mystique",
+  "relation_type": "ミュータント抹殺計画と暗殺未遂"
+ },
+ {
+  "id": "fox-rel-vanessa-wade",
+  "content": "ヴァネッサ・カーライルはウェイド・ウィルソンの恋人で婚約者である。『デッドプール2』冒頭で殺害されたが、ウェイドがタイムトラベルでその死を回避した。",
+  "related_works": [
+   "Deadpool (2016)"
+  ],
+  "related_characters": [
+   "fox-char-vanessa",
+   "fox-char-deadpool"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-vanessa",
+  "to_id": "fox-char-deadpool",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "fox-rel-ajax-wade",
+  "content": "フランシス・フリーマン（エイジャックス）はウェイドに実験を行い、再生能力と引き換えに全身の火傷のような容貌を与えた加害者である。ウェイドは治療法を求めて彼を追い続けた。",
+  "related_works": [
+   "Deadpool (2016)"
+  ],
+  "related_characters": [
+   "fox-char-ajax",
+   "fox-char-deadpool"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-ajax",
+  "to_id": "fox-char-deadpool",
+  "relation_type": "実験の加害者と被害者"
+ },
+ {
+  "id": "fox-rel-negasonic-yukio",
+  "content": "ネガソニック・ティーンエイジ・ウォーヘッドとユキオは恋人同士で、『デッドプール2』では共にX-MENの訓練生として登場した。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-negasonic",
+   "fox-char-yukio-dp2"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-negasonic",
+  "to_id": "fox-char-yukio-dp2",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "fox-rel-domino-wade",
+  "content": "ドミノは幸運を操る能力を持つ傭兵で、デッドプールが結成したX-フォースの一員となった。彼女はラッセルの護送任務でウェイドと共闘した。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-domino",
+   "fox-char-deadpool"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-domino",
+  "to_id": "fox-char-deadpool",
+  "relation_type": "X-フォースの仲間"
+ },
+ {
+  "id": "fox-rel-firefist-cable",
+  "content": "ケーブルは、将来ファイアフィストとなったラッセル・コリンズに家族を殺されたため、少年のラッセルを殺しに未来から来た。デッドプールの介入でラッセルが殺人を思いとどまり、未来は書き換えられた。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-firefist",
+   "fox-char-cable"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-firefist",
+  "to_id": "fox-char-cable",
+  "relation_type": "将来の仇敵→改変"
+ },
+ {
+  "id": "fox-rel-pierce-laura",
+  "content": "ドナルド・ピアースはトランシジェンの警備責任者で、実験体ローラ（X-23）を追跡した。彼はローガンとの戦いで命を落とした。",
+  "related_works": [
+   "Logan (2017)"
+  ],
+  "related_characters": [
+   "fox-char-pierce",
+   "fox-char-laura"
+  ],
+  "classification": "FACT",
+  "source": "Logan (2017)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-pierce",
+  "to_id": "fox-char-laura",
+  "relation_type": "追跡者と被験者"
+ },
+ {
+  "id": "fox-rel-x24-logan",
+  "content": "X-24はローガンのDNAから作られたクローンで、再生能力と爪を持つ。X-24はエグゼビアを殺害し、最終的にローガン本人をも死に至らしめた。",
+  "related_works": [
+   "Logan (2017)"
+  ],
+  "related_characters": [
+   "fox-char-x24",
+   "fox-char-wolverine"
+  ],
+  "classification": "FACT",
+  "source": "Logan (2017)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-x24",
+  "to_id": "fox-char-wolverine",
+  "relation_type": "クローンとオリジナル"
+ },
+ {
+  "id": "fox-rel-vuk-jean",
+  "content": "ヴークはD'バリ族の指導者で、ジーン・グレイに宿ったフェニックス・フォースの力を奪おうと狙った。ジーンは最終的にヴークを倒し、宇宙へ去った。",
+  "related_works": [
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [
+   "fox-char-vuk",
+   "fox-char-jean"
+  ],
+  "classification": "FACT",
+  "source": "Dark Phoenix (2019)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-vuk",
+  "to_id": "fox-char-jean",
+  "relation_type": "フォースの力を狙う敵対"
+ },
+ {
+  "id": "fox-rel-dani-rahne",
+  "content": "ダニエル・ムーンスターとレイン・シンクレアは施設で出会った仲間で、恋愛関係になった。二人は他の若いミュータントたちと共に施設の恐怖に立ち向かった。",
+  "related_works": [
+   "The New Mutants (2020)"
+  ],
+  "related_characters": [
+   "fox-char-dani",
+   "fox-char-rahne"
+  ],
+  "classification": "FACT",
+  "source": "The New Mutants (2020)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-dani",
+  "to_id": "fox-char-rahne",
+  "relation_type": "恋人・仲間"
+ },
+ {
+  "id": "fox-rel-reyes-dani",
+  "content": "セシリア・レイエス博士はダニエルら若いミュータントを収容する施設の管理者で、患者たちを監視していた。実際にはエセックス社のために彼らを兵器化する計画に関わっていた。",
+  "related_works": [
+   "The New Mutants (2020)"
+  ],
+  "related_characters": [
+   "fox-char-reyes",
+   "fox-char-dani"
+  ],
+  "classification": "FACT",
+  "source": "The New Mutants (2020)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-reyes",
+  "to_id": "fox-char-dani",
+  "relation_type": "管理者と患者"
+ },
+ {
+  "id": "fox-rel-pyro-iceman",
+  "content": "ジョン・アラーダイス（パイロ）とボビー・ドレイクは学園の旧友だった。パイロはマグニートーのもとへ去り、『ファイナル ディシジョン』では二人は敵として戦った。",
+  "related_works": [
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-pyro",
+   "fox-char-iceman"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: The Last Stand (2006)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-pyro",
+  "to_id": "fox-char-iceman",
+  "relation_type": "旧友・対立"
+ },
+ {
+  "id": "fox-rel-angel-father",
+  "content": "ジミー（リーチ）の能力を基に、ウォーレン・ワージントン3世の父の企業がミュータントの能力を消す「キュア」を開発した。ウォーレンはキュアの接種を直前で拒み、翼を広げて飛び去った。直接の対決ではなく、キュアを巡る構図上の関係である。",
+  "related_works": [
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-angel-x3",
+   "fox-char-leech"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: The Last Stand (2006)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "from_id": "fox-char-angel-x3",
+  "to_id": "fox-char-leech",
+  "relation_type": "キュアを巡る対立の構図"
+ },
+ {
+  "id": "fox-rel-xavier-jean",
+  "content": "チャールズ・エグゼビアとジーン・グレイは師弟。エグゼビアはジーンの力を恐れて過去の記憶に蓋をしていたことがダーク・フェニックスで明かされ、ジーンの不信を招いた。",
+  "related_works": [
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [
+   "fox-char-xavier",
+   "fox-char-jean"
+  ],
+  "classification": "FACT",
+  "source": "Dark Phoenix (2019)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-xavier",
+  "to_id": "fox-char-jean",
+  "relation_type": "師弟"
+ },
+ {
+  "id": "fox-rel-laura-gabriela",
+  "content": "ローラとガブリエラ・ロペスは、ガブリエラがローラを施設から逃がしてローガンの元へ連れて行こうとした保護者と子供の間柄。ガブリエラはリーバーに殺された。",
+  "related_works": [
+   "Logan (2017)"
+  ],
+  "related_characters": [
+   "fox-char-laura",
+   "fox-char-gabriela"
+  ],
+  "classification": "FACT",
+  "source": "Logan (2017)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-laura",
+  "to_id": "fox-char-gabriela",
+  "relation_type": "保護者"
+ },
+ {
+  "id": "fox-rel-cable-scott",
+  "content": "ケーブル（ネイサン・サマーズ）とスコット・サマーズ／ジーン・グレイの親子関係は、原作では親子だがDeadpool 2本編では明言されておらずUNKNOWN。サマーズ姓が示唆するに留まる。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-cable",
+   "fox-char-cyclops"
+  ],
+  "classification": "UNKNOWN",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-cable",
+  "to_id": "fox-char-cyclops",
+  "relation_type": "親子関係は未明言"
+ },
+ {
+  "id": "fox-rel-raven-kurt",
+  "content": "レイヴン・ダークホルム／ミスティークとカート・ワグナー／ナイトクローラーの親子関係は、原作コミックでは母子だがFOX映画本編では明言されておらずUNKNOWN。アポカリプスでミスティークが若いカートを救う示唆がある。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-mystique",
+   "fox-char-nightcrawler"
+  ],
+  "classification": "UNKNOWN",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-mystique",
+  "to_id": "fox-char-nightcrawler",
+  "relation_type": "親子関係は未明言"
+ },
+ {
+  "classification": "UNKNOWN",
+  "confidence": "high",
+  "content": "ショーン・キャシディ／バンシーとテリー・キャシディ／セイリーンは、原作コミックでは父娘だが、FOX映画本編では親子関係は明言されておらずUNKNOWN。同姓で同じ超音波系の能力を持つことが示唆に留まる。『デッドプール2』のブラック・トム・キャシディとの血縁も映画では明言されていない。",
+  "from_id": "fox-char-banshee",
+  "id": "fox-rel-banshee-siryn",
+  "related_characters": [
+   "fox-char-banshee",
+   "fox-char-siryn"
+  ],
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "X2: X-Men United (2003)",
+   "X-Men: The Last Stand (2006)"
+  ],
+  "relation_type": "親子関係は未明言",
+  "source": "X-Men: First Class (2011)",
+  "to_id": "fox-char-siryn",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "スコット・サマーズ／サイクロップスはエグゼビアの弟子で、旧世界線ではX-MENのリーダー格として学園を支えた。書き換えられた新世界線でも若きX-MENの中心となったが、『ダーク・フェニックス』ではジーンの記憶を封じていたエグゼビアへの不信やレイヴンの死を巡り、スコットはエグゼビアと対立した。",
+  "from_id": "fox-char-xavier",
+  "id": "fox-rel-xavier-scott",
+  "related_characters": [
+   "fox-char-xavier",
+   "fox-char-cyclops"
+  ],
+  "related_works": [
+   "X-Men (2000)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ],
+  "relation_type": "師弟（X-MENリーダー格）",
+  "source": "X-Men (2000)",
+  "to_id": "fox-char-cyclops",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "fox-rel-xavier-moira",
+  "content": "モイラ・マクタガートはCIAエージェントとして1962年にチャールズ・エグゼビアと出会い、セバスチャン・ショウに対抗するミュータント集めに協力した。キューバ危機の後、チャールズは学園の秘密を守るためモイラの記憶を消した。『アポカリプス』で再会した際、チャールズは彼女の記憶を戻した。",
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-xavier",
+   "fox-char-moira"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-xavier",
+  "to_id": "fox-char-moira",
+  "relation_type": "協力・旧知"
+ },
+ {
+  "id": "fox-rel-magneto-magda",
+  "content": "マグダ・レーンシャーは新世界線でエリックがポーランドで暮らした妻で、娘ニーナの母。エリックの正体が露見して警官隊が来た際の騒動で、マグダとニーナは放たれた矢に当たって命を落とし、その喪失がエリックを再びマグニートーへ戻す引き金となった。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-magneto",
+   "fox-char-magda"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-magneto",
+  "to_id": "fox-char-magda",
+  "relation_type": "夫婦（妻は故人）"
+ },
+ {
+  "id": "fox-rel-cable-hope",
+  "content": "ホープは未来から来たケーブル（ネイサン・サマーズ）の娘。ケーブルが来た未来では成人したラッセル・コリンズに母と共に殺害されており、それがケーブルが少年ラッセルを殺しに現代へ来た理由だった。未来が変わったことで母娘の死は回避された。映画版では姓・能力・ミュータントか否かは明言されていない。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-cable",
+   "fox-char-hope"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-cable",
+  "to_id": "fox-char-hope",
+  "relation_type": "父娘"
+ },
+ {
+  "id": "fox-rel-deadpool-weasel",
+  "content": "ウィーゼルは傭兵バー「シスター・マーガレット」の経営者で、ウェイド・ウィルソンの友人。仕事の仲介や武器の手配でウェイドを支援し、『Deadpool 2』ではX-フォース結成の面接にも協力した。",
+  "related_works": [
+   "Deadpool (2016)",
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-deadpool",
+   "fox-char-weasel"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-deadpool",
+  "to_id": "fox-char-weasel",
+  "relation_type": "親友・相棒"
+ },
+ {
+  "id": "fox-rel-stryker-jason",
+  "content": "ジェイソン・ストライカーはウィリアム・ストライカーの息子で、幻覚を見せる精神操作能力を持つミュータント。父は息子を救うのではなく車椅子生活のまま兵器として利用し、セレブロを通じてミュータント抹殺を企てる道具にした。",
+  "related_works": [
+   "X2: X-Men United (2003)"
+  ],
+  "related_characters": [
+   "fox-char-stryker",
+   "fox-char-jason-stryker"
+  ],
+  "classification": "FACT",
+  "source": "X2: X-Men United (2003)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-stryker",
+  "to_id": "fox-char-jason-stryker",
+  "relation_type": "父子（息子を利用）"
+ },
+ {
+  "id": "fox-rel-magneto-nina",
+  "content": "ニーナ・レーンシャーは新世界線でエリックと妻マグダの間に生まれた娘で、動物と意思疎通するミュータント。ポーランドで正体が露見した際の騒動で母マグダと共に放たれた矢に当たって命を落とし、その喪失がエリックを再びマグニートーへ戻す引き金となった。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-magneto",
+   "fox-char-nina"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-magneto",
+  "to_id": "fox-char-nina",
+  "relation_type": "父娘（娘は故人）"
+ },
+ {
+  "id": "fox-rel-logan-cyclops",
+  "content": "ローガンとスコット・サマーズはX-MENの仲間だが、ジーン・グレイをめぐって反目し合った。旧世界線ではスコットはジーンに殺されたが、時間改変後の世界では生存が確認されている。",
+  "related_works": [
+   "X-Men (2000)",
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-cyclops"
+  ],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-cyclops",
+  "relation_type": "仲間・恋敵"
+ },
+ {
+  "id": "fox-rel-beast-mystique",
+  "content": "ハンク・マッコイとレイヴン・ダークホルムはファースト・ジェネレーションで若いミュータント同士として惹かれ合い、姿を隠そうとするハンクにレイヴンは本来の姿を受け入れるよう促した。キューバ危機後に進路は分かれたが、新世界線では共にX-MEN側で活動し、ダーク・フェニックスでのレイヴンの死はハンクを深く動揺させた。",
+  "related_works": [
+   "X-Men: First Class (2011)",
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [
+   "fox-char-beast",
+   "fox-char-mystique"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: First Class (2011)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-beast",
+  "to_id": "fox-char-mystique",
+  "relation_type": "旧知・惹かれ合った仲間"
+ },
+ {
+  "id": "fox-rel-deadpool-blind-al",
+  "content": "ブラインド・アルはウェイド・ウィルソンの同居人で、毒舌を交わしながら共同生活を送る友人である。ウェイドが窮地に陥った際には助言を与えることもある。",
+  "related_works": [
+   "Deadpool (2016)",
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-deadpool",
+   "fox-char-blind-al"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-deadpool",
+  "to_id": "fox-char-blind-al",
+  "relation_type": "同居人・友人"
+ },
+ {
+  "id": "fox-rel-apocalypse-storm",
+  "content": "アポカリプスはカイロで暮らしていた若きオロロ・マンローの力を増幅し、フォー・ホースメンの一人として勧誘した。オロロは最終決戦でアポカリプスに離反し、X-MENに加わった。",
+  "related_works": [
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [
+   "fox-char-apocalypse",
+   "fox-char-storm"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: Apocalypse (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-apocalypse",
+  "to_id": "fox-char-storm",
+  "relation_type": "フォー・ホースメンに勧誘→離反"
+ },
+ {
+  "id": "fox-rel-deadpool-firefist",
+  "content": "ウェイド・ウィルソンは、将来殺人者になる未来を変えるためケーブルに狙われた少年ラッセル・コリンズを守ろうとした。ウェイドの自己犠牲を受け、ラッセルは孤児院の院長を殺さない道を選んだ。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-deadpool",
+   "fox-char-firefist"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-deadpool",
+  "to_id": "fox-char-firefist",
+  "relation_type": "保護者・師弟的"
+ },
+ {
+  "id": "fox-rel-colossus-negasonic",
+  "content": "コロッサスはX-MEN研修生ネガソニック・ティーンエイジ・ウォーヘッドの指導役で、ウェイドを諭す際にも彼女を連れて現れた。真面目なコロッサスと反抗的なエリーは対照的だが、戦いでは息の合った共闘を見せた。",
+  "related_works": [
+   "Deadpool (2016)",
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [
+   "fox-char-colossus",
+   "fox-char-negasonic"
+  ],
+  "classification": "FACT",
+  "source": "Deadpool (2016)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-colossus",
+  "to_id": "fox-char-negasonic",
+  "relation_type": "師弟"
+ },
+ {
+  "id": "fox-rel-warren-father-son",
+  "content": "ウォーレン・ワージントン2世は、翼を持つ息子ウォーレン3世を「治す」ためミュータント・キュアの開発を進めた。息子は翼の切除を拒んで家を出たが、後にキュア反対派に襲われた父を救った。",
+  "related_works": [
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [
+   "fox-char-warren-worthington-2",
+   "fox-char-angel-x3"
+  ],
+  "classification": "FACT",
+  "source": "X-Men: The Last Stand (2006)",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "from_id": "fox-char-warren-worthington-2",
+  "to_id": "fox-char-angel-x3",
+  "relation_type": "父子（旧世界線）"
+ },
+ {
+  "id": "fox-rel-firefist-hope",
+  "content": "ラッセル・コリンズ（ファイアフィスト）はケーブルの娘ホープの死の原因となった未来の出来事に関わる。",
+  "related_works": [
+   "デッドプール2"
+  ],
+  "related_characters": [
+   "fox-char-firefist",
+   "fox-char-hope"
+  ],
+  "classification": "FACT",
+  "source": "デッドプール2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-firefist",
+  "to_id": "fox-char-hope",
+  "relation_type": "未来で関わった相手"
+ },
+ {
+  "id": "fox-rel-deadpool-buck",
+  "content": "バックはウェイド・ウィルソンの知人で、タクシー運転手ドーピンダーの親戚である。",
+  "related_works": [
+   "デッドプール2"
+  ],
+  "related_characters": [
+   "fox-char-deadpool",
+   "fox-char-buck"
+  ],
+  "classification": "FACT",
+  "source": "デッドプール2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-deadpool",
+  "to_id": "fox-char-buck",
+  "relation_type": "知人"
+ },
+ {
+  "id": "fox-rel-weasel-buck",
+  "content": "バックはウィーゼルの知人である。",
+  "related_works": [
+   "デッドプール2"
+  ],
+  "related_characters": [
+   "fox-char-weasel",
+   "fox-char-buck"
+  ],
+  "classification": "FACT",
+  "source": "デッドプール2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-weasel",
+  "to_id": "fox-char-buck",
+  "relation_type": "知人"
+ },
+ {
+  "id": "fox-rel-logan-thomas",
+  "content": "ローガンの実父はトーマス・ローガン。1845年にジョン・ハウレットを殺し、直後に覚醒したジェームズに殺された。",
+  "related_works": [
+   "ウルヴァリン: X-MEN ZERO"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-thomas-logan"
+  ],
+  "classification": "FACT",
+  "source": "ウルヴァリン: X-MEN ZERO",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-thomas-logan",
+  "relation_type": "実の父子（父は故人）"
+ },
+ {
+  "id": "fox-rel-logan-john",
+  "content": "ローガンの育ての父はジョン・ハウレット。1845年にトーマス・ローガンに殺害された。",
+  "related_works": [
+   "ウルヴァリン: X-MEN ZERO"
+  ],
+  "related_characters": [
+   "fox-char-wolverine",
+   "fox-char-john-howlett"
+  ],
+  "classification": "FACT",
+  "source": "ウルヴァリン: X-MEN ZERO",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-wolverine",
+  "to_id": "fox-char-john-howlett",
+  "relation_type": "養父子（父は故人）"
+ },
+ {
+  "id": "fox-rel-jean-john",
+  "content": "ジーンの父はジョン・グレイ。",
+  "related_works": [
+   "ダーク・フェニックス"
+  ],
+  "related_characters": [
+   "fox-char-jean",
+   "fox-char-john-grey"
+  ],
+  "classification": "FACT",
+  "source": "ダーク・フェニックス",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-jean",
+  "to_id": "fox-char-john-grey",
+  "relation_type": "父娘"
+ },
+ {
+  "id": "fox-rel-jean-elaine",
+  "content": "ジーンの母はエレイン・グレイ。幼いジーンの能力暴走で事故死した。",
+  "related_works": [
+   "ダーク・フェニックス"
+  ],
+  "related_characters": [
+   "fox-char-jean",
+   "fox-char-elaine-grey"
+  ],
+  "classification": "FACT",
+  "source": "ダーク・フェニックス",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-jean",
+  "to_id": "fox-char-elaine-grey",
+  "relation_type": "母娘（母は故人）"
+ },
+ {
+  "id": "fox-rel-shingen-ichiro",
+  "content": "信玄の父は矢志田一郎。",
+  "related_works": [
+   "ウルヴァリン: SAMURAI"
+  ],
+  "related_characters": [
+   "fox-char-shingen",
+   "fox-char-ichiro-yashida"
+  ],
+  "classification": "FACT",
+  "source": "ウルヴァリン: SAMURAI",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-shingen",
+  "to_id": "fox-char-ichiro-yashida",
+  "relation_type": "父子"
+ },
+ {
+  "id": "fox-rel-mariko-shingen",
+  "content": "真理子の父は矢志田信玄。",
+  "related_works": [
+   "ウルヴァリン: SAMURAI"
+  ],
+  "related_characters": [
+   "fox-char-mariko",
+   "fox-char-shingen"
+  ],
+  "classification": "FACT",
+  "source": "ウルヴァリン: SAMURAI",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-mariko",
+  "to_id": "fox-char-shingen",
+  "relation_type": "父娘"
+ },
+ {
+  "id": "fox-rel-mariko-ichiro",
+  "content": "真理子の祖父は矢志田一郎。",
+  "related_works": [
+   "ウルヴァリン: SAMURAI"
+  ],
+  "related_characters": [
+   "fox-char-mariko",
+   "fox-char-ichiro-yashida"
+  ],
+  "classification": "FACT",
+  "source": "ウルヴァリン: SAMURAI",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "fox-char-mariko",
+  "to_id": "fox-char-ichiro-yashida",
+  "relation_type": "祖父と孫娘"
+ }
+]

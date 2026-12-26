@@ -1,0 +1,684 @@
+[
+  {
+    "id": "def-event-union-allied",
+    "content": "ユニオン・アライド建設で経理を担当していたカレン・ペイジは、年金基金の不正を示すファイルを見つけた。その直後、同僚ダニエル・フィッシャー殺害の容疑をかけられて逮捕され、マットとフォギーが弁護を引き受けた。容疑は晴れたが、カレンは不正の背後にいる存在を追い続け、記者ベン・ユーリックと協力して調査を進めた。ユニオン・アライドは、表に出ない犯罪王ウィルソン・フィスクの資金洗浄の受け皿だった。",
+    "related_works": [
+      "デアデビル シーズン1"
+    ],
+    "related_characters": [
+      "def-char-karen-page",
+      "def-char-daredevil",
+      "def-char-wilson-fisk"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "ユニオン・アライドの不正発覚"
+  },
+  {
+    "id": "def-event-fisk-arrest-s1",
+    "content": "ホフマン刑事の証言により逮捕状が出たフィスクは、護送中に部下の襲撃で逃走を図った。新しい赤いスーツを纏ったデアデビルが路地で彼と対決し、激しい格闘の末にフィスクを打ち倒して警察に引き渡した。フィスクは刑務所へ送られ、ヘルズ・キッチンの裏社会を支配していた彼の帝国は崩れた。恋人ヴァネッサは彼から指輪を受け取り、国外へ去った。",
+    "related_works": [
+      "デアデビル シーズン1"
+    ],
+    "related_characters": [
+      "def-char-daredevil",
+      "def-char-wilson-fisk"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "フィスク逮捕（シーズン1）"
+  },
+  {
+    "id": "def-event-kilgrave-control",
+    "content": "キルグレイヴは声による命令で人を操る能力を持ち、ジェシカを8か月間支配して、ルーク・ケイジの妻リーヴァ・コナーズを殺害させた。バス事故を機にジェシカは支配を振り切ったが、キルグレイヴは生き延び、ホープ・シュロットマンに両親を殺させるなど犯罪を重ねた。ジェシカは彼の支配に耐性を持つようになり、最後は操られているふりをして油断させ、桟橋でキルグレイヴの首を折って殺害した。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン1"
+    ],
+    "related_characters": [
+      "def-char-jessica-jones",
+      "def-char-kilgrave"
+    ],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "キルグレイヴによるジェシカ支配と解放"
+  },
+  {
+    "id": "def-event-punisher-debut",
+    "content": "家族を殺されたフランク・キャッスルは、パニッシャーとしてギャングを次々と処刑し、デアデビルとも衝突した。逮捕された彼はネルソン＆マードックの弁護で裁判に臨んだが、自ら有罪を認める発言をして刑務所へ送られた。刑務所ではフィスクの手引きで脱獄し、家族殺害の黒幕「ブラックミス」を追った。カレンは彼の過去と事件の真相を調べ続けた。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-daredevil",
+      "def-char-karen-page"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "パニッシャーの処刑と裁判"
+  },
+  {
+    "id": "def-event-elektra-death",
+    "content": "ヤミノテとの屋上での戦いで、ノブがマットへ放ったサイをエレクトラが身を挺して受け、致命傷を負った。彼女はマットの腕の中で息を引き取り、埋葬された。しかしヤミノテは彼女の遺体を掘り起こして回収し、石棺の中で「ブラック・スカイ」として蘇生させる準備を進めた。エレクトラの死はマットに深い傷を残した。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [
+      "def-char-elektra",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "エレクトラの死"
+  },
+  {
+    "id": "def-event-harlem-paradise",
+    "content": "武器取引を巡る抗争の中、ルーク・ケイジはハーレムを牛耳るコットンマウス、その従妹で政治家のマライア・ディラード、そして強化弾「ユダ」を使うダイアモンドバックことウィリス・ストライカーと対決した。コットンマウスはマライアに殺害され、ストライカーはルークの異母兄であることが判明した。ルークはハーレムの人々を守って戦い抜いたが、過去の脱獄の件で逮捕された。",
+    "related_works": [
+      "ルーク・ケイジ シーズン1"
+    ],
+    "related_characters": [
+      "def-char-luke-cage",
+      "def-char-cottonmouth",
+      "def-char-mariah-dillard"
+    ],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "ハーレムの抗争"
+  },
+  {
+    "id": "def-event-danny-return",
+    "content": "飛行機事故で両親を失い、クン・ルンで修行したダニー・ランドは、15年ぶりにニューヨークへ戻った。ランド社の共同経営者ウォードとジョイは彼の生存を信じず、ダニーは会社の権利を取り戻す争いに巻き込まれた。同時に、ヤミノテがランド社を通じて麻薬を流通させていることを知り、コリーン・ウィングとともに戦うことになった。死んだはずのハロルド・ミーチャムが密かに生きていたことも判明した。",
+    "related_works": [
+      "アイアン・フィスト シーズン1"
+    ],
+    "related_characters": [
+      "def-char-iron-fist",
+      "def-char-colleen-wing"
+    ],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "ダニーの帰還"
+  },
+  {
+    "id": "def-event-defenders-formation",
+    "content": "ヤミノテの5本の指がニューヨークに集結する中、マット、ジェシカ、ルーク、ダニーはそれぞれの調査からミッドランド・サークルへ辿り着き、成り行きで共闘することになった。スティックの導きもあり、4人はレストランで話し合い、ヤミノテに対抗するチーム「ディフェンダーズ」として集結した。蘇生したエレクトラがブラック・スカイとして敵側に立っていた。",
+    "related_works": [
+      "ディフェンダーズ"
+    ],
+    "related_characters": [
+      "def-char-daredevil",
+      "def-char-jessica-jones",
+      "def-char-luke-cage",
+      "def-char-iron-fist"
+    ],
+    "classification": "FACT",
+    "source": "ディフェンダーズ",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "ディフェンダーズ結成"
+  },
+  {
+    "id": "def-event-midland-collapse",
+    "content": "ヤミノテはミッドランド・サークルの地下に眠る物質（ドラゴンの骨）を手に入れるため、ニューヨークの破壊も辞さない計画を進めた。ディフェンダーズは地下で戦い、建物は爆破されて崩壊した。マットはエレクトラとともに地下に残って生死不明となり、後に修道院で目覚めた。ミスティ・ナイトはこの戦いで右腕に重傷を負い、後に義手となった。",
+    "related_works": [
+      "ディフェンダーズ"
+    ],
+    "related_characters": [
+      "def-char-daredevil",
+      "def-char-elektra",
+      "def-char-alexandra-reid"
+    ],
+    "classification": "FACT",
+    "source": "ディフェンダーズ",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "ミッドランド・サークル崩壊"
+  },
+  {
+    "id": "def-event-fisk-release-s3",
+    "content": "フィスクはFBIとの取引で刑務所を出て、監視付きで高級ホテルに移り、裏ではFBI捜査官たちを操って再び裏社会を掌握した。彼はポインデクスターにデアデビルのスーツを着せて暴れさせ、デアデビルへの世論を悪化させた。マットは最終決戦でフィスクを追い詰め、ヴァネッサの安全を条件に彼を刑務所へ戻させた。ポインデクスターは脊椎を損傷し、手術を受けた。",
+    "related_works": [
+      "デアデビル シーズン3"
+    ],
+    "related_characters": [
+      "def-char-wilson-fisk",
+      "def-char-daredevil",
+      "def-char-bullseye"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン3",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "フィスク釈放と再逮捕"
+  },
+  {
+    "id": "def-event-castle-revenge",
+    "content": "マイクロことデヴィッド・リーバーマンの協力で、フランクは家族殺害がアフガニスタンでの違法作戦の口封じだったことを知った。黒幕はCIAのウィリアム・ローリンズであり、親友ビリー・ルッソも裏切っていた。フランクはローリンズを殺害し、回転木馬の前でビリーと対決して顔面を鏡に叩きつけたが、殺さずに生かした。フランクは恩赦を受け、ピート・カスティリオーネとして新たな生活を始めた。",
+    "related_works": [
+      "パニッシャー シーズン1"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-billy-russo"
+    ],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン1",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "キャッスル家の真相と復讐"
+  },
+  {
+    "id": "def-event-trish-fall",
+    "content": "実験により身体能力を得たトリシュ・ウォーカーは、正義感から私刑に走り、殺人を重ねるようになった。連続殺人犯サリンジャーをも殺害し、ジェシカとの対立は決定的となった。ジェシカはトリシュを止めるため戦い、彼女を拘束した。トリシュはラフト刑務所へ送られ、ジェシカは親友を失う結果となった。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン3"
+    ],
+    "related_characters": [
+      "def-char-trish-walker",
+      "def-char-jessica-jones"
+    ],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン3",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "トリシュの暴走と逮捕"
+  },
+  {
+    "id": "def-event-colleen-iron-fist",
+    "content": "ダヴォスにアイアン・フィストの力を奪われたダニーは、力を取り戻す儀式の受け手としてコリーンを選んだ。儀式によりコリーンの腕に紋章が現れ、彼女は新たなアイアン・フィストとなった。コリーンは気を刀に宿して白く輝く拳を操り、ダヴォスを破った。ダニーは自分の使命を見つめ直し、ウォードとともに旅に出た。",
+    "related_works": [
+      "アイアン・フィスト シーズン2"
+    ],
+    "related_characters": [
+      "def-char-colleen-wing",
+      "def-char-iron-fist"
+    ],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン2",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17",
+    "name": "コリーンへのアイアン・フィスト継承"
+  },
+  {
+    "id": "def-event-born-again-foggy-death",
+    "name": "フォギー・ネルソンの死とマットのデアデビル引退",
+    "content": "デアデビル：ボーン・アゲイン冒頭、ベンジャミン・ポインデクスター（ブルズアイ）の襲撃でフォギー・ネルソンが死亡。マットはポインデクスターを突き落としたことをきっかけにデアデビルとしての活動をやめ、弁護士業に専念する。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-daredevil",
+      "def-char-foggy-nelson",
+      "def-char-bullseye",
+      "def-char-karen-page"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-born-again-fisk-mayor",
+    "name": "ウィルソン・フィスクのニューヨーク市長当選",
+    "content": "ウィルソン・フィスクがニューヨーク市長に当選し、自警団員への取り締まり強化を掲げる。マットは連続殺人犯ミューズの事件をきっかけにデアデビルとして復帰し、市長となったフィスクとの対立が再燃する。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-wilson-fisk",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-wesley-death",
+    "name": "ウェズリー殺害とベン・ユーリック殺害",
+    "content": "カレンはフィスクの右腕ジェームズ・ウェズリーに拉致され、脅迫を受けたが、隙を突いて彼の銃を奪い射殺した。一方、記者ベン・ユーリックはフィスクの母親を訪ねて彼の過去を知り、フィスクの警告を破って記事を書こうとした。フィスクはベンの自宅を訪れ、彼を絞殺した。二つの死は、カレンとマットらに深い影を落とした。",
+    "related_works": [
+      "デアデビル シーズン1"
+    ],
+    "related_characters": [
+      "def-char-karen-page",
+      "def-char-james-wesley",
+      "def-char-wilson-fisk",
+      "def-char-ben-urich"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン1",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-nobu-death",
+    "name": "吉岡信の死とエレクトラ蘇生",
+    "content": "ヤミノテとの最終戦でエレクトラがマットを庇って死亡し、マットはノブを屋上から突き落とした。スティックがノブの首を刎ねてとどめを刺し、ヤミノテの指導者の一人は倒れた。しかしヤミノテはエレクトラの遺体を回収し、石棺で蘇生させた。蘇ったエレクトラはブラック・スカイとしてディフェンダーズの前に立ちはだかることになった。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [
+      "def-char-daredevil",
+      "def-char-elektra",
+      "def-char-nobu-yoshioka"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-bullseye-church",
+    "name": "教会襲撃とランタム神父の死",
+    "content": "フィスクの命を受けたポインデクスターは、デアデビルのスーツを着てクリントン教会を襲撃し、カレンを狙った。マットが応戦したが、ポインデクスターの投げた警棒がカレンへ向かい、ランタム神父が身を挺して受けて死亡した。ランタム神父はマットの母親マギーの秘密を知る人物でもあり、その死はマットを深く打ちのめした。",
+    "related_works": [
+      "デアデビル シーズン3"
+    ],
+    "related_characters": [
+      "def-char-bullseye",
+      "def-char-paul-lantom",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン3",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-nadeem-confession",
+    "name": "ナディームの告発と死",
+    "content": "FBI捜査官レイ・ナディームは、借金と家族への脅迫によりフィスクに操られていた。彼は良心の呵責から、フィスクの犯罪を告発する動画を録画して家族に託した。その後、ナディームはフィスクの命を受けたポインデクスターに自宅で殺害された。残された告発動画は、マットとフォギーがフィスクを追い詰める切り札となった。",
+    "related_works": [
+      "デアデビル シーズン3"
+    ],
+    "related_characters": [
+      "def-char-ray-nadeem",
+      "def-char-wilson-fisk",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン3",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-alisa-death",
+    "name": "アリサ・ジョーンズの死",
+    "content": "ジェシカの母アリサは、IGHの実験で生き延びて超人的な力と不安定な精神を抱えていた。ジェシカは母と逃亡生活を送ろうとしたが、遊園地でトリシュがアリサを射殺した。トリシュはジェシカを守るためと主張したが、この一件は二人の間に決定的な亀裂を生み、トリシュの暴走への布石となった。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン2"
+    ],
+    "related_characters": [
+      "def-char-alisa-jones",
+      "def-char-trish-walker",
+      "def-char-jessica-jones"
+    ],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-salinger-arrest",
+    "name": "サリンジャー逮捕とトリシュ拘束",
+    "content": "超能力者を狙う連続殺人犯グレゴリー・サリンジャーは、トリシュの母ドロシーを殺害するなどジェシカを追い詰めた。ジェシカはサリンジャーを捕らえたが、トリシュが彼を殺害してしまった。私刑を止められないトリシュとジェシカは対決し、トリシュは拘束されてラフト刑務所へ送られた。ジェシカは親友を刑務所へ送る選択をした。",
+    "related_works": [
+      "ジェシカ・ジョーンズ シーズン3"
+    ],
+    "related_characters": [
+      "def-char-jessica-jones",
+      "def-char-gregory-salinger",
+      "def-char-trish-walker"
+    ],
+    "classification": "FACT",
+    "source": "ジェシカ・ジョーンズ シーズン3",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-pop-death",
+    "name": "ポップ殺害",
+    "content": "ハーレムの床屋ポップことヘンリー・ハンターは、ルークの父代わりであり、地域の若者たちの居場所を守っていた。ギャングの抗争に巻き込まれ、床屋が銃撃されてポップは死亡した。その死をきっかけに、静かに暮らそうとしていたルークはハーレムの抗争に本格的に関わり、コットンマウスらと対決することを決意した。",
+    "related_works": [
+      "ルーク・ケイジ シーズン1"
+    ],
+    "related_characters": [
+      "def-char-pop-hunter",
+      "def-char-luke-cage"
+    ],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン1",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-diamondback-battle",
+    "name": "ダイヤモンドバックとの決戦",
+    "content": "ダイアモンドバックことウィリス・ストライカーは、強化スーツを纏ってハーレムの路上でルークと戦った。市民が見守る中、ルークはストライカーを破って勝利した。しかしシーゲート刑務所からの脱獄の件で令状が出ていたため、ルークはその場で逮捕され、刑務所へ戻ることになった。後に彼の無実が証明され、釈放された。",
+    "related_works": [
+      "ルーク・ケイジ シーズン1"
+    ],
+    "related_characters": [
+      "def-char-luke-cage",
+      "def-char-diamondback"
+    ],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン1",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-bushmaster-war",
+    "name": "ブッシュマスターの抗争とマライアの死",
+    "content": "ジャマイカ系ギャングのブッシュマスターことジョン・マカイバーは、過去の因縁からマライア・ディラードへの復讐を進め、ハーレムは抗争に巻き込まれた。マライアは逮捕された後、娘ティルダに毒を盛られて刑務所で死亡した。ルークは抗争を収めるため、ハーレムズ・パラダイスの経営を引き継ぎ、街の裏側を自ら管理する道を選んだ。",
+    "related_works": [
+      "ルーク・ケイジ シーズン2"
+    ],
+    "related_characters": [
+      "def-char-bushmaster",
+      "def-char-mariah-dillard",
+      "def-char-tilda-johnson",
+      "def-char-luke-cage"
+    ],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-harold-death",
+    "name": "ハロルド・ミーチャムの死",
+    "content": "ヤミノテの力で蘇生していたハロルド・ミーチャムは、息子ウォードを支配し、ダニーをも利用しようとした。ランド社ビル屋上での対決の末、ウォードがハロルドを射殺した。再び蘇生しないよう、遺体は火葬された。ハロルドの死により、ミーチャム家の歪んだ支配は終わりを迎えた。",
+    "related_works": [
+      "アイアン・フィスト シーズン1"
+    ],
+    "related_characters": [
+      "def-char-harold-meachum",
+      "def-char-ward-meachum",
+      "def-char-iron-fist"
+    ],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン1",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-davos-defeat",
+    "name": "ダヴォス撃破と力の継承",
+    "content": "ダヴォスは儀式でダニーからアイアン・フィストの力を奪い、ニューヨークで私刑を始めた。ダニーとコリーンは力をコリーンへ移す儀式を行い、コリーンが新たなアイアン・フィストとしてダヴォスと対決した。気を刀に宿したコリーンはダヴォスを破り、彼は拘束された。ダニーは力を失ったまま、自分自身の使命を探す旅に出た。",
+    "related_works": [
+      "アイアン・フィスト シーズン2"
+    ],
+    "related_characters": [
+      "def-char-davos",
+      "def-char-colleen-wing",
+      "def-char-iron-fist"
+    ],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-rawlins-death",
+    "name": "ローリンズ殺害と真相解明",
+    "content": "CIAのウィリアム・ローリンズは、アフガニスタンでの違法作戦ケルベロスの口封じのため、キャッスル一家の殺害を仕組んだ黒幕だった。マイクロの協力で真相に辿り着いたフランクは、拷問を受けた末にローリンズを殺害した。家族殺害の真相が明らかになり、残る裏切り者ビリー・ルッソとの決着が次の焦点となった。",
+    "related_works": [
+      "パニッシャー シーズン1"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-william-rawlins",
+      "def-char-micro"
+    ],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン1",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-pilgrim-defeat",
+    "name": "ピルグリムとの決着",
+    "content": "ジョン・ピルグリムは、シュルツ夫妻に雇われてエイミーを狙う暗殺者だった。フランクはシュルツ夫妻の屋敷に乗り込み、夫妻との決着をつけた。ピルグリムとは、互いに子供を失わせないため殺し合わず、和解して別れた。ピルグリムは息子たちのもとへ帰り、フランクはパニッシャーとしての活動を続ける道を選んだ。",
+    "related_works": [
+      "パニッシャー シーズン2"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-john-pilgrim",
+      "def-char-amy-bendix"
+    ],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン2",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-hector-death",
+    "name": "ヘクター・アヤラ殺害",
+    "content": "ホワイト・タイガーことヘクター・アヤラは、警官殺害の容疑で裁判にかけられ、マットの弁護で無罪となった。しかし釈放後、彼は自警団対策部隊（AVTF）の隊員に射殺された。市長フィスクの自警団取り締まりが過激化する中での殺害であり、マットが再びデアデビルとして立ち上がるきっかけの一つとなった。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-hector-ayala",
+      "def-char-daredevil",
+      "def-char-wilson-fisk"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-muse-death",
+    "name": "ミューズ事件の終結",
+    "content": "連続殺人犯ミューズは、被害者の血で壁画を描く異常な犯行を重ね、セラピストのヘザー・グレンを拉致した。デアデビルが駆けつけてミューズと戦い、ヘザーが銃でミューズを射殺して事件は終結した。しかしフィスクはこの事件を利用して自警団対策部隊の正当性を訴え、取り締まりをさらに強化した。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-muse",
+      "def-char-heather-glenn",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-fisk-anti-vigilante",
+    "name": "自警団対策部隊と戒厳令",
+    "content": "ニューヨーク市長となったフィスクは、元警官らで構成する自警団対策部隊（AVTF）を組織し、自警団の取り締まりを名目に強権的な支配を進めた。最終的に彼は市内に戒厳令と夜間外出禁止令を敷き、レッドフックの自由港計画を進めようとした。マットはジョージーズ・バーに抵抗の仲間を集め、フィスクの支配に立ち向かう軍勢を結成した。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-wilson-fisk",
+      "def-char-daredevil",
+      "def-char-punisher"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.9,
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "def-event-kandahar",
+    "name": "カンダハル事件",
+    "content": "パニッシャー シーズン1で明かされる、フランク・キャッスルら海兵隊がアフガニスタンのカンダハルで関わった違法な作戦。ビリー・ルッソやウィリアム・ローリンズらの陰謀と、フランクの家族殺害の背景となった。",
+    "related_works": [
+      "パニッシャー シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン1",
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "def-event-seagate",
+    "name": "シーゲート実験",
+    "content": "ルーク・ケイジがシーゲート刑務所で受けた実験。ノア・バースタイン博士の処置により不壊の皮膚と怪力を得て、刑務所を脱出した。",
+    "related_works": [
+      "ルーク・ケイジ シーズン1"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ルーク・ケイジ シーズン1",
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "def-event-central-park",
+    "name": "セントラルパーク銃撃事件",
+    "content": "フランク・キャッスルの家族がセントラルパークでギャング抗争に巻き込まれて殺害された事件。フランクがパニッシャーとなる直接のきっかけとなった。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "def-event-billy-russo-death",
+    "name": "ビリー・ルッソの最期",
+    "content": "記憶を失い、顔に傷を負ったビリー・ルッソは、精神科医クリスタ・デュモンの治療を受けていたが、退役軍人らを率いて強盗を重ねた。フランクはビリーの居場所を突き止め、重傷を負わせた。ビリーはマダニ刑事に助けを求めたが、フランクが現れてビリーを射殺し、家族殺害以来の因縁に決着をつけた。",
+    "related_works": [
+      "パニッシャー シーズン2"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-billy-russo",
+      "def-char-krista-dumont",
+      "def-char-dinah-madani"
+    ],
+    "classification": "FACT",
+    "source": "パニッシャー シーズン2",
+    "confidence": 0.95,
+    "updated_at": "2026-12-19",
+    "source_url": null
+  },
+  {
+    "id": "def-event-kunlun-gone",
+    "name": "クン・ルンの門の消失の発覚",
+    "content": "ハロルド・ミーチャムとの決着後、ダニーはコリーンとともに、守護者としての務めを果たすためクン・ルンへの入口があるヒマラヤへ向かった。しかし入口の場所にはヤミノテの死体が転がり、クン・ルンへの門は消えていた。ダニーは、自分が持ち場を離れた間に故郷に何が起きたのか分からないまま立ち尽くした。",
+    "related_works": [
+      "アイアン・フィスト シーズン1"
+    ],
+    "related_characters": [
+      "def-char-iron-fist",
+      "def-char-colleen-wing"
+    ],
+    "classification": "FACT",
+    "source": "アイアン・フィスト シーズン1",
+    "confidence": 0.95,
+    "updated_at": "2026-12-19",
+    "source_url": null
+  },
+  {
+    "id": "def-event-blacksmith-death",
+    "name": "ブラックミスの正体とフランクの処刑",
+    "content": "フランク・キャッスルの家族殺害を命じた黒幕「ブラックミス」の正体は、かつての上官であるレイ・ショーノヴァー大佐だった。麻薬取引の元締めでもあったショーノヴァーはフランクを捕らえて味方に引き入れようとしたが、フランクは彼を殺害して決着をつけた。フランクは家族との家を焼き、ドクロの描かれた防弾ベストを身に着けて、パニッシャーとして生きる道を本格的に選んだ。",
+    "related_works": [
+      "デアデビル シーズン2"
+    ],
+    "related_characters": [
+      "def-char-punisher",
+      "def-char-daredevil",
+      "def-char-karen-page"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル シーズン2",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "def-event-alexandra-stick-death",
+    "name": "アレクサンドラ殺害とスティックの死",
+    "content": "ブラック・スカイとして蘇生したエレクトラは、マットの師であるスティックを殺害した。さらに彼女はヤミノテの指導者アレクサンドラ・リードをも殺害し、自らがヤミノテの新たな指導者であると宣言した。アレクサンドラの計画とは異なるエレクトラ自身の意志が前面に出ることで、ヤミノテの内部の力関係は大きく変わり、ディフェンダーズとの最終決戦へ向かうことになった。",
+    "related_works": [
+      "ディフェンダーズ"
+    ],
+    "related_characters": [
+      "def-char-elektra",
+      "def-char-alexandra-reid",
+      "def-char-stick",
+      "def-char-daredevil"
+    ],
+    "classification": "FACT",
+    "source": "ディフェンダーズ",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "def-event-vanessa-adam-death",
+    "name": "ヴァネッサによるアダム殺害",
+    "content": "フィスクが刑務所にいる間、ヴァネッサはアダムという男と関係を持っていた。釈放後のフィスクはアダムを地下に監禁し続けていたが、やがてヴァネッサをその場所へ連れて行った。ヴァネッサはフィスクの前でアダムを射殺し、二人は過去を清算する形で再び結びついた。この一件は、フィスク夫妻が市政と裏社会の両方を握る体制を固める転機となった。",
+    "related_works": [
+      "デアデビル：ボーン・アゲイン"
+    ],
+    "related_characters": [
+      "def-char-vanessa-fisk",
+      "def-char-adam",
+      "def-char-wilson-fisk"
+    ],
+    "classification": "FACT",
+    "source": "デアデビル：ボーン・アゲイン",
+    "source_url": null,
+    "confidence": 0.95,
+    "updated_at": "2026-12-19"
+  }
+]

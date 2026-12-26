@@ -1,0 +1,240 @@
+[
+ {
+  "id": "fox-item-cerebro",
+  "content": "テレパス能力を増幅し、世界中のミュータントを探知する装置。チャールズ・エグゼビアがハンク・マッコイの協力で開発し、エグゼビア学園の地下にある球形の部屋に設置された。エグゼビアがヘルメット型の接続部を装着して使う。ウィリアム・ストライカーは息子ジェイソンの幻覚能力でエグゼビアを操り、セレブロを悪用して全ミュータントを殺させようとし、次いで人間を狙わせた。アポカリプスもエグゼビアを通じて全人類へメッセージを送るために利用した。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "セレブロ",
+  "appearances": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ]
+ },
+ {
+  "id": "fox-item-helmet",
+  "content": "マグニートーのヘルメット。テレパシーを遮断し、チャールズ・エグゼビアに思考を読まれたり操られたりすることを防ぐ。起源はセバスチャン・ショウが所有していたもので、エリック・レーンシャーはキューバ沖の決戦でこのヘルメットを奪って装着し、エグゼビアの制止を振り切ってショウを殺した。その後エリックは自分のデザインのヘルメットを使うようになり、エグゼビアが彼を探知できない理由の一つとなっている。",
+  "related_works": [
+   "X-Men (2000)",
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "X-Men: Apocalypse (2016)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "マグニートーのヘルメット"
+ },
+ {
+  "id": "fox-item-cure",
+  "content": "ミュータントの能力を消す薬剤。能力を無効化する少年ジミー（リーチ）の遺伝子を基にワージントン・ラボが開発し、「治療薬」として発表された。能力を失いたいローグは自ら接種し、マグニートーは戦いの中でビーストに注射されて能力を失った。軍はプラスチック製の銃で撃てる武器としても配備した。効果が永続的かどうかは、結末でマグニートーがチェスの駒をわずかに動かす描写により、疑問が残る形になっている。",
+  "related_works": [
+   "X-Men: The Last Stand (2006)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men: The Last Stand (2006)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "キュア（ミュータント治療薬）"
+ },
+ {
+  "id": "fox-item-adamantium",
+  "content": "ほぼ破壊不能とされる金属。液体状態でローガン（ウルヴァリン）の骨格に注入され、骨格と爪を覆って彼の代名詞となった。同じ金属はX-24の爪や、ローガンの頭を撃つために用意されたアダマンチウムの弾丸にも使われている。加熱したアダマンチウムの刀はローガンの爪を切断した。晩年のローガンは体内のアダマンチウムによる中毒で治癒能力が衰えていた。製造法や原料の詳細は作中では明かされていない（UNKNOWN）。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men Origins: Wolverine (2009)",
+   "The Wolverine (2013)",
+   "Logan (2017)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "アダマンチウム"
+ },
+ {
+  "id": "fox-item-sentinel",
+  "content": "ミュータントを探知・殲滅するために開発されたロボット。ボリバー・トラスクが1973年に計画を提案した当初は大型の試作機だったが、元の歴史の未来では、ミスティークのDNAを取り込んで相手の能力を模倣・無効化できる新型が量産され、ミュータントとその協力者を滅亡寸前まで追い込んだ。ウルヴァリンが過去へ送られ、ミスティークがトラスク暗殺を思いとどまって大統領らを救ったことで計画は中止され、その未来は回避された。",
+  "related_works": [
+   "X-Men: The Last Stand (2006)",
+   "X-Men: Days of Future Past (2014)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men: The Last Stand (2006)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "センチネル"
+ },
+ {
+  "id": "fox-item-blackbird",
+  "content": "X-MENの輸送機（Xジェット）。エグゼビア学園の地下格納庫から発進し、チームを任務先へ運ぶ。機体は作品ごとに更新・損壊しており、ストライカーの襲撃後の脱出や、アルカトラズ島の戦い、書き換わった歴史でのアポカリプスとの戦いや宇宙での救出任務などに使われた。詳細な性能や仕様は作中では明かされていない（UNKNOWN）。",
+  "related_works": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men: The Last Stand (2006)",
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "Deadpool (2016)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ブラックバード（Xジェット）",
+  "appearances": [
+   "X-Men (2000)",
+   "X2: X-Men United (2003)",
+   "X-Men: The Last Stand (2006)",
+   "X-Men: First Class (2011)",
+   "X-Men: Days of Future Past (2014)",
+   "Deadpool (2016)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ]
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "フェニックスの正体は世界線で異なる。旧世界線の『ファイナル ディシジョン』では宇宙由来の存在ではなく、幼いジーンの強大な力を封じるためエグゼビアが精神に壁を作った結果生まれた、抑圧された別人格として説明される。新世界線の『ダーク・フェニックス』では、1992年の宇宙救助任務でジーンが取り込んだ宇宙的なフォースであり、デバリのヴークらがその力を狙った。両者を同一の設定として混同してはならない。",
+  "id": "fox-item-phoenix-force",
+  "name": "フェニックス・フォース（フェニックス）",
+  "related_characters": [
+   "fox-char-jean",
+   "fox-char-xavier",
+   "fox-char-vuk"
+  ],
+  "related_works": [
+   "X2: X-Men United (2003)（暗示のみ）",
+   "X-Men: The Last Stand (2006)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ],
+  "source": "Dark Phoenix (2019)",
+  "updated_at": "2026-12-19",
+  "appearances": [
+   "X2: X-Men United (2003)（暗示のみ）",
+   "X-Men: The Last Stand (2006)",
+   "X-Men: Apocalypse (2016)",
+   "Dark Phoenix (2019)"
+  ]
+ },
+ {
+  "id": "fox-item-suppression-collar",
+  "name": "能力抑制首輪",
+  "content": "能力抑制首輪はミュータントの能力を封じる首輪。アイスボックス刑務所の収容者に付けられ、ウェイドはこれで再生能力を失って癌が再発した。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "aliases": [
+   "抑制首輪"
+  ]
+ },
+ {
+  "id": "fox-item-alkali-lake",
+  "name": "アルカリ湖",
+  "content": "アルカリ湖は、カナダにある湖で、ウィリアム・ストライカーの秘密基地があった場所。ローガンはここでウェポンX計画のアダマンチウム注入を受けた。X2ではストライカーがエグゼビア学園からさらったミュータントたちを監禁し、セレブロ悪用を企てた。ダムの決壊で基地は水没した。",
+  "related_works": [
+   "X2: X-Men United (2003)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X2: X-Men United (2003)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "appearances": [
+   "X2: X-Men United (2003)"
+  ]
+ },
+ {
+  "id": "fox-item-eden",
+  "name": "エデン",
+  "content": "エデンは、カナダ国境付近にあるとされるミュータントたちの避難地。Loganでは、ローラらトランシジェンの子どもたちがエデンを目指して逃避行し、ローガンが彼らを送り届けた。",
+  "related_works": [
+   "Logan (2017)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "Logan (2017)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "appearances": [
+   "Logan (2017)"
+  ]
+ },
+ {
+  "id": "fox-item-xavier-school",
+  "name": "エグゼビア学園",
+  "content": "エグゼビア学園（恵まれし子らの学園）は、チャールズ・エグゼビアがウェストチェスターの屋敷に開いたミュータントのための学校。能力の制御を学びながら暮らせる場所で、X-MENの本拠地でもある。地下にはセレブロやデンジャー・ルーム、ジェット機がある。",
+  "related_works": [
+   "X-Men (2000)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "X-Men (2000)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "appearances": [
+   "X-Men (2000)"
+  ]
+ },
+ {
+  "id": "fox-item-time-slide",
+  "name": "ケーブルのタイムスライド装置",
+  "content": "ケーブルのタイムスライド装置は、未来から来たケーブルが時間移動に使う装置。デッドプール2では、ケーブルがこれで過去へ来てラッセルを狙い、最後には残り少ない回数を使ってデッドプールを救った。",
+  "related_works": [
+   "Deadpool 2 (2018)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "Deadpool 2 (2018)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "appearances": [
+   "Deadpool 2 (2018)"
+  ]
+ },
+ {
+  "id": "fox-item-genosha-note",
+  "name": "ジェノーシャ島",
+  "content": "ジェノーシャは、ミュータントたちが集まる島。ダーク・フェニックスではマグニートーがここでミュータントの共同体を率いていた。",
+  "related_works": [
+   "Dark Phoenix (2019)"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "Dark Phoenix (2019)",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "appearances": [
+   "Dark Phoenix (2019)"
+  ]
+ }
+]

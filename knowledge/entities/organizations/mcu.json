@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "mcu-org-avengers",
+  "content": "ニック・フューリーの「アベンジャーズ計画」に始まる、単独では対処できない脅威に立ち向かうヒーローチーム。ロキとチタウリによるニューヨーク侵攻の際、トニー・スターク、スティーブ・ロジャース、ソー、ブルース・バナー、ナターシャ・ロマノフ、クリント・バートンが初めて共闘し結成された。その後メンバーは入れ替わり、ウルトロンとの戦い、ソコヴィア協定を巡る内部分裂を経て、サノスとの戦いでは各地に散っていた仲間が再集結した。エンドゲームの決戦でトニーとナターシャが命を落とし、スティーブも引退したため、結成当初の形は終わった。その後、キャプテン・アメリカを継いだサム・ウィルソンがアベンジャーズ再建へ動き、別にヴァレンティーナがサンダーボルツを「ニュー・アベンジャーズ」として公表した。ドゥームズデイでは再びヒーローたちが集結して戦った。",
+  "related_works": [
+   "アベンジャーズ",
+   "アベンジャーズ／エイジ・オブ・ウルトロン",
+   "アベンジャーズ／インフィニティ・ウォー",
+   "アベンジャーズ／エンドゲーム",
+   "キャプテン・アメリカ：ブレイブ・ニュー・ワールド",
+   "サンダーボルツ*",
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アベンジャーズ",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "アベンジャーズ"
+ },
+ {
+  "id": "mcu-org-shield",
+  "content": "正式名称は戦略国土介入執行兵站局（Strategic Homeland Intervention, Enforcement and Logistics Division）。戦後に戦略科学予備軍（SSR）の流れを汲んで作られた諜報・防衛組織で、ペギー・カーターやハワード・スタークが創設に関わった。ニック・フューリーが長官を務め、アベンジャーズ計画やテッセラクトの研究（プロジェクト・ペガサス）を進めた。しかし第二次世界大戦後に取り込んだ科学者アルニム・ゾラらを通じてヒドラが内部に長年浸透しており、プロジェクト・インサイトのヘリキャリアが市民を大量に殺害しようとした事件でその事実が露見。ナターシャが機密を公開し、組織は崩壊した。",
+  "related_works": [
+   "アイアンマン",
+   "アベンジャーズ",
+   "キャプテン・アメリカ／ウィンター・ソルジャー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアンマン",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "S.H.I.E.L.D.",
+  "aliases": [
+   "シールド",
+   "SHIELD"
+  ]
+ },
+ {
+  "id": "mcu-org-hydra",
+  "content": "ヨハン・シュミット（レッドスカル）が率いた、ナチスの科学部門を起源とする秘密組織。テッセラクトのエネルギーを兵器化し、世界征服を狙ったがキャプテン・アメリカに阻まれた。敗戦後も消滅せず、捕らえられたアルニム・ゾラらがS.H.I.E.L.D.に取り込まれたことを足がかりに内部へ浸透し、ウィンター・ソルジャーの運用や要人の暗殺を裏で続けた。ソコヴィアの基地ではバロン・ストラッカーがロキの杖を用いてワンダとピエトロ・マキシモフに能力を与えた。「頭を一つ切っても二つ生える」が標語。",
+  "related_works": [
+   "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+   "キャプテン・アメリカ／ウィンター・ソルジャー",
+   "アベンジャーズ／エイジ・オブ・ウルトロン"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ヒドラ"
+ },
+ {
+  "id": "mcu-org-stark-industries",
+  "content": "ハワード・スタークが創業し、息子トニー・スタークが引き継いだ大企業。当初は兵器製造が主力だったが、アフガニスタンで自社兵器に襲われ拉致されたトニーが帰還後に兵器部門の閉鎖を宣言し、アーク・リアクターによるクリーンエネルギーなどへ事業を転換した。副社長オバディア・ステインは裏で兵器を密売し、トニーと対立して死亡。その後ペッパー・ポッツがCEOを務めた。アベンジャーズ・タワーやアベンジャーズ・コンパウンドなど、ヒーロー側の拠点・装備の多くも同社の技術に支えられている。",
+  "related_works": [
+   "アイアンマン",
+   "アイアンマン2",
+   "アベンジャーズ／エイジ・オブ・ウルトロン"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアンマン",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "スターク・インダストリーズ"
+ },
+ {
+  "id": "mcu-org-asgard",
+  "content": "ソーやロキの故郷で、九つの世界（ナイン・レルム）を統べていた神々の国。オーディンが王として君臨し、虹の橋ビフレストで各世界と往来していた。オーディンの死後、長女ヘラが帰還して国を掌握したが、ソーたちは民を避難させたうえで炎の巨人スルトを復活させ、ラグナロクによってアスガルドそのものを滅ぼしてヘラを倒した。生き残った民は地球へ向かう途中でサノスに襲われ多くが命を落としたが、生存者はノルウェーの地にニュー・アスガルドを築き、ヴァルキリーが王を務めるようになった。",
+  "related_works": [
+   "マイティ・ソー",
+   "マイティ・ソー バトルロイヤル",
+   "アベンジャーズ／エンドゲーム",
+   "ソー：ラブ＆サンダー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "マイティ・ソー",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "アスガルド"
+ },
+ {
+  "id": "mcu-org-wakanda",
+  "content": "アフリカにある国家で、隕石由来のヴィブラニウムを豊富に産出する。その資源と技術を守るため長く貧しい農業国を装い、高度な科学技術を外界から秘匿してきた。代々の王はブラックパンサーとして国を守り、ティ・チャラの時代には、父の過ちをきっかけに現れたエリック・キルモンガーとの王位争いを経て、技術と資源を世界と分かち合う開放路線へ転じた。サノスの軍勢がマインド・ストーンを狙って侵攻した際の決戦地にもなった。ティ・チャラの死後は妹シュリがブラックパンサーを継いだ。",
+  "related_works": [
+   "ブラックパンサー",
+   "アベンジャーズ／インフィニティ・ウォー",
+   "ブラックパンサー／ワカンダ・フォーエバー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ブラックパンサー",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ワカンダ"
+ },
+ {
+  "id": "mcu-org-guardians",
+  "content": "宇宙のはみ出し者たちが結成したチーム。ピーター・クイル（スター・ロード）、ガモーラ、ドラックス、ロケット、グルートが、パワー・ストーンを巡ってロナンと戦う中で結束し、ザンダーを救った。その後マンティスやネビュラも加わり、クイルの父エゴやサノスとの戦いを経験。ガモーラの死と別時間軸のガモーラとの再会、ロケットの過去に関わるハイ・エヴォリューショナリーとの決着を経て、クイルは地球へ戻り、ロケットが新たなガーディアンズを率いる形になった。",
+  "related_works": [
+   "ガーディアンズ・オブ・ギャラクシー",
+   "ガーディアンズ・オブ・ギャラクシー：リミックス",
+   "ガーディアンズ・オブ・ギャラクシー：VOLUME 3"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ガーディアンズ・オブ・ギャラクシー",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ガーディアンズ・オブ・ギャラクシー"
+ },
+ {
+  "id": "mcu-org-masters-of-mystic-arts",
+  "content": "現実世界を神秘的な脅威から守る魔術師の集団。カマー・タージを本拠とし、ニューヨーク、ロンドン、香港の三つのサンクタムが地球を覆う守りの結界の要となっている。長くアンシェント・ワンが至高の魔術師として率い、ドクター・ストレンジもここで修行して加わった。闇の次元のドルマムゥに仕えるケイシリアスらの離反や、サノスとの戦いを経験し、現在はウォンが至高の魔術師を務める。マルチバースに関わる事態にも対応する立場にある。",
+  "related_works": [
+   "ドクター・ストレンジ",
+   "アベンジャーズ／インフィニティ・ウォー",
+   "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ミスティック・アーツのマスター"
+ },
+ {
+  "id": "mcu-org-black-order",
+  "content": "サノスに仕える精鋭集団で、エボニー・マウ、カル・オブシディアン、コーヴァス・グレイヴ、プロキシマ・ミッドナイトの四人からなる。インフィニティ・ストーンの回収のため各地に派遣され、マウとオブシディアンはニューヨークでドクター・ストレンジを、グレイヴとミッドナイトはスコットランドでヴィジョンとワンダを襲った。ワカンダの決戦などで全員が倒されたが、エンドゲームでは過去の時間軸から来た同集団がサノスの軍勢と共に再び現れた。",
+  "related_works": [
+   "アベンジャーズ／インフィニティ・ウォー",
+   "アベンジャーズ／エンドゲーム"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アベンジャーズ／インフィニティ・ウォー",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "ブラック・オーダー"
+ },
+ {
+  "id": "mcu-org-sword",
+  "content": "正式名称は知覚兵器観測対応部門（Sentient Weapon Observation Response Division）。マリア・ランボーが創設に関わった組織で、当初は有人宇宙飛行なども扱っていたが、デシメーション後はロボット工学やAI、ナノテクノロジーへ重点が移った。長官代理タイラー・ヘイワードの下では、解体されていたヴィジョンの遺体を兵器として再起動する計画が進められ、ウェストビューの事件でワンダと対峙した。マリアの娘モニカ・ランボーも所属していた。",
+  "related_works": [
+   "ワンダヴィジョン",
+   "キャプテン・マーベル",
+   "マーベルズ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ワンダヴィジョン",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "S.W.O.R.D.",
+  "aliases": [
+   "ソード",
+   "SWORD"
+  ]
+ },
+ {
+  "id": "mcu-org-thunderbolts",
+  "content": "ヴァレンティーナ・アレグラ・デ・フォンテーヌが裏で集めた、寄せ集めのチーム。エレーナ・ベロワ、ジョン・ウォーカー、エイヴァ・スター、アレクセイ・ショスタコフ（レッド・ガーディアン）、バッキー・バーンズ、そして強大な力を持つボブ（セントリー／ヴォイド）が関わった。ヴァレンティーナの証拠隠滅のために互いを始末させる罠にかけられたことがきっかけで結束し、ヴォイド化したボブを止めた。その直後、ヴァレンティーナは記者会見で彼らを「ニュー・アベンジャーズ」と発表して世論を味方につけた。",
+  "related_works": [
+   "サンダーボルツ*"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "サンダーボルツ*",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "サンダーボルツ／ニュー・アベンジャーズ"
+ },
+ {
+  "id": "mcu-org-tva",
+  "content": "時間変異取締局（Time Variance Authority）。「神聖時間軸」から外れた分岐や変異体を取り締まり、リセット・チャージで分岐した時間軸を消去してきた組織。職員はタイムキーパーに仕えていると信じていたが、実態は、マルチバース大戦を終わらせた「在り続ける者」が自らの変異体であるカーンの出現を防ぐために作った仕組みであり、タイムキーパーは作り物だった。シルヴィが在り続ける者を殺したことで分岐が爆発的に増え、時間織機（テンポラル・ルーム）の過負荷が危機を招いた。最終的にロキが織機を破壊し、自ら無数の分岐を束ねて支える存在となったことで、TVAは分岐を消す組織からマルチバースを守る組織へ変わった。メビウスやウロボロスらが所属する。",
+  "related_works": [
+   "ロキ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ロキ",
+  "confidence": "high",
+  "updated_at": "2026-12-17",
+  "name": "TVA（時間変異取締局）"
+ },
+ {
+  "id": "mcu-org-latveria",
+  "content": "アース828でヴィクター・フォン・ドゥームが治める国とその首都ドゥームシュタット。ドゥームズデイのクライマックスの舞台で、地下の保管庫に冷凍保存されたヒーローたちが集められていた。",
+  "related_works": [
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [
+   "mcu-char-victor-von-doom"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ／ドゥームズデイ",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "name": "ラトヴェリア（ドゥームシュタット）"
+ },
+ {
+  "id": "mcu-org-battleworld",
+  "content": "ドゥームがマルチバースの残骸を継ぎ合わせて創造した単一の惑星。支配体制・住民の記憶の状態は作中で明示されておらずUNKNOWN。スティーブは闘技場の剣闘士にされ、ファンタスティック4はドゥーム側の姿で仕えている。",
+  "related_works": [
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [
+   "mcu-char-victor-von-doom",
+   "mcu-char-steve-rogers"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ／ドゥームズデイ",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "name": "バトルワールド"
+ },
+ {
+  "id": "mcu-org-stark-solutions",
+  "content": "別宇宙版トニー・スタークの宇宙船にロゴがあった組織名。アース616のスターク・インダストリーズとは別の経歴を示唆するが、詳細は不明（UNKNOWN）。",
+  "related_works": [
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [
+   "mcu-char-tony-stark-variant-doomsday"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ／ドゥームズデイ",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "name": "スターク・ソリューションズ"
+ },
+ {
+  "id": "mcu-org-dodc",
+  "name": "DODC（ダメージ・コントロール局）",
+  "content": "DODC（ダメージ・コントロール局）。超能力者や異能の事案を取り締まる政府機関。ワンダーマンではトレヴァー・スラッタリーにサイモン・ウィリアムズの監視をさせ、収容施設にトレヴァーを拘束した。ブランド・ニュー・デイではジーン・グレイの姉サラへの人体実験に関わったとされる。",
+  "related_works": [
+   "ワンダーマン",
+   "スパイダーマン：ブランド・ニュー・デイ",
+   "スパイダーマン：ホームカミング",
+   "スパイダーマン：ノー・ウェイ・ホーム",
+   "ミズ・マーベル"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ワンダーマン",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-ten-rings",
+  "name": "テン・リングス（組織）",
+  "content": "テン・リングス。ウェンウーが率いた犯罪組織で、シャン・チーの妹シャーリンが跡を継いだ。組織名はウェンウーの腕輪テン・リングスに由来する。",
+  "related_works": [
+   "シャン・チー／テン・リングスの伝説"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "シャン・チー／テン・リングスの伝説",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-red-room",
+  "name": "レッドルーム",
+  "content": "レッドルーム。ソ連時代から続く、少女たちを暗殺者ブラック・ウィドウに育てる秘密機関。ナターシャやエレーナもその出身で、ドレイコフが支配していた。",
+  "related_works": [
+   "ブラック・ウィドウ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ブラック・ウィドウ",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-celestials",
+  "name": "セレスティアルズ",
+  "content": "セレスティアルズ。宇宙規模の古代種族で、惑星の核で生まれ育つ。エターナルズを創り、ティアマットの出現を巡って地球の存亡に関わった。",
+  "related_works": [
+   "エターナルズ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "エターナルズ",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-kree-empire",
+  "name": "クリー帝国",
+  "content": "クリー帝国。青い肌のクリー人が築いた星間帝国。ロナンやヨン・ログらが所属し、スクラル人と長く戦争していた。",
+  "related_works": [
+   "キャプテン・マーベル"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "キャプテン・マーベル",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-nova-corps",
+  "name": "ノヴァ・コープス",
+  "content": "ノヴァ・コープス。惑星ザンダーを守る宇宙の警察組織。ガーディアンズ・オブ・ギャラクシーと共にロナンの侵攻に立ち向かった。",
+  "related_works": [
+   "ガーディアンズ・オブ・ギャラクシー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ガーディアンズ・オブ・ギャラクシー",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-doom-witches",
+  "name": "魔女たち（ドゥーム配下）",
+  "content": "魔女たち。ドゥームズデイでドゥームシュタットに仕える魔術師集団。保管庫でスー・ストームを捕らえ、アース10005のエグゼビアを殺害したとされる。正確な正体・構成員は作中で明示されておらずUNKNOWN。",
+  "related_works": [
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [],
+  "classification": "UNKNOWN",
+  "source": "アベンジャーズ／ドゥームズデイ",
+  "confidence": "medium",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-ravagers",
+  "name": "ラヴェジャーズ",
+  "content": "ラヴェジャーズ。ヨンドゥが率いた宇宙の略奪者集団で、ピーター・クイルを育てた。スタカー率いる派閥など複数のクランがある。",
+  "related_works": [
+   "ガーディアンズ・オブ・ギャラクシー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ガーディアンズ・オブ・ギャラクシー",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-eternals",
+  "name": "エターナルズ（チーム）",
+  "content": "エターナルズ。セレスティアルズに創られた不死のヒーローチームで、7000年以上地球を見守ってきた。ティアマットの出現を巡ってセレスティアルズに反旗を翻した。",
+  "related_works": [
+   "エターナルズ"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "エターナルズ",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-illuminati-838",
+  "name": "イルミナティ（アース838）",
+  "content": "イルミナティ。アース838のヒーロー評議会で、モルド、キャプテン・カーター、ブラックボルト、キャプテン・マーベル（マリア・ランボー）、リード・リチャーズ、チャールズ・エグゼビアらが所属した。ワンダに壊滅させられた。",
+  "related_works": [
+   "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-savage-land",
+  "name": "サヴェッジランド（バトルワールド）",
+  "content": "サヴェッジランド。ドゥームズデイのポストクレジットで恐竜に乗るレッドハルクたちが描かれた土地で、バトルワールドの一部とみられる。米国ではINFINITY VISION上映回限定の映像と報じられており、日本での上映形態は不明。",
+  "related_works": [
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [],
+  "classification": "INFERENCE",
+  "source": "アベンジャーズ／ドゥームズデイ",
+  "confidence": "medium",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "海底に存在する国家で、王ネイモア（ククルカン）が治める。16世紀、スペインの侵略から逃れたユカタン半島の人々が、ヴィブラニウムの影響を受けた植物を摂取して水中で生きられる体となり、海底に国を築いた。長く地上から秘匿されてきたが、ヴィブラニウムを巡る対立からワカンダと戦争になり、シュリとの決着の末に同盟を結んだ。",
+  "id": "mcu-org-talokan",
+  "name": "タロカン",
+  "related_characters": [
+   "mcu-char-namor",
+   "mcu-char-namora",
+   "mcu-char-attuma"
+  ],
+  "related_works": [
+   "ブラックパンサー／ワカンダ・フォーエバー"
+  ],
+  "source": "ブラックパンサー／ワカンダ・フォーエバー",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "ヒマラヤ山脈にある、ミスティック・アーツのマスターたちが修行する拠点。アンシェント・ワンが長く率い、スティーヴン・ストレンジもここで魔術を学んだ。ニューヨーク、ロンドン、香港のサンクタムとつながり、地球を次元の脅威から守る結界の要となっている。マルチバース・オブ・マッドネスの後、アメリカ・チャベスもここで修行を始めた。",
+  "id": "mcu-org-kamar-taj",
+  "name": "カマー・タージ",
+  "related_characters": [
+   "mcu-char-stephen-strange",
+   "mcu-char-wong",
+   "mcu-char-ancient-one",
+   "mcu-char-america-chavez"
+  ],
+  "related_works": [
+   "ドクター・ストレンジ",
+   "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+  ],
+  "source": "ドクター・ストレンジ",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "ワカンダ国王を守る女性だけの親衛隊。ヴィブラニウム製の槍を主武器とし、オコエが将軍を務めた。王位への忠義を重んじるため、キルモンガーが王位に就いた際もその命令に従うなど、忠誠と正義の間で葛藤する場面があった。ワカンダ・フォーエバーではオコエが将軍を解任され、後にシュリの用意したミッドナイト・エンジェルの装甲で戦った。",
+  "id": "mcu-org-dora-milaje",
+  "name": "ドーラ・ミラージュ",
+  "related_characters": [
+   "mcu-char-okoye",
+   "mcu-char-ayo",
+   "mcu-char-aneka"
+  ],
+  "related_works": [
+   "ブラックパンサー",
+   "アベンジャーズ／インフィニティ・ウォー",
+   "ブラックパンサー／ワカンダ・フォーエバー"
+  ],
+  "source": "ブラックパンサー",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": "high",
+  "content": "他者に変身できる能力を持つ異星人。クリー帝国との戦争で故郷を失い、難民として各地に散らばった。タロス率いる一派はキャロル・ダンヴァースやニック・フューリーと協力し、地球に潜伏しながら安住の地を探した。シークレット・インベージョンではグラヴィク率いる過激派が地球乗っ取りを企て、スーパースクラル化したガイアに倒された。スクラル人全体が敵対的というわけではない。",
+  "id": "mcu-org-skrulls",
+  "name": "スクラル人",
+  "related_characters": [
+   "mcu-char-talos",
+   "mcu-char-giah",
+   "mcu-char-gravik",
+   "mcu-char-nick-fury",
+   "mcu-char-carol-danvers"
+  ],
+  "related_works": [
+   "キャプテン・マーベル",
+   "シークレット・インベージョン"
+  ],
+  "source": "キャプテン・マーベル",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-hoods-gang",
+  "name": "フッドの一団",
+  "content": "パーカー・ロビンス（ザ・フッド）が率いるシカゴの強盗一団。いとこのジョン・キング、爆発物担当のクラウン、ハッカーのスラッグ、ブラッド姉弟（ロズとジェリ）、技術担当のスチュアート・クラークらで構成され、後にリリ・ウィリアムズが技術担当として加わった。裕福な人物や企業を狙って強盗と脅迫を繰り返したが、スチュアート殺害の真相を知ったメンバーがパーカーに反発し、一団は崩壊した。",
+  "related_works": [
+   "アイアンハート"
+  ],
+  "related_characters": [
+   "mcu-char-parker-robbins",
+   "mcu-char-john-king",
+   "mcu-char-stuart-clarke",
+   "mcu-char-riri-williams"
+  ],
+  "classification": "FACT",
+  "source": "アイアンハート",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-fantastic-four-828",
+  "name": "ファンタスティック4（アース828）",
+  "content": "ファンタスティック4はアース828のヒーローチームで、メンバーはリード・リチャーズ、スー・ストーム、ジョニー・ストーム、ベン・グリムの4人。宇宙線で能力を得た家族同然のチームで、ギャラクタスの脅威から地球とフランクリンを守った。ドゥームズデイ後はバトルワールド側の動向が中心で、ドゥームズデイ後は4人ともバトルワールドでドゥームに仕える姿で現れ、フランクリンはドゥームの保管庫に冷凍保存されている。",
+  "related_works": [
+   "ファンタスティック4：ファースト・ステップ",
+   "アベンジャーズ／ドゥームズデイ"
+  ],
+  "related_characters": [
+   "mcu-char-reed-richards-828",
+   "mcu-char-sue-storm-828",
+   "mcu-char-johnny-storm-828",
+   "mcu-char-ben-grimm-828"
+  ],
+  "classification": "FACT",
+  "source": "ファンタスティック4：ファースト・ステップ",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "mcu-org-young-avengers",
+  "content": "ヤング・アベンジャーズは、MCU作中ではまだ結成も命名もされていない。『マーベルズ』のポストクレジットで、カマラ・カーンがケイト・ビショップのもとを訪れてチーム結成を持ちかける場面があり、若手ヒーローたちのチーム結成が示唆されたが、その後の作品で実際に結成されたかどうかは明言されていない。メンバー構成も未確定で、原作コミックのメンバーがそのままMCUに登場するとは限らない。",
+  "related_works": [
+   "マーベルズ"
+  ],
+  "related_characters": [
+   "mcu-char-kamala-khan",
+   "mcu-char-kate-bishop"
+  ],
+  "classification": "UNKNOWN",
+  "source": "マーベルズ",
+  "confidence": "high",
+  "updated_at": "2026-12-19",
+  "name": "ヤング・アベンジャーズ（未結成）"
+ },
+ {
+  "id": "mcu-org-sanctum",
+  "content": "ニューヨーク・サンクタムはミスティック・アーツのマスターが守る拠点の一つで、地球を神秘的な脅威から守る結界の一部である。ダニエル・ドラムが守護者を務め、後にスティーヴン・ストレンジが関わった。ロンドン、香港にもサンクタムがある。",
+  "related_works": [
+   "ドクター・ストレンジ",
+   "アベンジャーズ／インフィニティ・ウォー",
+   "スパイダーマン：ノー・ウェイ・ホーム"
+  ],
+  "related_characters": [
+   "mcu-char-stephen-strange",
+   "mcu-char-daniel-drumm"
+  ],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ニューヨーク・サンクタム",
+  "aliases": [
+   "サンクタム",
+   "Sanctum"
+  ]
+ },
+ {
+  "id": "mcu-org-stark-tower",
+  "content": "スターク・タワーはトニー・スタークがニューヨークに建てたビルで、アーク・リアクターによるクリーンエネルギーで稼働した。アベンジャーズの拠点としても使われ、後に売却されて別の所有者の手に渡った。",
+  "related_works": [
+   "アベンジャーズ",
+   "スパイダーマン：ホームカミング"
+  ],
+  "related_characters": [
+   "mcu-char-tony-stark"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "スターク・タワー",
+  "aliases": [
+   "アベンジャーズ・タワー",
+   "Stark Tower"
+  ]
+ },
+ {
+  "id": "mcu-org-pym-tech",
+  "content": "ピム・テクノロジーズはハンク・ピムが創業した会社で、ピム粒子技術を扱う。ダレン・クロスが経営権を奪い、イエロージャケットの軍事利用を進めたため、ハンクとホープ、スコット・ラングが阻止した。",
+  "related_works": [
+   "アントマン"
+  ],
+  "related_characters": [
+   "mcu-char-hank-pym",
+   "mcu-char-darren-cross",
+   "mcu-char-hope-van-dyne"
+  ],
+  "classification": "FACT",
+  "source": "アントマン",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ピム・テクノロジーズ",
+  "aliases": [
+   "ピムテク",
+   "Pym Tech"
+  ]
+ },
+ {
+  "id": "mcu-org-inhumans",
+  "content": "インヒューマンズはテリジェン・ミストで能力に目覚める人々を指す。アース838ではブラックボルトがイルミナティの一員として登場した。MCU本宇宙での詳細な組織・社会の姿は、映画・ドラマ本編では限定的にしか描かれていない。",
+  "related_works": [
+   "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+  ],
+  "related_characters": [
+   "mcu-char-black-bolt-838"
+  ],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "インヒューマンズ",
+  "aliases": [
+   "Inhumans"
+  ]
+ },
+ {
+  "id": "mcu-org-sakaar",
+  "content": "サカールはグランドマスターが支配する惑星で、宇宙のゴミ捨て場のようにあらゆる物が流れ着く。ソーとハルクはここで剣闘士として戦わされ、ヴァルキリーやコーグたちと脱出した。",
+  "related_works": [
+   "マイティ・ソー バトルロイヤル"
+  ],
+  "related_characters": [
+   "mcu-char-thor",
+   "mcu-char-grandmaster"
+  ],
+  "classification": "FACT",
+  "source": "マイティ・ソー バトルロイヤル",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "サカール",
+  "aliases": [
+   "Sakaar"
+  ]
+ },
+ {
+  "id": "mcu-org-knowhere",
+  "content": "ノーウェアはセレスティアルの頭部をくり抜いた宇宙ステーションで、コレクター（タニリーア・ティヴァン）の拠点だった。後にガーディアンズ・オブ・ギャラクシーが買い取り、本拠地にした。",
+  "related_works": [
+   "ガーディアンズ・オブ・ギャラクシー",
+   "ガーディアンズ・オブ・ギャラクシー：VOLUME 3"
+  ],
+  "related_characters": [
+   "mcu-char-taneleer-tivan",
+   "mcu-char-peter-quill"
+  ],
+  "classification": "FACT",
+  "source": "ガーディアンズ・オブ・ギャラクシー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ノーウェア",
+  "aliases": [
+   "Knowhere"
+  ]
+ },
+ {
+  "id": "mcu-org-xandar",
+  "content": "ザンダーはノヴァ軍団の本拠がある惑星で、パワー・ストーンが保管されていた。ロナンの襲撃をガーディアンズとノヴァ軍団が退けたが、後にサノスに襲われて壊滅し、パワー・ストーンを奪われた。",
+  "related_works": [
+   "ガーディアンズ・オブ・ギャラクシー",
+   "アベンジャーズ／インフィニティ・ウォー"
+  ],
+  "related_characters": [
+   "mcu-char-ronan",
+   "mcu-char-thanos"
+  ],
+  "classification": "FACT",
+  "source": "ガーディアンズ・オブ・ギャラクシー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ザンダー",
+  "aliases": [
+   "Xandar"
+  ]
+ },
+ {
+  "id": "mcu-org-avengers-compound",
+  "content": "アベンジャーズ・コンパウンドはニューヨーク州北部にあるアベンジャーズの拠点施設で、トニー・スタークが用意した。エンドゲームではサノスの襲撃で破壊され、最終決戦の舞台となった。",
+  "related_works": [
+   "アベンジャーズ／エイジ・オブ・ウルトロン",
+   "アベンジャーズ／エンドゲーム"
+  ],
+  "related_characters": [
+   "mcu-char-tony-stark"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ／エンドゲーム",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "アベンジャーズ・コンパウンド",
+  "aliases": [
+   "Avengers Compound"
+  ]
+ },
+ {
+  "id": "mcu-org-daily-bugle",
+  "content": "デイリー・ビューグルはJ・ジョナ・ジェイムソンが率いるメディアで、スパイダーマンを危険な存在として追及し、正体暴露の映像を公開した。",
+  "related_works": [
+   "スパイダーマン：ファー・フロム・ホーム",
+   "スパイダーマン：ノー・ウェイ・ホーム"
+  ],
+  "related_characters": [
+   "mcu-char-j-jonah-jameson",
+   "mcu-char-peter-parker"
+  ],
+  "classification": "FACT",
+  "source": "スパイダーマン：ファー・フロム・ホーム",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "デイリー・ビューグル",
+  "aliases": [
+   "Daily Bugle"
+  ]
+ },
+ {
+  "id": "mcu-org-hammer-industries",
+  "content": "ハマー・インダストリーズはジャスティン・ハマーの兵器会社で、スターク・インダストリーズの競合だった。イワン・ヴァンコを雇ってドローン兵器を作らせ、スターク・エキスポで暴走させた。",
+  "related_works": [
+   "アイアンマン2"
+  ],
+  "related_characters": [
+   "mcu-char-justin-hammer",
+   "mcu-char-ivan-vanko"
+  ],
+  "classification": "FACT",
+  "source": "アイアンマン2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ハマー・インダストリーズ",
+  "aliases": [
+   "Hammer Industries"
+  ]
+ },
+ {
+  "id": "mcu-org-sokovia",
+  "content": "ソコヴィアは東欧の小国で、ワンダとピエトロ・マキシモフの故郷である。ウルトロンとの戦いで首都が浮上・落下して壊滅的な被害を受け、その反省からソコヴィア協定が生まれた。",
+  "related_works": [
+   "アベンジャーズ／エイジ・オブ・ウルトロン",
+   "シビル・ウォー／キャプテン・アメリカ"
+  ],
+  "related_characters": [
+   "mcu-char-wanda-maximoff",
+   "mcu-char-ultron"
+  ],
+  "classification": "FACT",
+  "source": "アベンジャーズ／エイジ・オブ・ウルトロン",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ソコヴィア",
+  "aliases": [
+   "Sokovia"
+  ]
+ },
+ {
+  "id": "mcu-org-queens",
+  "content": "クイーンズはニューヨークの地区で、ピーター・パーカーの故郷である。ミッドタウン高校があり、スパイダーマンとして活動する地元である。",
+  "related_works": [
+   "スパイダーマン：ホームカミング"
+  ],
+  "related_characters": [
+   "mcu-char-peter-parker"
+  ],
+  "classification": "FACT",
+  "source": "スパイダーマン：ホームカミング",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "クイーンズ",
+  "aliases": [
+   "Queens"
+  ]
+ },
+ {
+  "id": "mcu-org-brooklyn",
+  "content": "ブルックリンはニューヨークの地区で、スティーブ・ロジャースとバッキー・バーンズの故郷である。スティーブは「ブルックリンの少年」として育った。",
+  "related_works": [
+   "キャプテン・アメリカ／ザ・ファースト・アベンジャー"
+  ],
+  "related_characters": [
+   "mcu-char-steve-rogers",
+   "mcu-char-bucky-barnes"
+  ],
+  "classification": "FACT",
+  "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ブルックリン",
+  "aliases": [
+   "Brooklyn"
+  ]
+ },
+ {
+  "id": "mcu-org-london-sanctum",
+  "content": "ロンドン・サンクタムはミスティック・アーツのマスターが守る拠点の一つで、地球の結界の一部である。ケイシリアスの襲撃を受けた。",
+  "related_works": [
+   "ドクター・ストレンジ"
+  ],
+  "related_characters": [
+   "mcu-char-stephen-strange"
+  ],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ロンドン・サンクタム",
+  "aliases": [
+   "London Sanctum"
+  ]
+ },
+ {
+  "id": "mcu-org-hong-kong-sanctum",
+  "content": "香港・サンクタムはミスティック・アーツのマスターが守る拠点の一つで、地球の結界の一部である。ドーマムゥとの最終決戦の舞台となった。",
+  "related_works": [
+   "ドクター・ストレンジ"
+  ],
+  "related_characters": [
+   "mcu-char-stephen-strange",
+   "mcu-char-dormammu"
+  ],
+  "classification": "FACT",
+  "source": "ドクター・ストレンジ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "香港・サンクタム",
+  "aliases": [
+   "Hong Kong Sanctum"
+  ]
+ },
+ {
+  "id": "mcu-org-birnin-zana",
+  "content": "ビルニン・ザナはワカンダの首都で、ゴールデン・シティとも呼ばれる。ヴィブラニウム技術による高度な都市である。",
+  "related_works": [
+   "ブラックパンサー"
+  ],
+  "related_characters": [
+   "mcu-char-tchalla"
+  ],
+  "classification": "FACT",
+  "source": "ブラックパンサー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ビルニン・ザナ",
+  "aliases": [
+   "ゴールデン・シティ",
+   "Birnin Zana"
+  ]
+ },
+ {
+  "id": "mcu-org-jabari",
+  "content": "ジャバリ族はワカンダの山岳地帯に住む部族で、エムバクが率いる。他の部族と距離を置いてきたが、戦いではワカンダのために共闘した。",
+  "related_works": [
+   "ブラックパンサー",
+   "アベンジャーズ／インフィニティ・ウォー"
+  ],
+  "related_characters": [
+   "mcu-char-mbaku"
+  ],
+  "classification": "FACT",
+  "source": "ブラックパンサー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ジャバリ族",
+  "aliases": [
+   "ジャバリランド",
+   "Jabari"
+  ]
+ },
+ {
+  "id": "mcu-org-bashenga",
+  "content": "バシェンガは初代ブラックパンサーとされるワカンダの王で、ハート型のハーブの力を得て部族を統一したと伝えられる。",
+  "related_works": [
+   "ブラックパンサー"
+  ],
+  "related_characters": [
+   "mcu-char-tchalla"
+  ],
+  "classification": "FACT",
+  "source": "ブラックパンサー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "バシェンガ",
+  "aliases": [
+   "Bashenga"
+  ]
+ },
+ {
+  "id": "mcu-org-raft",
+  "content": "ラフトは海上に浮かぶ超人専用の刑務所で、シビル・ウォーの後にスティーブ・ロジャース側のヒーローたちが収容された。スティーブが仲間を救出した。",
+  "related_works": [
+   "シビル・ウォー／キャプテン・アメリカ"
+  ],
+  "related_characters": [
+   "mcu-char-steve-rogers"
+  ],
+  "classification": "FACT",
+  "source": "シビル・ウォー／キャプテン・アメリカ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ラフト",
+  "aliases": [
+   "ザ・ラフト",
+   "The Raft"
+  ]
+ },
+ {
+  "id": "mcu-org-ta-lo",
+  "content": "ター・ローは異次元にある里で、シャン・チーの母イン・リーの故郷。グレート・プロテクターが守護し、住民はドラゴンの鱗の武器でドゥエラー・イン・ダークネスと戦ってきた。シャン・チーたちはウェンウーの襲撃から里を守った。",
+  "related_works": [
+   "シャン・チー／テン・リングスの伝説"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "シャン・チー／テン・リングスの伝説",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ター・ロー",
+  "aliases": [
+   "Ta Lo"
+  ]
+ },
+ {
+  "id": "mcu-org-titan",
+  "content": "タイタンはサノスの故郷の惑星。資源枯渇と人口増加で文明が崩壊し、サノスはその経験から全宇宙の生命を半分にする思想に至った。インフィニティ・ウォーの決戦地の一つ。",
+  "related_works": [
+   "アベンジャーズ／インフィニティ・ウォー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アベンジャーズ／インフィニティ・ウォー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "タイタン",
+  "aliases": [
+   "Titan"
+  ]
+ },
+ {
+  "id": "mcu-org-vormir",
+  "content": "ヴォーミアはソウル・ストーンが保管されていた惑星。ストーンの守護者レッドスカルが、愛する者の魂と引き換えにストーンを渡す掟を告げる。サノスはガモーラを、クリントはナターシャを失ってストーンを得た。",
+  "related_works": [
+   "アベンジャーズ／インフィニティ・ウォー",
+   "アベンジャーズ／エンドゲーム"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アベンジャーズ／インフィニティ・ウォー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ヴォーミア",
+  "aliases": [
+   "Vormir"
+  ]
+ },
+ {
+  "id": "mcu-org-nidavellir",
+  "content": "ニダヴェリアはドワーフの鍛造場がある中性子星の環。エイトリたちがアスガルド王家の武器を作ってきた。ソーはここでストームブレーカーを鍛造した。",
+  "related_works": [
+   "アベンジャーズ／インフィニティ・ウォー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アベンジャーズ／インフィニティ・ウォー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "ニダヴェリア",
+  "aliases": [
+   "Nidavellir"
+  ]
+ },
+ {
+  "id": "mcu-org-aim",
+  "content": "A.I.M.（アドバンスト・アイデア・メカニクス）はオルドリッチ・キリアンが率いた組織。エクストリミス技術を兵器化し、副大統領と組んで大統領暗殺とマンダリンの虚像による恐怖支配を企てたが、トニーとローディに阻止された。",
+  "related_works": [
+   "アイアンマン3"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "アイアンマン3",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "A.I.M.",
+  "aliases": [
+   "エイム",
+   "Advanced Idea Mechanics"
+  ]
+ },
+ {
+  "id": "mcu-org-saber",
+  "content": "S.A.B.E.R.（セイバー）はニック・フューリーが関わる宇宙防衛組織で、地球軌道上のステーションを拠点とする。マーベルズではダー・ベンの攻撃でステーションが損傷し、乗員が脱出した。",
+  "related_works": [
+   "マーベルズ",
+   "シークレット・インベージョン"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "マーベルズ",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "S.A.B.E.R.",
+  "aliases": [
+   "セイバー"
+  ]
+ },
+ {
+  "id": "mcu-org-madripoor",
+  "content": "マドリプールは東南アジアの島国で、犯罪組織が支配する無法地帯。ハイタウンとロータウンに分かれ、パワー・ブローカー（シャロン・カーター）が拠点とした。サムとバッキー、ジモが訪れた。",
+  "related_works": [
+   "ファルコン＆ウィンター・ソルジャー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "ファルコン＆ウィンター・ソルジャー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "マドリプール",
+  "aliases": [
+   "Madripoor"
+  ]
+ },
+ {
+  "id": "mcu-org-nine-realms",
+  "content": "九界はアスガルドを中心とする九つの世界。アスガルド、ミッドガルド（地球）、ヨトゥンヘイム、ヴァナヘイム、アルフヘイム、スヴァルトアールヴヘイム、ムスペルヘイム、ニフルヘイム、ニダヴェリアからなり、ビフロストで結ばれている。",
+  "related_works": [
+   "マイティ・ソー"
+  ],
+  "related_characters": [],
+  "classification": "FACT",
+  "source": "マイティ・ソー",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "name": "九界",
+  "aliases": [
+   "Nine Realms",
+   "ミッドガルド",
+   "ユグドラシル"
+  ]
+ }
+]

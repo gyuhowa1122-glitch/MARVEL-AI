@@ -1,0 +1,455 @@
+[
+  {
+    "id": "fox-event-liberty",
+    "content": "マグニートーは、自分の磁気能力を増幅する機械を使い、リバティ島に集まる世界の指導者たちを強制的にミュータント化して、ミュータントへの差別をなくそうとした。しかし機械は使用者の命を奪うため、彼はローグを動力源として機械に据えた。X-MENはローガンの再生能力をローグに分け与えるなどして機械を止め、指導者たちを救った。マグニートーは逮捕され、プラスチック製の独房に収監された。",
+    "related_works": [
+      "X-Men (2000)"
+    ],
+    "related_characters": [
+      "fox-char-magneto",
+      "fox-char-wolverine",
+      "fox-char-rogue"
+    ],
+    "classification": "FACT",
+    "source": "X-Men (2000)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "リバティ島事件",
+    "result": "マグニートー逮捕。"
+  },
+  {
+    "id": "fox-event-alkali",
+    "content": "ウィリアム・ストライカーは、エグゼビアを捕らえてセレブロの複製装置を使わせ、全ミュータントを殺害しようとした。マグニートーは装置の標的を人類へ切り替えて逆用しようとしたが、X-MENが阻止した。脱出の際、アルカリ湖のダムが決壊し、ジーンは仲間の乗る機体を守るため一人残って水を押しとどめ、行方不明となった。湖面にはフェニックスを思わせる影が現れた。",
+    "related_works": [
+      "X2: X-Men United (2003)"
+    ],
+    "related_characters": [
+      "fox-char-stryker",
+      "fox-char-xavier",
+      "fox-char-jean"
+    ],
+    "classification": "FACT",
+    "source": "X2: X-Men United (2003)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アルカリ湖事件",
+    "result": "ジーンの「死」とフェニックス覚醒の伏線。"
+  },
+  {
+    "id": "fox-event-cure-war",
+    "content": "ミュータントの能力を消す「キュア」が開発され、それを巡って社会が分断された。フェニックスとして蘇ったジーンはエグゼビアを殺害し、マグニートーのブラザーフッドとともにキュアの源である少年ジミーのいるアルカトラズ島を襲撃した。X-MENと軍が迎撃し、ローガンはジーンの暴走を止めるため彼女を殺害した。マグニートーらはキュアを打たれて能力を失ったが、後に回復の兆しも見せた。",
+    "related_works": [
+      "X-Men: The Last Stand (2006)"
+    ],
+    "related_characters": [
+      "fox-char-jean",
+      "fox-char-magneto",
+      "fox-char-wolverine"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: The Last Stand (2006)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "キュア戦争／アルカトラズの戦い",
+    "result": "エグゼビア死亡（旧世界線）。マグニートー等が能力喪失。"
+  },
+  {
+    "id": "fox-event-cuba",
+    "content": "1962年、セバスチャン・ショウは米ソを核戦争へ追い込み、放射能でミュータントが繁栄する世界を作ろうとした。エグゼビアとマグニートーが率いる若きミュータントたちはキューバ沖でショウを阻止し、マグニートーはショウを殺害した。しかし人類側の艦隊がミュータントたちを攻撃し、跳ね返った弾丸でエグゼビアは脊髄を損傷して車椅子生活となった。両者は決別し、X-MENとブラザーフッドの分裂が始まった。",
+    "related_works": [
+      "X-Men: First Class (2011)"
+    ],
+    "related_characters": [
+      "fox-char-xavier",
+      "fox-char-magneto",
+      "fox-char-shaw"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: First Class (2011)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "キューバ危機（作中1962年）",
+    "result": "X-MENとブラザーフッド分裂の起源。"
+  },
+  {
+    "id": "fox-event-weaponx",
+    "content": "ビクターに恋人を殺されたと思い込んだローガンは、ストライカーのウェポンX計画に参加し、骨格全体にアダマンチウムを注入されて不死身の兵器となった。しかしストライカーが記憶を消して操ろうとしていることを知り、施設から脱走した。後にスリー・マイル島でアダマンチウム弾を頭部に受け、過去の記憶の多くを失った。こうしてウルヴァリンとしての彼の放浪が始まった。",
+    "related_works": [
+      "X-Men Origins: Wolverine (2009)",
+      "X2: X-Men United (2003)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine",
+      "fox-char-stryker",
+      "fox-char-sabretooth"
+    ],
+    "classification": "FACT",
+    "source": "X-Men Origins: Wolverine (2009)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ウェポンX・アダマンチウム注入",
+    "result": "ウルヴァリン誕生。"
+  },
+  {
+    "id": "fox-event-japan",
+    "content": "ローガンは、かつて命を救った矢志田から日本へ招かれた。矢志田の孫娘マリコを巡る争いの中で、毒により再生能力を失ったローガンは、傷を負いながらマリコを守って戦った。黒幕は、ローガンの再生能力を奪って不死を得ようとした矢志田本人であり、シルバーサムライの鎧を纏って襲いかかった。ローガンはアダマンチウムの爪を切断されたものの、矢志田を倒してマリコを救った。",
+    "related_works": [
+      "The Wolverine (2013)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine"
+    ],
+    "classification": "FACT",
+    "source": "The Wolverine (2013)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "日本での事件（矢志田）",
+    "result": "アダマンチウムの爪を失い骨の爪に戻る。"
+  },
+  {
+    "id": "fox-event-dofp",
+    "content": "センチネルに滅ぼされかけた未来から、キティの能力でローガンの意識が1973年の自分の体へ送られた。目的は、ミスティークが兵器開発者ボリバー・トラスクを暗殺し、そのDNAからセンチネルが完成する歴史を変えることだった。若きエグゼビアとマグニートーの協力を得て暗殺は阻止され、ミスティークは大統領らを救う姿を世界に見せた。歴史は書き換わり、ジーンとスコットが生存する新しい未来が生まれた。",
+    "related_works": [
+      "X-Men: Days of Future Past (2014)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine",
+      "fox-char-mystique",
+      "fox-char-kitty"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Days of Future Past (2014)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "1973年への意識転送とセンチネル計画阻止",
+    "result": "歴史が書き換わり、ジーンとスコットが生存する新世界線に。"
+  },
+  {
+    "id": "fox-event-apocalypse",
+    "content": "古代エジプトで神として君臨したエン・サバ・ヌール（アポカリプス）が1983年に復活し、フォー・ホースメンを従えて核兵器を宇宙へ放ち、現代文明を作り替えようとした。彼はエグゼビアの体を乗っ取って全人類へ語りかけ、カイロで若きX-MENと激突した。ジーンがフェニックスの力を解放してアポカリプスを消滅させ、学園は再建された。スコット、ジーン、ストームら新世代のX-MENが結成された。",
+    "related_works": [
+      "X-Men: Apocalypse (2016)"
+    ],
+    "related_characters": [
+      "fox-char-apocalypse",
+      "fox-char-jean",
+      "fox-char-xavier"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Apocalypse (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アポカリプス復活とカイロ決戦",
+    "result": "新世代X-MEN結成。"
+  },
+  {
+    "id": "fox-event-phoenix",
+    "content": "1992年、宇宙救助任務で太陽フレア状のフォースを受けたジーンは、制御できない力を宿して暴走した。過去の記憶を封じていたエグゼビアへの不信も重なった。ミスティークがその犠牲となり、X-MEN内部にも亀裂が入った。力を狙うデバリのヴークらとの戦いを経て、ジーンはフォースを完全に取り込み、仲間を守るため宇宙へ去った。学園はジーン・グレイ学園と改名され、エグゼビアは引退してマグニートーとチェスに興じた。",
+    "related_works": [
+      "Dark Phoenix (2019)"
+    ],
+    "related_characters": [
+      "fox-char-jean",
+      "fox-char-xavier"
+    ],
+    "classification": "FACT",
+    "source": "Dark Phoenix (2019)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "フェニックス事件（新世界線・1992年）",
+    "result": "ミスティーク死亡。学園はジーン・グレイ学園に改名。"
+  },
+  {
+    "id": "fox-event-logan-death",
+    "content": "2029年、再生能力が衰えアダマンチウム中毒に苦しむローガンは、認知症の進んだエグゼビアを匿って暮らしていた。そこへ、実験施設から逃れた少女ローラ（X-23）の護衛を頼まれ、追手から逃れる旅に出た。エグゼビアはローガンのクローンX-24に殺害され、ローガンも子供たちを守る戦いで致命傷を負った。彼はローラに見守られて息を引き取り、子供たちは国境を越えて脱出した。",
+    "related_works": [
+      "Logan (2017)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine",
+      "fox-char-laura",
+      "fox-char-xavier"
+    ],
+    "classification": "FACT",
+    "source": "Logan (2017)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ローガンの死（2029年）",
+    "result": "ミュータントの次世代へ希望が託される。"
+  },
+  {
+    "id": "fox-event-deadpool-origin",
+    "content": "元特殊部隊員のウェイド・ウィルソンは末期癌を宣告され、治癒と引き換えに非合法な実験を受けた。拷問に近い処置で再生能力が覚醒して癌は消えたが、全身の皮膚が醜く変貌した。ウェイドは実験の責任者フランシス（エイジャックス）を追い、赤いスーツを纏ってデッドプールとして活動を始めた。恋人ヴァネッサは変貌した姿の彼を受け入れた。",
+    "related_works": [
+      "Deadpool (2016)"
+    ],
+    "related_characters": [
+      "fox-char-deadpool"
+    ],
+    "classification": "FACT",
+    "source": "Deadpool (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ウェイドの実験と再生能力覚醒",
+    "result": "Origins版とは別設定。"
+  },
+  {
+    "id": "fox-event-russell",
+    "content": "未来で家族を殺されたケーブルは、犯人となる少年ラッセルを殺すため現代へやって来た。デッドプールはラッセルを守り、彼が殺人を犯して未来の悪人になる道を変えようとした。ラッセルが改心して校長を殺さなかったことで未来は変わり、ケーブルの家族は救われた。ケーブルは残りの時間移動装置をデッドプール救済に使い、現代に残ることを選んだ。",
+    "related_works": [
+      "Deadpool 2 (2018)"
+    ],
+    "related_characters": [
+      "fox-char-deadpool",
+      "fox-char-cable"
+    ],
+    "classification": "FACT",
+    "source": "Deadpool 2 (2018)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ラッセル救出とケーブルの時間移動",
+    "result": "ケーブルが現代に残る。"
+  },
+  {
+    "id": "fox-event-three-mile",
+    "content": "ストライカーのスリー・マイル島施設で、複数のミュータント能力を移植されたウェポンXI（デッドプール）が起動した。ローガンは兄ビクターと共闘してこれを倒し、囚われていたミュータントたちは解放されてチャールズ・エグゼビアに保護された。しかしストライカーのアダマンチウム弾を頭部に受けたローガンは記憶を失い、恋人ケイラの死も忘れてその場を去った。",
+    "related_works": [
+      "X-Men Origins: Wolverine (2009)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine",
+      "fox-char-sabretooth",
+      "fox-char-stryker"
+    ],
+    "classification": "FACT",
+    "source": "X-Men Origins: Wolverine (2009)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "スリー・マイル島事件",
+    "result": "囚われのミュータントは解放され、チャールズに保護された。"
+  },
+  {
+    "id": "fox-event-sentinel-future",
+    "content": "ミスティークのDNAから適応能力を得たセンチネルは、ミュータントだけでなく、将来ミュータントを生む可能性のある人間まで狩り尽くし、世界は荒廃した。生き残ったエグゼビア、マグニートー、ローガンらは、キティの能力でローガンの意識を1973年へ送り、歴史そのものを変える賭けに出た。この作戦が成功したことで、この滅亡の未来は回避され、新しい時間軸が生まれた。",
+    "related_works": [
+      "X-Men: Days of Future Past (2014)"
+    ],
+    "related_characters": [
+      "fox-char-wolverine",
+      "fox-char-xavier",
+      "fox-char-magneto"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Days of Future Past (2014)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "センチネルによる未来の滅亡",
+    "result": "歴史改変により回避された。"
+  },
+  {
+    "id": "fox-event-eden",
+    "content": "実験施設アルカリ・トランシジェンから逃れたローラら子供たちは、カナダ国境の先にある安全地帯「エデン」を目指した。ローガンとエグゼビアは追手のリーヴァーズから子供たちを守りながら旅を続けたが、エグゼビアは途中で殺害された。最後の戦いでローガンは命を懸けて子供たちを逃がし、ローラたちは国境を越えた。ローガンは墓に埋葬され、十字架はXの形に傾けられた。",
+    "related_works": [
+      "Logan (2017)"
+    ],
+    "related_characters": [
+      "fox-char-laura",
+      "fox-char-wolverine",
+      "fox-char-xavier"
+    ],
+    "classification": "FACT",
+    "source": "Logan (2017)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "エデンへの逃避行",
+    "result": "ローガンとチャールズは死亡、子供たちは脱出した。"
+  },
+  {
+    "id": "fox-event-xforce-drop",
+    "content": "ケーブルからラッセルを守るため、デッドプールはX-フォースを結成して輸送車両へ降下する作戦を立てた。しかし強風の中で降下したメンバーは次々と事故死し、ベッドラム、シャッタースター、ツァイトガイスト、ヴァニッシャーらが落命した。幸運の能力を持つドミノだけが無事に合流し、チームは結成直後に実質壊滅した。",
+    "related_works": [
+      "Deadpool 2 (2018)"
+    ],
+    "related_characters": [
+      "fox-char-deadpool",
+      "fox-char-domino"
+    ],
+    "classification": "FACT",
+    "source": "Deadpool 2 (2018)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "X-フォース降下事故",
+    "result": "チームは実質解散状態となった。"
+  },
+  {
+    "id": "fox-event-demon-bear",
+    "content": "ミルベリー病院に収容された若きミュータントたちは、施設がエセックス社の実験場であることを知った。ダニエル・ムーンスターの恐怖が実体化したデーモンベアが施設を襲い、患者たちはそれぞれの能力と過去のトラウマに向き合いながら協力してこれを退けた。レイエス博士は命を落とし、患者たちは施設を脱出して自由への一歩を踏み出した。",
+    "related_works": [
+      "The New Mutants (2020)"
+    ],
+    "related_characters": [
+      "fox-char-dani",
+      "fox-char-illyana",
+      "fox-char-reyes"
+    ],
+    "classification": "FACT",
+    "source": "The New Mutants (2020)",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "デーモンベア襲撃",
+    "result": "患者たちは施設を脱出した。"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "『LOGAN』作中（2029年）の約1年前にウェストチェスターで起きた事件。認知症が進んだチャールズ・エグゼビアが発作を起こしてテレパシー能力を制御できなくなり、600人以上が負傷し、X-MENのメンバーを含むミュータント7人が死亡したと作中の報道で伝えられる。誰が死亡したかは作中で明示されておらずUNKNOWN。エグゼビアの脳は政府に大量破壊兵器扱いされ、ローガンは彼を連れて逃亡生活を送ることになった。事件そのものは画面に描かれていない。",
+    "id": "fox-event-westchester",
+    "name": "ウェストチェスター事件",
+    "related_characters": [
+      "fox-char-xavier",
+      "fox-char-wolverine"
+    ],
+    "related_works": [
+      "Logan (2017)"
+    ],
+    "result": "X-MEN壊滅。ローガンとエグゼビアは逃亡生活へ。",
+    "source": "Logan (2017)",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "ウィリアム・ストライカーは、ナイトクローラーによる大統領襲撃を口実に大統領の許可を取り、エグゼビア学園を急襲した。セイリーンの叫びで生徒たちが目覚め、コロッサスが多くの生徒を避難させたが、生徒6人が連れ去られ、セレブロの部品も奪われた。ローガンはローグ、アイスマン、パイロと共に脱出した。同時に、磁気遮断独房を訪れていたエグゼビアとサイクロップスも捕らえられた。",
+    "id": "fox-event-school-raid",
+    "name": "エグゼビア学園襲撃",
+    "related_characters": [
+      "fox-char-stryker",
+      "fox-char-siryn",
+      "fox-char-colossus",
+      "fox-char-wolverine",
+      "fox-char-rogue",
+      "fox-char-iceman",
+      "fox-char-pyro"
+    ],
+    "related_works": [
+      "X2: X-Men United (2003)"
+    ],
+    "result": "生徒6人連行、セレブロ部品奪取、エグゼビアとサイクロップス捕獲。",
+    "source": "X2: X-Men United (2003)",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "fox-event-magneto-family-poland",
+    "name": "ポーランドでのマグニートーの家族の死",
+    "content": "ポーランドで妻マグダ、娘ニーナと静かに暮らしていたエリックは、工場での事故で能力を使って同僚を救ったことで正体が露見した。警察が連行しようとした際、ニーナの能力が暴走して妻と娘が射殺され、エリックは警官たちを殺害した。失意のエリックはアポカリプスに勧誘され、フォー・ホースメンの一人として人類への復讐に加担した。",
+    "related_works": [
+      "X-Men: Apocalypse (2016)"
+    ],
+    "related_characters": [
+      "fox-char-magneto",
+      "fox-char-magda",
+      "fox-char-nina",
+      "fox-char-apocalypse"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Apocalypse (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "エリックは家族を失い、アポカリプスのフォー・ホースメンに加わった。"
+  },
+  {
+    "id": "fox-event-deadpool-carrier",
+    "name": "空母でのフランシスとの決戦とヴァネッサ救出",
+    "content": "フランシス（エイジャックス）に恋人ヴァネッサを拉致されたウェイドは、コロッサスとネガソニック・ティーンエイジ・ウォーヘッドの助けを借りて、廃棄された空母での決戦に臨んだ。ウェイドはヴァネッサを救出し、フランシスを殺害した。変貌した顔をヴァネッサが受け入れ、二人は再び結ばれた。",
+    "related_works": [
+      "Deadpool (2016)"
+    ],
+    "related_characters": [
+      "fox-char-deadpool",
+      "fox-char-ajax",
+      "fox-char-vanessa",
+      "fox-char-colossus",
+      "fox-char-negasonic"
+    ],
+    "classification": "FACT",
+    "source": "Deadpool (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "フランシス死亡、ヴァネッサ救出。ウェイドとヴァネッサは再び結ばれた。"
+  },
+  {
+    "id": "fox-event-hellfire-cia-attack",
+    "name": "ヘルファイア・クラブのCIA施設襲撃とダーウィンの死",
+    "content": "セバスチャン・ショウ率いるヘルファイア・クラブは、エグゼビアとマグニートーが集めた若きミュータントたちが滞在するCIA施設を襲撃した。ショウは仲間になるよう勧誘し、エンジェル・サルバドールはこれに応じて寝返った。適応能力を持つダーウィンはショウに攻撃を仕掛けたが、ショウは吸収したエネルギーを彼の体内へ押し込み、ダーウィンは適応しきれず死亡した。この襲撃を機に、残った若者たちはエグゼビアの屋敷で本格的な訓練を受けることになった。",
+    "related_works": [
+      "X-Men: First Class (2011)"
+    ],
+    "related_characters": [
+      "fox-char-shaw",
+      "fox-char-darwin",
+      "fox-char-angel-salvadore",
+      "fox-char-xavier",
+      "fox-char-magneto"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: First Class (2011)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "ダーウィン死亡、エンジェルはショウ側へ寝返った。若きミュータントたちは訓練を開始した。"
+  },
+  {
+    "id": "fox-event-magneto-stadium-siege",
+    "name": "マグニートーのスタジアム包囲（1973年）",
+    "content": "1973年、マグニートーはロバート・F・ケネディ・スタジアム全体を持ち上げてホワイトハウスを囲み、センチネルを操って大統領らを追い詰めた。彼はテレビ中継を通じてミュータントの存在と力を世界へ示し、人類への警告とした。ミスティークはニクソン大統領に化けて近づき、マグニートーを撃ってその企てを止めた。彼女が大統領らを守る姿は世界に放送され、ミュータントへの見方を変える転機となった。",
+    "related_works": [
+      "X-Men: Days of Future Past (2014)"
+    ],
+    "related_characters": [
+      "fox-char-magneto",
+      "fox-char-mystique",
+      "fox-char-nixon"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Days of Future Past (2014)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "マグニートーの襲撃は阻止され、ミスティークが人類を守る姿が世界に知られた。"
+  },
+  {
+    "id": "fox-event-school-explosion-quicksilver",
+    "name": "エグゼビア学園の爆発とクイックシルバーの救出",
+    "content": "アポカリプスがエグゼビアを連れ去る際、ハボックことアレックス・サマーズの放ったエネルギーが学園内で爆発を引き起こし、校舎は崩壊し始めた。ちょうど学園を訪れていたクイックシルバーは超高速で生徒や教師を次々と屋外へ運び出し、ほぼ全員を救出した。しかし爆発の中心にいたアレックスは救出できず死亡した。その後、ストライカー率いる部隊が現場に現れ、ミスティークら数名が連行された。",
+    "related_works": [
+      "X-Men: Apocalypse (2016)"
+    ],
+    "related_characters": [
+      "fox-char-quicksilver",
+      "fox-char-havok",
+      "fox-char-apocalypse",
+      "fox-char-xavier"
+    ],
+    "classification": "FACT",
+    "source": "X-Men: Apocalypse (2016)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "学園は崩壊し、アレックスは死亡。生徒たちはクイックシルバーに救出された。"
+  },
+  {
+    "id": "fox-event-vanessa-death-rewind",
+    "name": "ヴァネッサの死と時間の巻き戻し",
+    "content": "記念日を祝っていたウェイドとヴァネッサの自宅が殺し屋に襲撃され、ヴァネッサは撃たれて死亡した。ウェイドは殺し屋を殺害したものの喪失感から自殺を試みるが、再生能力のため死ぬことができなかった。後にケーブルの時間移動装置を手に入れたウェイドは、襲撃の瞬間へ戻って殺し屋を先に倒し、ヴァネッサの死そのものをなかったことにした。",
+    "related_works": [
+      "Deadpool 2 (2018)"
+    ],
+    "related_characters": [
+      "fox-char-deadpool",
+      "fox-char-vanessa",
+      "fox-char-cable"
+    ],
+    "classification": "FACT",
+    "source": "Deadpool 2 (2018)",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "result": "ヴァネッサは時間の巻き戻しにより生存した。"
+  }
+]

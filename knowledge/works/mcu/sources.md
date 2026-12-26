@@ -1,0 +1,81 @@
+# MCU 出典
+
+最終更新: 2026-12-19 / 全74件
+
+方針: FACTの主出典は作品本編。URLは実在確認できたものだけを登録し、未確認のものはnullとする（架空URL厳禁）。
+
+- mcu-src-work-01: アイアンマン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-02: インクレディブル・ハルク（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-03: アイアンマン2（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-04: マイティ・ソー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-05: キャプテン・アメリカ／ザ・ファースト・アベンジャー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-06: アベンジャーズ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-07: アイアンマン3（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-08: マイティ・ソー／ダーク・ワールド（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-09: キャプテン・アメリカ／ウィンター・ソルジャー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-10: ガーディアンズ・オブ・ギャラクシー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-11: アベンジャーズ／エイジ・オブ・ウルトロン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-12: アントマン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-13: シビル・ウォー／キャプテン・アメリカ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-14: ドクター・ストレンジ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-15: ガーディアンズ・オブ・ギャラクシー：リミックス（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-16: スパイダーマン：ホームカミング（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-17: マイティ・ソー バトルロイヤル（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-18: ブラックパンサー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-19: アベンジャーズ／インフィニティ・ウォー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-20: アントマン＆ワスプ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-21: キャプテン・マーベル（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-22: アベンジャーズ／エンドゲーム（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-23: スパイダーマン：ファー・フロム・ホーム（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-24: ワンダヴィジョン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-25: ファルコン＆ウィンター・ソルジャー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-26: ロキ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-27: ブラック・ウィドウ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-28: シャン・チー／テン・リングスの伝説（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-29: スパイダーマン：ノー・ウェイ・ホーム（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-30: ホークアイ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-31: ドクター・ストレンジ／マルチバース・オブ・マッドネス（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-32: ソー：ラブ＆サンダー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-33: シー・ハルク：ザ・アトーニー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-34: ブラックパンサー／ワカンダ・フォーエバー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-35: アントマン＆ワスプ：クアントマニア（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-36: ガーディアンズ・オブ・ギャラクシー：VOLUME 3（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-37: シークレット・インベージョン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-38: マーベルズ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-39: キャプテン・アメリカ：ブレイブ・ニュー・ワールド（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-40: サンダーボルツ*（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-69: アベンジャーズ／ドゥームズデイ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-unknown-kang: カーンの今後（未確認、分類: UNKNOWN、URL: 未登録）
+- mcu-src-work-43: エターナルズ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-44: デッドプール＆ウルヴァリン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-45: ファンタスティック4：ファースト・ステップ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-46: スパイダーマン：ブランド・ニュー・デイ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-47: ホワット・イフ...？（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-48: ムーンナイト（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-49: ミズ・マーベル（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-50: アイ・アム・グルート（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-51: ウェアウルフ・バイ・ナイト（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-52: ガーディアンズ・オブ・ギャラクシー ホリデー・スペシャル（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-53: エコー（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-54: アガサ・オール・アロング（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-55: デアデビル：ボーン・アゲイン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-56: アイアンハート（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-57: アイズ・オブ・ワカンダ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-58: マーベル・ゾンビーズ（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-59: ワンダーマン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-60: パニッシャー：ワン・ラスト・キル（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-61: ヴィジョンクエスト（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-62: マーベル・ワンショット：コンサルタント（The Consultant）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-63: マーベル・ワンショット：ソーのハンマーへの道中（A Funny Thing Happened on the Way to Thor's Hammer）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-64: マーベル・ワンショット：アイテム47（Item 47）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-65: マーベル・ワンショット：エージェント・カーター（Agent Carter）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-66: マーベル・ワンショット：王への喝采（All Hail the King）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-67: チーム・ソー（Team Thor）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-68: フレンドリー・ネイバーフッド・スパイダーマン（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-unknown-secret-wars: アベンジャーズ／シークレット・ウォーズ（未公開）（作品本編、分類: UNKNOWN、URL: 未登録）
+- mcu-src-work-70: ロキ シーズン2（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-71: ホワット・イフ...？ シーズン2（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-72: ホワット・イフ...？ シーズン3（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-73: アイ・アム・グルート シーズン2（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-74: チーム・ソー Part 2（Team Thor: Part 2）（作品本編、分類: FACT、URL: 未登録）
+- mcu-src-work-75: チーム・ダリル（Team Darryl）（作品本編、分類: FACT、URL: 未登録）

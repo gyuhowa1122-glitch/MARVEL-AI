@@ -1,0 +1,1978 @@
+[
+ {
+  "id": "def-rel-01",
+  "content": "マット・マードックとフォギー・ネルソンはロースクール時代からの親友で、ヘルズ・キッチンにネルソン＆マードック法律事務所を共同で設立した。フォギーは重傷を負ったマットを見つけたことで、彼が自警団員であることを知る。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-foggy-nelson"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-foggy-nelson",
+  "relation_type": "親友・共同経営者"
+ },
+ {
+  "id": "def-rel-02",
+  "content": "カレン・ペイジはネルソン＆マードックの最初の依頼人の一人で、事件後スタッフとして事務所に加わった。マットとは同僚としてフィスクの犯罪を追い、後に恋愛関係にもなった。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-karen-page"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-karen-page",
+  "relation_type": "同僚・恋愛関係"
+ },
+ {
+  "id": "def-rel-03",
+  "content": "マット・マードックとウィルソン・フィスクは、ヘルズ・キッチンの再開発を隠れ蓑に犯罪組織を率いるフィスクを、マットが弁護士としても自警団員としても追う宿敵同士である。シーズン1の終盤、マットらの追及でフィスクは逮捕された。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-wilson-fisk"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-wilson-fisk",
+  "relation_type": "宿敵"
+ },
+ {
+  "id": "def-rel-04",
+  "content": "エレクトラ・ナチオスはマット・マードックの大学時代の恋人で、シーズン2で再び現れてヤミノテとの戦いに彼を引き込んだ。ヤミノテの「ブラック・スカイ」だった彼女は、ノブとの戦いでマットをかばって命を落とした。",
+  "related_works": [
+   "デアデビル シーズン2"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-elektra"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン2",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-elektra",
+  "relation_type": "元恋人・共闘"
+ },
+ {
+  "id": "def-rel-05",
+  "content": "スティックは失明した少年マット・マードックに感覚の使い方と格闘術を教えた師である。兵士として育てるスティックと人を殺さないマットは方法論で対立し、スティックは訓練途中でマットのもとを去った。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-stick"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-stick",
+  "relation_type": "師弟"
+ },
+ {
+  "id": "def-rel-06",
+  "content": "フランク・キャッスル（パニッシャー）は犯罪者を殺す自警団員で、殺人を否定するマット・マードックと激しく対立した。一方でマットは弁護士としてフランクの裁判を担当し、ヤミノテとの戦いでは共闘した。",
+  "related_works": [
+   "デアデビル シーズン2"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-punisher"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン2",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-punisher",
+  "relation_type": "対立しつつ共闘"
+ },
+ {
+  "id": "def-rel-07",
+  "content": "ケヴィン・トンプソン（キルグレイヴ）は声で人を支配する能力でジェシカ・ジョーンズを長期間操り、犯罪や関係を強要した被害者と加害者の関係である。支配への耐性を得たジェシカは、シーズン1の終盤に彼を殺して決着をつけた。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-kilgrave"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-kilgrave",
+  "relation_type": "支配者と被害者・宿敵"
+ },
+ {
+  "id": "def-rel-08",
+  "content": "ジェシカ・ジョーンズとルーク・ケイジはバーで出会って恋愛関係になったが、ジェシカがキルグレイヴに操られてルークの妻リーヴァを殺していたことが分かり、関係は破綻した。後にディフェンダーズとして再び共闘した。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-luke-cage"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-luke-cage",
+  "relation_type": "恋愛関係（過去）・共闘"
+ },
+ {
+  "id": "def-rel-09",
+  "content": "パトリシア・ウォーカー（トリッシュ）は、家族を事故で失ったジェシカ・ジョーンズを母が引き取ったことで義姉妹となった。トリッシュはキルグレイヴを追うジェシカを支え続けた。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-trish-walker"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-trish-walker",
+  "relation_type": "義姉妹・親友"
+ },
+ {
+  "id": "def-rel-10",
+  "content": "ルーク・ケイジは、ハーレムのクラブ「ハーレムズ・パラダイス」を拠点に武器取引を行うコーネル・ストークス（コットンマウス）の商売を妨害して敵対した。コーネルは最終的にルークではなくマライア・ディラードに殺された。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-cottonmouth"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-cottonmouth",
+  "relation_type": "敵対"
+ },
+ {
+  "id": "def-rel-11",
+  "content": "マライア・ディラードは政治家としての顔を持ちながらハーレムの犯罪に手を染め、ルーク・ケイジを陥れて対立した。ルークは彼女の犯罪を暴こうとし続けた。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-mariah-dillard"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-mariah-dillard",
+  "relation_type": "敵対"
+ },
+ {
+  "id": "def-rel-12",
+  "content": "ルーク・ケイジとダニー・ランドはディフェンダーズとしてヤミノテと戦う中で出会い、方法の違いで衝突しつつも共闘した。後に二人は友人同士として互いを支える関係になった。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-iron-fist"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-iron-fist",
+  "relation_type": "共闘・友人"
+ },
+ {
+  "id": "def-rel-13",
+  "content": "コリーン・ウィングは道場を営む武術家で、ニューヨークに戻ったダニー・ランドがヤミノテと戦うのを助けた。二人は恋人同士となり、相棒として戦った。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-colleen-wing"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-colleen-wing",
+  "relation_type": "恋人・相棒"
+ },
+ {
+  "id": "def-rel-14",
+  "content": "フランク・キャッスルとビリー・ルッソは海兵隊の戦友で兄弟同然だったが、ビリーがフランクの家族殺害につながる陰謀に関わっていたことが判明した。フランクは回転木馬での戦いでビリーの顔に重傷を負わせた。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-billy-russo"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-billy-russo",
+  "relation_type": "戦友から宿敵"
+ },
+ {
+  "id": "def-rel-15",
+  "content": "カレン・ペイジはフランク・キャッスルの事件を取材し、彼の家族殺害の真相を追う中で協力関係になった。フランクはカレンを信頼し、彼女を危険から守ろうとした。",
+  "related_works": [
+   "デアデビル シーズン2"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-karen-page"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン2",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-karen-page",
+  "relation_type": "協力関係"
+ },
+ {
+  "id": "def-rel-16",
+  "content": "看護師クレア・テンプルは負傷したルーク・ケイジを治療し、彼の能力と過去を知ったうえで恋愛関係になった。クレアはハーレムで戦うルークを医療面でも支えた。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-claire-temple",
+   "def-char-luke-cage"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-claire-temple",
+  "to_id": "def-char-luke-cage",
+  "relation_type": "恋愛関係"
+ },
+ {
+  "id": "def-rel-17",
+  "content": "アレクサンドラ・リードは死んだエレクトラ・ナチオスをドラゴンの骨の物質で蘇らせ、「ブラック・スカイ」という兵器として使おうとした。しかし記憶を取り戻したエレクトラはアレクサンドラを殺した。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-alexandra-reid",
+   "def-char-elektra"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-alexandra-reid",
+  "to_id": "def-char-elektra",
+  "relation_type": "蘇生者と兵器"
+ },
+ {
+  "id": "def-rel-18",
+  "content": "ウィルソン・フィスクはFBI捜査官ベンジャミン・ポインデクスターの不安定な心理を利用し、デアデビルのスーツを着せて殺人を犯させた。やがてポインデクスターはフィスクに裏切られたと知り、彼とヴァネッサに襲いかかった。",
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-bullseye"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン3",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-bullseye",
+  "relation_type": "利用者と手駒"
+ },
+ {
+  "id": "def-rel-19",
+  "content": "ミスティ・ナイトとコリーン・ウィングはディフェンダーズの戦いでヤミノテと共に戦った。ミスティはバクトからコリーンをかばい、その際に右腕を失った。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-misty-knight",
+   "def-char-colleen-wing"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-misty-knight",
+  "to_id": "def-char-colleen-wing",
+  "relation_type": "共闘"
+ },
+ {
+  "id": "def-rel-20",
+  "content": "看護師クレア・テンプルは重傷を負ったマット・マードックを治療し、正体を知る数少ない人物となった。二人は一時恋愛関係になったが、マットの危険な活動が壁となった。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-claire-temple"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-claire-temple",
+  "relation_type": "治療者と患者・元恋愛関係"
+ },
+ {
+  "id": "def-rel-born-again-daredevil-bullseye",
+  "content": "ベンジャミン・ポインデクスター（ブルズアイ）は『ボーン・アゲイン』冒頭でフォギー・ネルソンを射殺し、マット・マードックとの敵対は決定的に深まった。マットは怒りのあまりポインデクスターを屋上から突き落とした。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-bullseye",
+   "def-char-foggy-nelson"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-bullseye",
+  "relation_type": "敵対（親友を殺害された）"
+ },
+ {
+  "id": "def-rel-born-again-daredevil-fisk",
+  "content": "市長となったウィルソン・フィスクは自警団取り締まりを政策に掲げ、マット・マードックとの対立が再燃した。フィスクは警察内に自警団狩りの部隊を作り、デアデビルらを追わせた。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-wilson-fisk"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.95,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-wilson-fisk",
+  "relation_type": "敵対（市長対自警団員）"
+ },
+ {
+  "id": "def-rel-exp-01",
+  "content": "ヴァネッサ・マリアンナ＝フィスクはウィルソン・フィスクの妻で、マット・マードックがフィスクを追ううえでの弱点でもあった。マットはナディーム殺害への関与を盾に、ヴァネッサとフィスクにカレンらへ手を出さないよう迫った。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-vanessa-fisk"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-vanessa-fisk",
+  "relation_type": "敵対（フィスクの妻）"
+ },
+ {
+  "id": "def-rel-exp-02",
+  "content": "ウィルソン・フィスクとヴァネッサ・マリアンナは画廊で出会い、ヴァネッサはフィスクの犯罪者としての顔を知ったうえで彼を受け入れた。二人は後に結婚した。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-vanessa-fisk"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-vanessa-fisk",
+  "relation_type": "夫婦"
+ },
+ {
+  "id": "def-rel-exp-03",
+  "content": "ジェームズ・ウェズリーはウィルソン・フィスクの右腕で、交渉や脅迫など裏の実務を一手に担った。ウェズリーはカレン・ペイジに射殺された。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-james-wesley"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-james-wesley",
+  "relation_type": "主従"
+ },
+ {
+  "id": "def-rel-exp-04",
+  "content": "ジェームズ・ウェズリーはカレン・ペイジを拉致して脅したが、カレンは彼の銃を奪って射殺した。この殺害は長くカレンの秘密となった。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-karen-page",
+   "def-char-james-wesley"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-karen-page",
+  "to_id": "def-char-james-wesley",
+  "relation_type": "殺害した相手"
+ },
+ {
+  "id": "def-rel-exp-05",
+  "content": "カレン・ペイジは記者ベン・ユーリックにユニオン・アライドの不正の証拠を持ち込み、フィスクの犯罪を共に追った。ベンは取材の過程でフィスクに殺された。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-karen-page",
+   "def-char-ben-urich"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-karen-page",
+  "to_id": "def-char-ben-urich",
+  "relation_type": "取材協力"
+ },
+ {
+  "id": "def-rel-exp-06",
+  "content": "ベン・ユーリックはフィスクの母を取材して過去を暴こうとしたため、ウィルソン・フィスクはベンの自宅で彼を絞め殺した。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-ben-urich"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-ben-urich",
+  "relation_type": "殺害した相手"
+ },
+ {
+  "id": "def-rel-exp-07",
+  "content": "マギー・マードックはマット・マードックの母で、修道女として長く正体を隠していた。マットはシーズン3で母の生存を知り、重傷を負った彼をマギーが匿って看護した。",
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-maggie-murdock"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン3",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-maggie-murdock",
+  "relation_type": "母子"
+ },
+ {
+  "id": "def-rel-exp-08",
+  "content": "FBI捜査官レイ・ナディームはフィスクに家族を脅されて操られていたが、マット・マードックらの働きかけで大陪審での告発を決意した。彼は殺害されたが、死の直前に残した証言映像がフィスク逮捕につながった。",
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-ray-nadeem"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン3",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-ray-nadeem",
+  "relation_type": "協力（告発）"
+ },
+ {
+  "id": "def-rel-exp-10",
+  "content": "マルコム・デュカッセはジェシカ・ジョーンズの隣人で、キルグレイヴに薬物依存にされ監視役として使われていた。ジェシカの助けで回復した後は、彼女の探偵事務所のアシスタントとなった。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-malcolm-ducasse"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-malcolm-ducasse",
+  "relation_type": "隣人・アシスタント"
+ },
+ {
+  "id": "def-rel-exp-11",
+  "content": "弁護士ジェリ・ホガースはジェシカ・ジョーンズに調査や書類送達などの仕事を依頼する取引関係にあった。ジェシカが法的トラブルに陥った際にはジェリが弁護を担うこともあった。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-jeri-hogarth"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-jeri-hogarth",
+  "relation_type": "依頼人・協力"
+ },
+ {
+  "id": "def-rel-exp-12",
+  "content": "アリサ・ジョーンズはジェシカ・ジョーンズの母で、交通事故の後IGHの実験で怪力と不安定な精神を得て生き延びていた。ジェシカは母を守ろうとしたが、アリサはトリッシュに射殺された。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン2"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-alisa-jones"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-alisa-jones",
+  "relation_type": "母子"
+ },
+ {
+  "id": "def-rel-exp-13",
+  "content": "グレゴリー・サリンジャーは超能力者を狙う連続殺人犯で、ジェシカ・ジョーンズをも標的にして刺傷した。ジェシカは彼を捕らえたが、最終的にトリッシュが彼を殺した。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン3"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-gregory-salinger"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン3",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-gregory-salinger",
+  "relation_type": "敵対"
+ },
+ {
+  "id": "def-rel-exp-14",
+  "content": "パトリシア・ウォーカー（トリッシュ）は能力を得て自警活動を始め、捕らえられていたグレゴリー・サリンジャーを殺害した。これによりジェシカはトリッシュを当局に引き渡す決断をした。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン3"
+  ],
+  "related_characters": [
+   "def-char-trish-walker",
+   "def-char-gregory-salinger"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン3",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-trish-walker",
+  "to_id": "def-char-gregory-salinger",
+  "relation_type": "殺害した相手"
+ },
+ {
+  "id": "def-rel-exp-15",
+  "content": "ウィリス・ストライカー（ダイヤモンドバック）はルーク・ケイジの異母兄弟で、少年時代の確執からルークを刑務所に陥れた張本人である。彼は特殊弾でルークを追い詰めたが、最終決戦で敗れて逮捕された。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-diamondback"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-diamondback",
+  "relation_type": "異母兄弟・敵対"
+ },
+ {
+  "id": "def-rel-exp-16",
+  "content": "ジョン・マカイバー（ブッシュマスター）はストークス家への復讐のためハーレムに現れ、ルーク・ケイジと激しく衝突した。共通の敵であるマライア・ディラードを巡っては、利害が一致する場面もあった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン2"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-bushmaster"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-bushmaster",
+  "relation_type": "敵対のち共闘"
+ },
+ {
+  "id": "def-rel-exp-17",
+  "content": "ティルダ・ジョンソンはマライア・ディラードの娘で、母とは長く疎遠だった。ティルダはシーズン2の終盤にマライアを毒殺し、ハーレムズ・パラダイスを引き継いだ。",
+  "related_works": [
+   "ルーク・ケイジ シーズン2"
+  ],
+  "related_characters": [
+   "def-char-mariah-dillard",
+   "def-char-tilda-johnson"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-mariah-dillard",
+  "to_id": "def-char-tilda-johnson",
+  "relation_type": "母子"
+ },
+ {
+  "id": "def-rel-exp-18",
+  "content": "エルナン・アルバレス（シェイズ）はコットンマウス配下の参謀格で、マライア・ディラードの台頭を助け、恋人関係にもなった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-mariah-dillard",
+   "def-char-shades-alvarez"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-mariah-dillard",
+  "to_id": "def-char-shades-alvarez",
+  "relation_type": "主従・恋人"
+ },
+ {
+  "id": "def-rel-exp-19",
+  "content": "ダニー・ランドとウォード・ミーチャムは幼馴染で、ランド社の共同経営者である。当初ウォードは帰還したダニーを排除しようとしたが、父ハロルドの陰謀が明らかになるにつれて協力するようになった。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-ward-meachum"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-ward-meachum",
+  "relation_type": "幼馴染・共同経営"
+ },
+ {
+  "id": "def-rel-exp-20",
+  "content": "ダヴォスはクン・ルンでダニー・ランドと共に修行した兄弟弟子である。アイアン・フィストに選ばれたダニーが持ち場を離れたことに憤り、後にその力を奪おうとして敵対した。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-davos"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-davos",
+  "relation_type": "兄弟弟子・敵対"
+ },
+ {
+  "id": "def-rel-exp-21",
+  "content": "バクトはコリーン・ウィングの武術の師で、彼女を育てた人物である。しかしバクトがヤミノテの一派の指導者だと判明し、コリーンは彼と決別して戦った。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-colleen-wing",
+   "def-char-bakuto"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-colleen-wing",
+  "to_id": "def-char-bakuto",
+  "relation_type": "師弟"
+ },
+ {
+  "id": "def-rel-exp-22",
+  "content": "メアリー・ウォーカーは解離性同一性障害を持ち、傭兵の人格「ウォーカー」はダヴォスらに雇われてダニー・ランドを捕らえた。後にダニーは彼女と協力してダヴォスに対抗した。",
+  "related_works": [
+   "アイアン・フィスト シーズン2"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-mary-walker"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-mary-walker",
+  "relation_type": "敵対のち協力"
+ },
+ {
+  "id": "def-rel-exp-23",
+  "content": "デヴィッド・リーバーマン（マイクロ）は死を偽装した元NSA分析官で、フランク・キャッスルと組んで家族殺害の陰謀を暴いた。フランクはマイクロの家族も守った。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-micro"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-micro",
+  "relation_type": "相棒"
+ },
+ {
+  "id": "def-rel-exp-24",
+  "content": "カーティス・ホイルはフランク・キャッスルの海兵隊時代の戦友で、退役軍人の支援グループを運営している。彼はフランクを支え、負傷の治療も行った。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-curtis-hoyle"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-curtis-hoyle",
+  "relation_type": "戦友"
+ },
+ {
+  "id": "def-rel-exp-25",
+  "content": "エイミー・ベンディックスは命を狙われる少女で、フランク・キャッスルが保護者として守り抜いた。二人は疑似的な父娘のような関係になった。",
+  "related_works": [
+   "パニッシャー シーズン2"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-amy-bendix"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-amy-bendix",
+  "relation_type": "保護者"
+ },
+ {
+  "id": "def-rel-exp-26",
+  "content": "ジョン・ピルグリムはシュルツ家に雇われた殺し屋で、エイミーとフランク・キャッスルを追った。フランクは彼を倒したが、家族のもとへ帰ることを許した。",
+  "related_works": [
+   "パニッシャー シーズン2"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-john-pilgrim"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-john-pilgrim",
+  "relation_type": "敵対"
+ },
+ {
+  "id": "def-rel-exp-27",
+  "content": "クリスタ・デュモンは記憶を失ったビリー・ルッソを担当した精神科医で、患者と医師の関係を超えて恋人同士になった。彼女はビリーの逃亡にも加担した。",
+  "related_works": [
+   "パニッシャー シーズン2"
+  ],
+  "related_characters": [
+   "def-char-billy-russo",
+   "def-char-krista-dumont"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン2",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-billy-russo",
+  "to_id": "def-char-krista-dumont",
+  "relation_type": "患者・恋人"
+ },
+ {
+  "id": "def-rel-exp-28",
+  "content": "ヘザー・グレンはセラピストで、『ボーン・アゲイン』でマット・マードックの恋人となった。彼女は自警団員に批判的で、マットの正体を巡って二人の関係は揺れた。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-heather-glenn"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-heather-glenn",
+  "relation_type": "恋人"
+ },
+ {
+  "id": "def-rel-exp-29",
+  "content": "カーステン・マクダフィーは元検事で、マット・マードックと法律事務所マードック＆マクダフィーを共同経営している。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-kirsten-mcduffie"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-kirsten-mcduffie",
+  "relation_type": "共同経営者"
+ },
+ {
+  "id": "def-rel-exp-30",
+  "content": "ヘクター・アヤラはホワイト・タイガーとして活動する自警団員で、殺人の容疑をかけられた際にマット・マードックが弁護を担当した。ヘクターは無罪となったが、その後射殺された。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-hector-ayala"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-hector-ayala",
+  "relation_type": "弁護士・依頼人"
+ },
+ {
+  "id": "def-rel-exp-31",
+  "content": "バスティアン・クーパー（ミューズ）は被害者の血で壁画を描く連続殺人犯で、マット・マードックと戦った。彼はヘザー・グレンを拉致し、最終的にヘザーに射殺された。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-muse"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-muse",
+  "relation_type": "敵対"
+ },
+ {
+  "id": "def-rel-exp-32",
+  "content": "BB・ユーリックは記者ベン・ユーリックの姪で、「BBレポート」を配信するジャーナリストである。彼女はフィスク市政を取材し、真実を追う姿勢を受け継いでいる。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-bb-urich",
+   "def-char-ben-urich"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-bb-urich",
+  "to_id": "def-char-ben-urich",
+  "relation_type": "姪・叔父"
+ },
+ {
+  "id": "def-rel-exp-33",
+  "content": "バック・キャッシュマンは市長ウィルソン・フィスクの側近で、表に出せない実務を担う右腕である。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-buck-cashman"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-buck-cashman",
+  "relation_type": "主従"
+ },
+ {
+  "id": "def-rel-exp-34",
+  "content": "ダニエル・ブレイクはウィルソン・フィスク市長の若手側近で、副市長として市政の実務を担っている。彼はフィスクへの忠誠を示し続けた。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-daniel-blake"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-daniel-blake",
+  "relation_type": "主従"
+ },
+ {
+  "id": "def-rel-exp-35",
+  "content": "アレクサンドラ・リードとムラカミは、共にヤミノテの指導者「五本指」の一員である。アレクサンドラが主導するドラゴンの骨の採掘計画を巡り、五本指の間には意見の相違もあった。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-alexandra-reid",
+   "def-char-murakami"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-alexandra-reid",
+  "to_id": "def-char-murakami",
+  "relation_type": "ヤミノテ五本指の同僚"
+ },
+ {
+  "id": "def-rel-exp-36",
+  "content": "アレクサンドラ・リードとソワンデは、共にヤミノテの指導者「五本指」の一員である。二人は長寿の源であるドラゴンの骨の物質を巡る計画に関わった。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-alexandra-reid",
+   "def-char-sowande"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "confidence": 0.9,
+  "updated_at": "2026-12-17",
+  "from_id": "def-char-alexandra-reid",
+  "to_id": "def-char-sowande",
+  "relation_type": "ヤミノテ五本指の同僚"
+ },
+ {
+  "id": "def-rel-matt-jessica",
+  "content": "マット・マードックとジェシカ・ジョーンズはディフェンダーズとしてヤミノテと戦った仲間。皮肉屋同士でぶつかりながらも互いの正体と能力を認め合っている。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-jessica-jones"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-jessica-jones",
+  "relation_type": "仲間"
+ },
+ {
+  "id": "def-rel-matt-luke",
+  "content": "マット・マードックとルーク・ケイジはディフェンダーズとしてヤミノテと戦った仲間。ルークを弁護したのはフォギー・ネルソンである。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-luke-cage"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-luke-cage",
+  "relation_type": "仲間"
+ },
+ {
+  "id": "def-rel-matt-danny",
+  "content": "マット・マードックとダニー・ランドはディフェンダーズとしてヤミノテと戦った仲間。ダニーはマットの不在時にニューヨークの守りを託されたこともある。",
+  "related_works": [
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-iron-fist"
+  ],
+  "classification": "FACT",
+  "source": "ディフェンダーズ",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-iron-fist",
+  "relation_type": "仲間"
+ },
+ {
+  "id": "def-rel-angela-hector",
+  "content": "アンジェラ・デル・トロとヘクター・アヤラは姪と叔父。ヘクターがホワイト・タイガーとして殺された後、アンジェラは虎のお守りを受け継いだ。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-angela-del-toro",
+   "def-char-hector-ayala"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-angela-del-toro",
+  "to_id": "def-char-hector-ayala",
+  "relation_type": "叔父姪"
+ },
+ {
+  "id": "def-rel-luke-misty",
+  "content": "ルーク・ケイジとミスティ・ナイトはハーレムを守る上で協力し合う間柄。ミスティは刑事としてルークの無実を信じ、後に義手を得て共闘した。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-misty-knight"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-misty-knight",
+  "relation_type": "協力者"
+ },
+ {
+  "id": "def-rel-danny-joy",
+  "content": "ダニー・ランドとジョイ・ミーチャムは幼馴染で、ランド社の経営を巡って対立と和解を繰り返した。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-joy-meachum"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-joy-meachum",
+  "relation_type": "幼馴染"
+ },
+ {
+  "id": "def-rel-karen-foggy",
+  "content": "カレン・ペイジとフォギー・ネルソンはネルソン＆マードックの同僚で親友。フォギーの死はカレンにも大きな衝撃を与えた。",
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "related_characters": [
+   "def-char-karen-page",
+   "def-char-foggy-nelson"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-karen-page",
+  "to_id": "def-char-foggy-nelson",
+  "relation_type": "同僚・親友"
+ },
+ {
+  "id": "def-rel-luke-reva",
+  "content": "ルーク・ケイジの亡き妻。リーヴァ・コナーズはルークと結婚していたが、ジェシカ・ジョーンズがキルグレイヴに操られていた時期にジェシカの手で殺害された。ルークは当初その経緯を知らず、ジェシカとの関係が深まる中で真相を知ることになった。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1",
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-reva-connors"
+  ],
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-reva-connors",
+  "relation_type": "夫婦（妻は故人）",
+  "classification": "FACT",
+  "confidence": "high",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "ジャック・マードックはマット・マードックの父で、「バトリン・ジャック」と呼ばれたボクサー。妻マギーが去った後はマットを一人で育てた。八百長を拒み続けたが、息子のために八百長試合で勝つ道を選び、その直後に殺害された。マットの不屈さの原点となる存在である。",
+  "from_id": "def-char-daredevil",
+  "id": "def-rel-matt-jack",
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-jack-murdock"
+  ],
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "relation_type": "父子",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "to_id": "def-char-jack-murdock",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "マーシー・スタールはフォギー・ネルソンの大学時代からの恋人で、後に婚約者となった弁護士。仕事面でもフォギーを大手事務所へ紹介するなど関わり、デアデビル シーズン3の終わりに二人は婚約した。しかしフォギーは『ボーン・アゲイン』冒頭でブルズアイに殺害された。",
+  "from_id": "def-char-foggy-nelson",
+  "id": "def-rel-foggy-marci",
+  "related_characters": [
+   "def-char-foggy-nelson",
+   "def-char-marci-stahl"
+  ],
+  "related_works": [
+   "デアデビル シーズン1",
+   "デアデビル シーズン3",
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "relation_type": "恋人・婚約者",
+  "source": "デアデビル シーズン3／デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "to_id": "def-char-marci-stahl",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "エレクトラ・ナチオスは、ヤミノテと戦う組織チェイストの戦士としてスティックに育てられた師弟関係にある。死後ヤミノテに「ブラック・スカイ」として蘇生されたエレクトラは、『ディフェンダーズ』でスティックを殺害した。",
+  "from_id": "def-char-elektra",
+  "id": "def-rel-elektra-stick",
+  "related_characters": [
+   "def-char-elektra",
+   "def-char-stick"
+  ],
+  "related_works": [
+   "デアデビル シーズン2",
+   "ディフェンダーズ"
+  ],
+  "relation_type": "師弟（後に殺害）",
+  "source": "ディフェンダーズ",
+  "source_url": null,
+  "to_id": "def-char-stick",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "ジュリー・バーンズは、ベンジャミン・ポインデクスター（ブルズアイ）が一方的に執着していた女性。ウィルソン・フィスクはポインデクスターを操りやすくするため、フェリックス・マニングにジュリーを殺害させた。その死はポインデクスターをさらに暴走させる要因となった。",
+  "from_id": "def-char-bullseye",
+  "id": "def-rel-bullseye-julie",
+  "related_characters": [
+   "def-char-bullseye",
+   "def-char-julie-barnes",
+   "def-char-felix-manning"
+  ],
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "relation_type": "一方的な執着（相手は殺害された）",
+  "source": "デアデビル シーズン3",
+  "source_url": null,
+  "to_id": "def-char-julie-barnes",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "ダイナ・マダニは国土安全保障省の捜査官で、カンダハル事件の違法作戦を追う中でフランク・キャッスルと関わった。当初は捜査対象だったが、ウィリアム・ローリンズやビリー・ルッソら陰謀の首謀者を相手に共闘するようになった。シーズン2終盤にCIAへ移り、フランクに仕事を持ちかけたが断られた。",
+  "from_id": "def-char-punisher",
+  "id": "def-rel-punisher-madani",
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-dinah-madani",
+   "def-char-billy-russo",
+   "def-char-william-rawlins"
+  ],
+  "related_works": [
+   "パニッシャー シーズン1",
+   "パニッシャー シーズン2"
+  ],
+  "relation_type": "捜査官と捜査対象から共闘",
+  "source": "パニッシャー シーズン1",
+  "source_url": null,
+  "to_id": "def-char-dinah-madani",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "classification": "FACT",
+  "confidence": 0.95,
+  "content": "バスティアン・クーパー（ミューズ）はセラピストのヘザー・グレンの患者だった。被害者の血で壁画を描く連続殺人犯である彼はヘザーを拉致し、駆けつけたデアデビルとの戦いの末、ヘザー自身に銃で射殺された。",
+  "from_id": "def-char-muse",
+  "id": "def-rel-muse-heather",
+  "related_characters": [
+   "def-char-muse",
+   "def-char-heather-glenn"
+  ],
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "relation_type": "患者とセラピスト（後に拉致・射殺）",
+  "source": "デアデビル：ボーン・アゲイン",
+  "source_url": null,
+  "to_id": "def-char-heather-glenn",
+  "updated_at": "2026-12-19"
+ },
+ {
+  "id": "def-rel-punisher-maria",
+  "content": "マリア・キャッスルはフランク・キャッスルの妻で、リサとフランク・ジュニアの母。家族で訪れたセントラルパークの回転木馬付近で起きた銃撃に巻き込まれ、子供たちとともに殺害された。その死がフランクがパニッシャーとなる原点となった。",
+  "related_works": [
+   "デアデビル シーズン2",
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-maria-castle"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン2",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-maria-castle",
+  "relation_type": "夫婦（妻は故人）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-punisher-lisa",
+  "content": "リサ・キャッスルはフランクとマリアの娘。セントラルパークの回転木馬付近で起きた銃撃に巻き込まれ、母と弟とともに殺害された。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-lisa-castle"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-lisa-castle",
+  "relation_type": "父娘（娘は故人）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-punisher-frank-jr",
+  "content": "フランク・キャッスル・ジュニアはフランクとマリアの息子。セントラルパークの回転木馬付近で起きた銃撃に巻き込まれ、母と姉とともに殺害された。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-frank-castle-jr"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-frank-castle-jr",
+  "relation_type": "父子（息子は故人）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-danny-lei-kung",
+  "content": "レイ・カンは昆侖でダニー・ランドとダヴォスを鍛えた武術師。ダニーにアイアン・フィストの試練を与えた師であり、ダニーが昆侖で修行した年月の指導者だった。",
+  "related_works": [
+   "アイアン・フィスト シーズン1",
+   "アイアン・フィスト シーズン2"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-lei-kung"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-lei-kung",
+  "relation_type": "師弟",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-ward-joy",
+  "content": "ウォード・ミーチャムとジョイ・ミーチャムは兄妹で、ランド社の共同CEO。父ハロルドの支配と生存の真実を巡って兄妹の間には溝ができ、シーズン2ではジョイがダニーへの復讐に走るなど関係は悪化した。",
+  "related_works": [
+   "アイアン・フィスト シーズン1",
+   "アイアン・フィスト シーズン2"
+  ],
+  "related_characters": [
+   "def-char-ward-meachum",
+   "def-char-joy-meachum"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-ward-meachum",
+  "to_id": "def-char-joy-meachum",
+  "relation_type": "兄妹",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-mariah-cottonmouth",
+  "content": "マライア・ディラードはコーネル・ストークス（コットンマウス）の従姉妹で、市議会議員として表向きの顔を持ちながら、ハーレムズ・パラダイスを拠点とする彼の犯罪事業と結びついていた。対立の末、マライアはコーネルを自らの手で殺害した。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-mariah-dillard",
+   "def-char-cottonmouth"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-mariah-dillard",
+  "to_id": "def-char-cottonmouth",
+  "relation_type": "従姉弟・共謀から殺害",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-trish-dorothy",
+  "content": "ドロシー・ウォーカーはトリシュの母で、子役時代のトリシュを「パッツィー」として売り出したマネージャー。娘への支配的な態度が二人の長年の確執を生み、シーズン3でドロシーはグレゴリー・サリンジャーに殺害された。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1",
+   "ジェシカ・ジョーンズ シーズン3"
+  ],
+  "related_characters": [
+   "def-char-trish-walker",
+   "def-char-dorothy-walker"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-trish-walker",
+  "to_id": "def-char-dorothy-walker",
+  "relation_type": "母娘",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-danny-wendell",
+  "content": "ウェンデル・ランドはダニー・ランドの父でランド社の創業者。ヒマラヤでの飛行機事故で死亡し、生き延びたダニーは昆侖で修行することになった。ダニーの帰還とランド社の継承を巡る争いの起点となった父である。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-wendell-rand"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-wendell-rand",
+  "relation_type": "父子（父は故人）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-micro-sarah",
+  "content": "サラ・リーバーマンはデヴィッド・リーバーマン（マイクロ）の妻。夫が死亡したと思いながら子供たちを育てていたが、デヴィッドは生存を隠してフランク・キャッスルと行動しており、シーズン1終盤に夫の生存を知って再会した。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-micro",
+   "def-char-sarah-lieberman"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-micro",
+  "to_id": "def-char-sarah-lieberman",
+  "relation_type": "夫婦",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-luke-claire",
+  "content": "クレア・テンプルはルーク・ケイジの恋人で、負傷したヒーローたちを治療する看護師。ルークが撃たれた際に治療し、ハーレムでの戦いを支えた。シーズン2ではルークの暴力的なやり方を巡って対立し、距離を置くことになった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1",
+   "ルーク・ケイジ シーズン2"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-claire-temple"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-claire-temple",
+  "relation_type": "恋人",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-luke-etta",
+  "content": "エッタ・ルーカスはルーク・ケイジの母。息子が投獄された過去を持つ家族の支えだった存在として語られる。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-etta-lucas"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-etta-lucas",
+  "relation_type": "母子",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-danny-heather",
+  "content": "ヘザー・ランドはダニー・ランドの母で、ウェンデル・ランドの妻。ヒマラヤでの飛行機事故で夫と共に死亡し、生き延びたダニーは昆侖で修行することになった。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-iron-fist",
+   "def-char-heather-rand"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-iron-fist",
+  "to_id": "def-char-heather-rand",
+  "relation_type": "母子（母は故人）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-ward-harold",
+  "content": "ハロルド・ミーチャムは死を偽装し、ヤミノテに蘇生されて影からランド社と息子ウォードを支配した。長年父の支配に苦しんだウォードは、最終的に父を撃って決別した。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-ward-meachum",
+   "def-char-harold-meachum"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-ward-meachum",
+  "to_id": "def-char-harold-meachum",
+  "relation_type": "父子（支配・対立）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-luke-pop",
+  "content": "ヘンリー・“ポップ”・ハンターは床屋の店主で、ルーク・ケイジの精神的支柱だった。ポップが銃撃で死亡したことが、ルークがハーレムの犯罪に立ち向かう決意を固める転機となった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-pop-hunter"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-pop-hunter",
+  "relation_type": "師弟的・精神的支柱",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-punisher-rawlins",
+  "content": "ウィリアム・ローリンズはカンダハルでの違法作戦ケルベロスの責任者で、キャッスル家殺害の黒幕の一人である。フランク・キャッスルはローリンズに捕らえられて拷問を受けた末、彼を殺害した。",
+  "related_works": [
+   "パニッシャー シーズン1"
+  ],
+  "related_characters": [
+   "def-char-punisher",
+   "def-char-william-rawlins"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-punisher",
+  "to_id": "def-char-william-rawlins",
+  "relation_type": "宿敵",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-bullseye-foggy",
+  "content": "ベンジャミン・ポインデクスター（ブルズアイ）はデアデビル：ボーン・アゲイン冒頭でバーを襲撃し、フォギー・ネルソンを射殺した。この事件がマット・マードックが自警団員としての活動を止める一因となった。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-bullseye",
+   "def-char-foggy-nelson"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-bullseye",
+  "to_id": "def-char-foggy-nelson",
+  "relation_type": "殺害した相手",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-fisk-gao",
+  "content": "ガオ夫人はウィルソン・フィスクの犯罪連合でヘロイン取引を担う協力者だったが、互いに警戒し合う関係でもあった。連合が崩れる中で両者は決別し、ガオ夫人はヤミノテ五本指の一人として活動を続けた。",
+  "related_works": [
+   "デアデビル シーズン1",
+   "ディフェンダーズ"
+  ],
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-madame-gao"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-madame-gao",
+  "relation_type": "協力から決別",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-jessica-dorothy",
+  "content": "ドロシー・ウォーカーは、家族を事故で失ったジェシカ・ジョーンズを引き取った養母。娘トリシュを子役として売り出した支配的な態度が家族内に確執を生み、ジェシカとの関係も緊張を抱え続けた。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1",
+   "ジェシカ・ジョーンズ シーズン3"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-dorothy-walker"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-dorothy-walker",
+  "relation_type": "養母娘・確執",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-misty-scarfe",
+  "content": "ミスティ・ナイトとラファエル・スカーフはNYPDの相棒刑事同士だったが、スカーフは裏でコットンマウスと内通していた。その裏切りと死は、ミスティが警察組織への信頼を揺るがす出来事となった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-misty-knight",
+   "def-char-rafael-scarfe"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-misty-knight",
+  "to_id": "def-char-rafael-scarfe",
+  "relation_type": "相棒刑事（裏切り）",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-daredevil-cherry",
+  "content": "元NYPD刑事のチェリーは、マードック＆マクダフィー法律事務所の調査員。フォギー・ネルソンが射殺された直後にマスクを外したマットの姿を目撃し、正体を知る数少ない人物としてマットを支えた。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-daredevil",
+   "def-char-cherry"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-daredevil",
+  "to_id": "def-char-cherry",
+  "relation_type": "相棒・調査員",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-billy-dinah",
+  "content": "ビリー・ルッソとダイナ・マダニは恋愛関係にあったが、ビリーの裏切りとサム・スタイン殺害により決裂した。マダニはビリーを追い続け、最終的に対決した。",
+  "related_works": [
+   "パニッシャー シーズン1",
+   "パニッシャー シーズン2"
+  ],
+  "related_characters": [
+   "def-char-billy-russo",
+   "def-char-dinah-madani"
+  ],
+  "classification": "FACT",
+  "source": "パニッシャー シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-billy-russo",
+  "to_id": "def-char-dinah-madani",
+  "relation_type": "元恋人・敵対",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-harold-joy",
+  "content": "ハロルド・ミーチャムとジョイ・ミーチャムは父娘。死を偽装していた父の生存と支配を知ったジョイは、ランド社と家族を巡って父と対立した。",
+  "related_works": [
+   "アイアン・フィスト シーズン1"
+  ],
+  "related_characters": [
+   "def-char-harold-meachum",
+   "def-char-joy-meachum"
+  ],
+  "classification": "FACT",
+  "source": "アイアン・フィスト シーズン1",
+  "confidence": 0.95,
+  "updated_at": "2026-12-19",
+  "from_id": "def-char-harold-meachum",
+  "to_id": "def-char-joy-meachum",
+  "relation_type": "父娘・対立",
+  "source_url": null
+ },
+ {
+  "id": "def-rel-connor-hector",
+  "content": "コナー・パウエルはヘクター・アヤラの事件に関わった人物である。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-connor-powell",
+   "def-char-hector-ayala"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-connor-powell",
+  "to_id": "def-char-hector-ayala",
+  "relation_type": "関わった相手"
+ },
+ {
+  "id": "def-rel-connor-fisk",
+  "content": "コナー・パウエルはウィルソン・フィスクと関わった人物である。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-connor-powell",
+   "def-char-wilson-fisk"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-connor-powell",
+  "to_id": "def-char-wilson-fisk",
+  "relation_type": "関わった相手"
+ },
+ {
+  "id": "def-rel-connor-cole",
+  "content": "コナー・パウエルはコール・ノースと関わった人物である。",
+  "related_works": [
+   "デアデビル：ボーン・アゲイン"
+  ],
+  "related_characters": [
+   "def-char-connor-powell",
+   "def-char-cole-north"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル：ボーン・アゲイン",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-connor-powell",
+  "to_id": "def-char-cole-north",
+  "relation_type": "関わった相手"
+ },
+ {
+  "id": "def-rel-fisk-bill",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-bill-fisk",
+  "relation_type": "父子（父は故人）",
+  "content": "ウィルソン・フィスクの父はビル・フィスク。少年時代のウィルソンは、母を虐待する父をハンマーで殺害した。",
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-bill-fisk"
+  ],
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "classification": "FACT",
+  "confidence": "high",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-rel-fisk-marlene",
+  "from_id": "def-char-wilson-fisk",
+  "to_id": "def-char-marlene-vistain",
+  "relation_type": "母子",
+  "content": "ウィルソン・フィスクの母はマーレーン・ヴィステイン。ウィルソンは母を守るため父を殺害し、その秘密を母と共有した。",
+  "related_characters": [
+   "def-char-wilson-fisk",
+   "def-char-marlene-vistain"
+  ],
+  "related_works": [
+   "デアデビル シーズン1"
+  ],
+  "classification": "FACT",
+  "confidence": "high",
+  "source": "デアデビル シーズン1",
+  "source_url": null,
+  "updated_at": "2026-12-20"
+ },
+ {
+  "id": "def-rel-claire-soledad",
+  "content": "クレアの母はソレダード・テンプル。",
+  "related_works": [
+   "ルーク・ケイジ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-claire-temple",
+   "def-char-soledad-temple"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン1",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-claire-temple",
+  "to_id": "def-char-soledad-temple",
+  "relation_type": "母娘"
+ },
+ {
+  "id": "def-rel-karen-kevin",
+  "content": "カレンの弟はケヴィン・ペイジ。カレンが運転する車で事故を起こし、ケヴィンは死亡した。",
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-karen-page",
+   "def-char-kevin-page"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン3",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-karen-page",
+  "to_id": "def-char-kevin-page",
+  "relation_type": "姉弟（弟は故人）"
+ },
+ {
+  "id": "def-rel-karen-paxton",
+  "content": "カレンの父はパクストン・ペイジ。",
+  "related_works": [
+   "デアデビル シーズン3"
+  ],
+  "related_characters": [
+   "def-char-karen-page",
+   "def-char-paxton-page"
+  ],
+  "classification": "FACT",
+  "source": "デアデビル シーズン3",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-karen-page",
+  "to_id": "def-char-paxton-page",
+  "relation_type": "父娘"
+ },
+ {
+  "id": "def-rel-jessica-brian",
+  "content": "ジェシカの父はブライアン・ジョーンズ。家族旅行中の交通事故で死亡した。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-brian-jones"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-brian-jones",
+  "relation_type": "父娘（父は故人）"
+ },
+ {
+  "id": "def-rel-jessica-phillip",
+  "content": "ジェシカの弟はフィリップ・ジョーンズ。交通事故で死亡した。",
+  "related_works": [
+   "ジェシカ・ジョーンズ シーズン1"
+  ],
+  "related_characters": [
+   "def-char-jessica-jones",
+   "def-char-phillip-jones"
+  ],
+  "classification": "FACT",
+  "source": "ジェシカ・ジョーンズ シーズン1",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-jessica-jones",
+  "to_id": "def-char-phillip-jones",
+  "relation_type": "姉弟（弟は故人）"
+ },
+ {
+  "id": "def-rel-luke-james",
+  "content": "ルークの父はジェームズ・ルーカス。牧師で、息子とは長く疎遠だった。",
+  "related_works": [
+   "ルーク・ケイジ シーズン2"
+  ],
+  "related_characters": [
+   "def-char-luke-cage",
+   "def-char-james-lucas"
+  ],
+  "classification": "FACT",
+  "source": "ルーク・ケイジ シーズン2",
+  "confidence": "high",
+  "updated_at": "2026-12-20",
+  "from_id": "def-char-luke-cage",
+  "to_id": "def-char-james-lucas",
+  "relation_type": "父子"
+ }
+]

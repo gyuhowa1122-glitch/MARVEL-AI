@@ -1,0 +1,1201 @@
+[
+  {
+    "id": "mcu-item-arc-reactor",
+    "content": "小型の核融合炉。もともとはハワード・スタークが大型のものをスターク・インダストリーズに設置していた技術で、トニー・スタークが拉致先の洞窟でインセン博士と共に小型化に成功した。トニーの胸に埋め込まれ、電磁石として心臓へ向かう金属片を食い止めると同時に、アイアンマンのスーツの動力源となった。初期型のパラジウム・コアはトニーを中毒に陥れたため、父の残した設計図から新たな元素を合成して置き換えた。後にトニーは手術で胸の金属片とリアクターを取り除き、スーツ側に動力源を内蔵する形へ移行した。スターク・タワーでは建物全体のクリーンエネルギー源としても使われた。",
+    "related_works": [
+      "アイアンマン",
+      "アイアンマン2",
+      "アベンジャーズ"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アーク・リアクター"
+  },
+  {
+    "id": "mcu-item-mjolnir",
+    "content": "ソーのハンマー。死にゆく星の核で鍛えられたとされ、オーディンが「資格ある者だけが持てる」という呪文をかけたため、ソー以外は基本的に持ち上げられない。雷を操り、投げても手元に戻り、回転させて空を飛ぶこともできる。ソーが慢心した際にはオーディンに取り上げられ、資格を取り戻すまでの試練となった。ヘラに握り潰されて破壊されたが、エンドゲームでは2013年のアスガルドから持ち帰ったムジョルニアをスティーブ・ロジャースが振るい、後にジェーン・フォスターが破片を再構成してマイティ・ソーとして使った。",
+    "related_works": [
+      "マイティ・ソー",
+      "アベンジャーズ",
+      "マイティ・ソー バトルロイヤル",
+      "アベンジャーズ／エンドゲーム",
+      "ソー：ラブ＆サンダー"
+    ],
+    "related_characters": [
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ムジョルニア"
+  },
+  {
+    "id": "mcu-item-stormbreaker",
+    "content": "ニダヴェリアで小人の王エイトリが鍛造したソーの斧。ムジョルニアを失い、サノスに敗れたソーが新たな武器を求めて訪れ、グルートが自らの腕を柄として提供して完成した。王の武器とされ、虹の橋ビフレストを召喚できるため、ソーはこれでワカンダの決戦へ駆けつけた。サノスの胸に突き立てるほどの威力を見せたが、とどめを刺すのが遅れて指パッチンを許した。後にゴアが永遠（エターニティ）への扉を開くために奪おうとした。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム",
+      "ソー：ラブ＆サンダー"
+    ],
+    "related_characters": [
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ストームブレーカー"
+  },
+  {
+    "id": "mcu-item-vibranium",
+    "content": "ワカンダに落下した隕石由来の希少金属。衝撃や振動のエネルギーを吸収する性質を持ち、キャプテン・アメリカの盾、ブラックパンサーのスーツ、ウィンター・ソルジャーの義腕などに使われる。ワカンダの高度技術の基盤であり、シュリの研究でエネルギーとして蓄えて放出する応用も実現した。ウルトロンは闇市場で入手したヴィブラニウムで自らの新たな体（後のヴィジョン）を作ろうとした。国外への持ち出しは厳しく管理されてきたが、ユリシーズ・クロウらが盗み出して密売していた。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+      "アベンジャーズ／エイジ・オブ・ウルトロン",
+      "ブラックパンサー"
+    ],
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-tchalla"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ヴィブラニウム"
+  },
+  {
+    "id": "mcu-item-infinity-stones",
+    "content": "宇宙誕生の際に生まれたとされる6つの石。空間（スペース、青）、心（マインド、黄）、現実（リアリティ、赤）、力（パワー、紫）、時間（タイム、緑）、魂（ソウル、橙）の各側面を司る。テッセラクト、アガモットの眼、エーテル、オーブなど容器や形を変えて各地に散らばっており、単体でも強大だが、6つ揃えれば宇宙規模の改変が可能になる。サノスは全てを集めて生命の半分を消し、その後、再び使われないよう石自体を原子レベルまで破壊した。アベンジャーズは過去の時間軸から石を借りて消えた人々を戻し、使い終わった石は元の時間へ返された。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー",
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-thanos"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "インフィニティ・ストーン"
+  },
+  {
+    "id": "mcu-item-infinity-gauntlet",
+    "content": "6つのインフィニティ・ストーンを装着し、同時にその力を振るうための手袋。サノスがニダヴェリアのエイトリに無理やり作らせたもので、ウル金属製とされる。サノスはこれで指パッチンにより全宇宙の生命の半分を消したが、力の反動でガントレットと腕は大きく損傷し、石を破壊した二度目の使用でさらに悪化した。エンドゲームではトニー・スタークがナノテクノロジーで複製のガントレットを作り、ハルクが消えた人々を戻すために、最後にトニー自身がサノスの軍勢を消すために使った。いずれも使用者に命に関わる代償を強いる。",
+    "related_works": [
+      "アベンジャーズ／エイジ・オブ・ウルトロン",
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-thanos"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エイジ・オブ・ウルトロン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "インフィニティ・ガントレット"
+  },
+  {
+    "id": "mcu-item-tesseract",
+    "content": "スペース・ストーンを内包する立方体。もともとオーディンの宝物庫にあったものが地球のノルウェーの教会に隠されており、レッドスカルが奪って兵器のエネルギー源に使った。海底からハワード・スタークが回収し、S.H.I.E.L.D.のプロジェクト・ペガサスで研究された。マー・ヴェル（ウェンディ・ローソン）が開発し、キャロル・ダンヴァースの能力の源となった光速エンジンにも関わり、一時期はグース（フラーケン）の体内に収まっていた。ロキがこれを使ってチタウリをニューヨークへ呼び込み、その後はアスガルドの宝物庫に戻されたが、ラグナロクの際にロキが持ち出し、サノスに砕かれて中のスペース・ストーンを取り出された。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+      "アベンジャーズ",
+      "キャプテン・マーベル",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-nick-fury",
+      "mcu-char-carol-danvers"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "テッセラクト"
+  },
+  {
+    "id": "mcu-item-pym-particles",
+    "content": "ハンク・ピムが発見した、原子同士の距離を操作して物体や人間を縮小・巨大化させる粒子。アントマンやワスプのスーツはこれを制御してサイズを変え、縮小しすぎると量子世界へ入ってしまう。ピムの妻ジャネットはミサイルを止めるために極限まで縮小して量子世界に取り残され、長年後に救出された。エンドゲームでは量子世界を通る「タイム泥棒」の移動手段として使われ、粒子の量の制約が作戦の大きな条件となった。",
+    "related_works": [
+      "アントマン",
+      "アントマン＆ワスプ",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-scott-lang"
+    ],
+    "classification": "FACT",
+    "source": "アントマン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ピム粒子"
+  },
+  {
+    "id": "mcu-item-eye-of-agamotto",
+    "content": "タイム・ストーンを収めた首飾り型の遺物（レリック）。カマー・タージの図書館に保管されており、ドクター・ストレンジが修行中に手にして時間操作を学んだ。リンゴの時間を巻き戻す実験から、香港での戦いの巻き戻し、闇の次元でドルマムゥと無限の交渉を繰り返す使い方まで、ストレンジの切り札となった。サノスとの戦いでは、ストレンジがトニーの命と引き換えにタイム・ストーンを渡したため、石はサノスの手に渡った。",
+    "related_works": [
+      "ドクター・ストレンジ",
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-stephen-strange"
+    ],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "アガモットの眼",
+    "aliases": [
+      "Eye of Agamotto",
+      "アイ・オブ・アガモット"
+    ]
+  },
+  {
+    "id": "mcu-item-ten-rings",
+    "content": "10個の腕輪からなる武器。シャン・チーの父シュー・ウェンウーが千年以上使い続け、長寿と強大なエネルギーを与えてきた。腕に装着して衝撃波やエネルギーの輪を放ち、組織「テン・リングス」の名の由来にもなった。起源は作中では伝説として語られるのみで、正確な出所は不明（UNKNOWN）。ウェンウーの死後、シャン・チーが受け継いだ。ウォンらの調査では、リングが何らかの信号を発していることが分かり、その宛先は不明のままである。",
+    "related_works": [
+      "シャン・チー／テン・リングスの伝説"
+    ],
+    "related_characters": [
+      "mcu-char-shang-chi"
+    ],
+    "classification": "FACT",
+    "source": "シャン・チー／テン・リングスの伝説",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "テン・リングス"
+  },
+  {
+    "id": "mcu-item-darkhold",
+    "content": "混沌魔術などを記した魔導書で、「罪の書」とも呼ばれる。著者はクトーンとされ、各宇宙に写本が存在する。アガサ・ハークネスが所有していたものをワンダ・マキシモフが手に入れ、スカーレット・ウィッチとして覚醒した後も読み続け、夢歩き（ドリームウォーク）で別宇宙の自分に憑依する方法を学んだ。読み手を堕落させる危険な書物であり、ワンダは最期にワンダゴア山ごと崩落させ、マルチバース中のダークホールドを破壊した。",
+    "related_works": [
+      "ワンダヴィジョン",
+      "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+    ],
+    "related_characters": [
+      "mcu-char-wanda-maximoff"
+    ],
+    "classification": "FACT",
+    "source": "ワンダヴィジョン",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "ダークホールド"
+  },
+  {
+    "id": "mcu-item-super-soldier-serum",
+    "content": "アースキン博士が開発した超人血清。ヴィタ線照射と組み合わせてスティーブ・ロジャースに投与され、虚弱だった彼をキャプテン・アメリカへ変えた。血清は使用者の内面を増幅するため、アースキンは善良なスティーブを選んだ。未完成品を使ったレッドスカルは顔が変形した。その後も複製の試みが繰り返され、ブルース・バナーはガンマ線と組み合わせた実験でハルクとなり、アイザイア・ブラッドリーら兵士への投与、パワー・ブローカーの配下による再現とフラッグ・スマッシャーズへの使用など、数々の悲劇と対立を生んだ。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+      "インクレディブル・ハルク",
+      "ファルコン＆ウィンター・ソルジャー"
+    ],
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-bruce-banner"
+    ],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-17",
+    "name": "超人血清"
+  },
+  {
+    "id": "mcu-item-world-heart",
+    "content": "物語の樹（世界樹）の心臓部で、「創造の種子」とも呼ばれる。ロキがマルチバースをつなぎ止めていた要であり、ドゥームがロキの胸から奪ったことがマルチバース崩壊の引き金になった。ドゥームは最後の地球同士の衝突とジェームズの生贄と合わせてこれを用い、バトルワールドを創造した。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-loki",
+      "mcu-char-victor-von-doom"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "ワールド・ハート"
+  },
+  {
+    "id": "mcu-item-incursion-cannons",
+    "content": "衝突へ向かう3つの地球を押し離すためにリードらが用意した大型のキャノン砲。ドゥームはこれを乗っ取って味方やX-MENの地球へ向け、最後に残す地球を2つに絞るために使った。スコット・ラングはその1基の内部に入って破壊し、自己犠牲死した。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-reed-richards-828",
+      "mcu-char-victor-von-doom",
+      "mcu-char-scott-lang"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "インカージョン回避用キャノン砲"
+  },
+  {
+    "id": "mcu-item-stark-solutions-pod",
+    "content": "ドゥームズデイ冒頭で崩壊する世界から逃れ、ラストでバトルワールドに墜落した小さな宇宙船。船体に「スターク・ソリューションズ」のロゴがあり、中には別宇宙版のトニー・スタークがいた。出身宇宙は不明。",
+    "related_works": [
+      "アベンジャーズ／ドゥームズデイ"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark-variant-doomsday"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／ドゥームズデイ",
+    "confidence": "high",
+    "updated_at": "2026-12-19",
+    "name": "スターク・ソリューションズの宇宙船"
+  },
+  {
+    "id": "mcu-item-cap-shield",
+    "name": "キャプテン・アメリカの盾",
+    "content": "キャプテン・アメリカの盾。ヴィブラニウム製の円盾で、投擲武器としても防御にも使える。スティーブ・ロジャースが愛用し、エンドゲーム後はサム・ウィルソンへ受け継がれた。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-sling-ring",
+    "name": "スリング・リング",
+    "content": "スリング・リング。ミスティック・アーツの魔術師がポータルを開くために使う指輪型の道具。ドクター・ストレンジらが移動や戦闘に活用する。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-cloak-levitation",
+    "name": "浮遊マント",
+    "content": "浮遊マント。意志を持つかのように動く魔術のマントで、ドクター・ストレンジを選んで付き従う。飛行や防御、敵の拘束に使われる。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-heart-shaped-herb",
+    "name": "ハート型ハーブ",
+    "content": "ハート型ハーブ。ワカンダの王がブラックパンサーの力を得るために摂取する植物。ティ・チャラやシュリがその力を継承した。",
+    "related_works": [
+      "ブラックパンサー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ブラックパンサー",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-extremis",
+    "name": "エクストリミス",
+    "content": "エクストリミス。人体を再生・強化する実験的技術で、成功すれば超人的な回復力と発熱能力を得るが、失敗すると爆発する。アイアンマン3でキリアンが兵器化した。",
+    "related_works": [
+      "アイアンマン3"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アイアンマン3",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-kamala-bangle",
+    "name": "カマラのバングル",
+    "content": "カマラのバングル。カマラ・カーンが祖母から受け継いだ腕輪で、光の力を引き出す。マーベルズではダー・ベンの狙うバングルの片方であることが判明した。",
+    "related_works": [
+      "ミズ・マーベル"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ミズ・マーベル",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-nega-bands",
+    "name": "ネガバンド",
+    "content": "ネガバンド。ダー・ベンが使う、ジャンプポイントを開く力を持つバングル。カマラのバングルと対になる品で、そろうと時空に大きな影響を与える。",
+    "related_works": [
+      "マーベルズ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "マーベルズ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-all-black",
+    "name": "オールブラック・ザ・ネクロソード",
+    "content": "オールブラック・ザ・ネクロソード。神殺しゴアが手にした剣で、使用者を蝕みながら神々を殺す力を与える。ソー：ラブ＆サンダーでゴアが振るった。",
+    "related_works": [
+      "ソー：ラブ＆サンダー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ソー：ラブ＆サンダー",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-book-of-vishanti",
+    "name": "ブック・オブ・ヴィシャンティ",
+    "content": "ブック・オブ・ヴィシャンティ。あらゆる魔術に対抗する術が記された善の魔導書。マルチバース・オブ・マッドネスでストレンジらがワンダに対抗するために探した。",
+    "related_works": [
+      "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-mjolnir-note",
+    "name": "ムジョルニアの資格",
+    "content": "ムジョルニアの資格。オーディンの呪文により「資格ある者」だけがムジョルニアを持ち上げ雷神の力を得られる。スティーブ・ロジャースやジェーン・フォスターがその資格を示した。",
+    "related_works": [
+      "マイティ・ソー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "マイティ・ソー",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "トニー・スタークが遺したサングラス型AIシステム。名前は「Even Dead, I'm The Hero」の略。スターク・インダストリーズの衛星やドローン群へのアクセス権を持ち、ピーター・パーカーに託された。クエンティン・ベックはピーターを騙して管理権限を譲渡させ、ドローンでエレメンタルズの幻影を作り出した。ロンドンでの決戦でピーターが取り戻した。その後の所在は作中で明示されておらずUNKNOWN。",
+    "id": "mcu-item-edith",
+    "name": "E.D.I.T.H.（エディス）",
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-peter-parker",
+      "mcu-char-quentin-beck"
+    ],
+    "related_works": [
+      "スパイダーマン：ファー・フロム・ホーム"
+    ],
+    "source": "スパイダーマン：ファー・フロム・ホーム",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "ハルクの暴走を止めるためにトニー・スタークとブルース・バナーが共同で用意した大型パワードスーツ。軌道上の支援システム「ヴェロニカ」からパーツを補給・交換しながら戦える。ウルトロン事件では暴走したハルクとヨハネスブルグで交戦した。インフィニティ・ウォーではハルクへの変身を拒まれたブルースが改良型を装着し、ワカンダでカル・オブシディアンと戦った。",
+    "id": "mcu-item-hulkbuster",
+    "name": "ハルクバスター",
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-bruce-banner"
+    ],
+    "related_works": [
+      "アベンジャーズ／エイジ・オブ・ウルトロン",
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "source": "アベンジャーズ／エイジ・オブ・ウルトロン",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "エンドゲームでトニー・スタークがナノテクノロジーで製作した、インフィニティ・ストーン6つを装着できる右手用ガントレット。ハルクが装着して指パッチンを行い、ブリップで消えた人々を戻した。その反動でハルクの右腕は大きく損傷した。最終決戦ではトニーがストーンを自身のスーツへ移して指パッチンを行い、サノスの軍勢を消し去る代償に命を落とした。",
+    "id": "mcu-item-nano-gauntlet",
+    "name": "ナノ・ガントレット",
+    "related_characters": [
+      "mcu-char-tony-stark",
+      "mcu-char-bruce-banner"
+    ],
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "source": "アベンジャーズ／エンドゲーム",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "classification": "FACT",
+    "confidence": "high",
+    "content": "S.H.I.E.L.D.とアベンジャーズが使う垂直離着陸可能な輸送機。ステルス機能を持ち、ヒーローたちの移動や作戦展開に繰り返し使われた。ウルトロン事件の後、ハルク化したブルースが乗ったまま姿を消し、機体は後に惑星サカールで発見された。シビル・ウォーではスティーブとバッキーがシベリアへ向かうために使用した。",
+    "id": "mcu-item-quinjet",
+    "name": "クインジェット",
+    "related_characters": [
+      "mcu-char-steve-rogers",
+      "mcu-char-bucky-barnes",
+      "mcu-char-bruce-banner"
+    ],
+    "related_works": [
+      "アベンジャーズ",
+      "アベンジャーズ／エイジ・オブ・ウルトロン",
+      "シビル・ウォー／キャプテン・アメリカ",
+      "マイティ・ソー バトルロイヤル"
+    ],
+    "source": "アベンジャーズ",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-hood-cloak",
+    "name": "ザ・フッドのフード",
+    "content": "パーカー・ロビンスがメフィストとの契約で得た魔術のフード付きクローク。着用者に怪力や姿を消す力などを与え、パーカーはこれを使ってシカゴの企業への強盗や脅迫を行った。使用を続けるうちにパーカーの身体を蝕み、支配を強めていった。最終的には、ゼルマの魔術を組み込んだアーマーを着たリリ・ウィリアムズに奪われ、パーカーは力を失った。",
+    "related_works": [
+      "アイアンハート"
+    ],
+    "related_characters": [
+      "mcu-char-parker-robbins",
+      "mcu-char-mephisto",
+      "mcu-char-riri-williams"
+    ],
+    "classification": "FACT",
+    "source": "アイアンハート",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-ebony-blade",
+    "name": "エボニー・ブレード",
+    "content": "デイン・ウィットマンの家系に伝わる黒い剣。エターナルズのポストクレジットで、セルシを救う決意をしたデインが保管箱を開けて手を伸ばすと、剣が反応するようにうごめいたが、画面外の声に制止されて触れるには至らなかった。剣の正確な起源・能力・代償は作中で説明されていない（UNKNOWN）。",
+    "related_works": [
+      "エターナルズ"
+    ],
+    "related_characters": [
+      "mcu-char-dane-whitman",
+      "mcu-char-blade-mcu"
+    ],
+    "classification": "FACT",
+    "source": "エターナルズ",
+    "confidence": "high",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "id": "mcu-item-milano",
+    "content": "ミラノ号はピーター・クイルの宇宙船で、ガーディアンズ・オブ・ギャラクシーの移動手段として使われた。エゴの惑星での戦いで大破した。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー",
+      "ガーディアンズ・オブ・ギャラクシー：リミックス"
+    ],
+    "related_characters": [
+      "mcu-char-peter-quill"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "ミラノ号",
+    "aliases": [
+      "ミラノ",
+      "Milano"
+    ]
+  },
+  {
+    "id": "mcu-item-benatar",
+    "content": "ベネター号はガーディアンズ・オブ・ギャラクシーの宇宙船で、ミラノ号の後継として使われた。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-peter-quill"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "ベネター号",
+    "aliases": [
+      "ベネター",
+      "Benatar"
+    ]
+  },
+  {
+    "id": "mcu-item-helicarrier",
+    "content": "ヘリキャリアはS.H.I.E.L.D.の空母で、空を飛ぶ巨大な移動基地である。アベンジャーズ結成時に使われ、後にインサイト計画のヘリキャリアがヒドラに悪用されようとした。",
+    "related_works": [
+      "アベンジャーズ",
+      "キャプテン・アメリカ／ウィンター・ソルジャー"
+    ],
+    "related_characters": [
+      "mcu-char-nick-fury"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "ヘリキャリア",
+    "aliases": [
+      "Helicarrier"
+    ]
+  },
+  {
+    "id": "mcu-item-chitauri",
+    "content": "チタウリはサノス配下の種族で、ロキの率いる軍勢としてニューヨークを侵攻した。アベンジャーズに敗れ、母艦の破壊で全滅した。",
+    "related_works": [
+      "アベンジャーズ"
+    ],
+    "related_characters": [
+      "mcu-char-loki",
+      "mcu-char-thanos"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "チタウリ",
+    "aliases": [
+      "Chitauri"
+    ]
+  },
+  {
+    "id": "mcu-item-outriders",
+    "content": "アウトライダーズはサノス配下の獣のような軍勢で、ワカンダの戦いとエンドゲームの最終決戦でアベンジャーズと戦った。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-thanos"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "アウトライダーズ",
+    "aliases": [
+      "Outriders"
+    ]
+  },
+  {
+    "id": "mcu-item-sanctuary",
+    "content": "サンクチュアリはサノスの旗艦である。ガモーラやネビュラが育った場所でもある。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー",
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-thanos",
+      "mcu-char-gamora"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "サンクチュアリ",
+    "aliases": [
+      "Sanctuary"
+    ]
+  },
+  {
+    "id": "mcu-item-eclector",
+    "content": "エクレクターはヨンドゥ率いるラヴェジャーズの母艦である。テイザーフェイスの反乱の舞台となった。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー：リミックス"
+    ],
+    "related_characters": [
+      "mcu-char-yondu-udonta"
+    ],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "エクレクター",
+    "aliases": [
+      "Eclector"
+    ]
+  },
+  {
+    "id": "mcu-item-statesman",
+    "content": "ステイツマンはアスガルドの民を乗せた宇宙船で、ラグナロクで滅びたアスガルドから脱出する際に使われた。サノスの襲撃を受けた。",
+    "related_works": [
+      "マイティ・ソー バトルロイヤル",
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー バトルロイヤル",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "ステイツマン",
+    "aliases": [
+      "Statesman"
+    ]
+  },
+  {
+    "id": "mcu-item-bifrost",
+    "content": "ビフロストはアスガルドと九界をつなぐ虹の橋で、ヘイムダルが管理する。ホーフンドの剣で開閉され、ラグナロクでアスガルドとともに滅びた。ソーはストームブレーカーで単独でビフロストを呼び出せる。",
+    "related_works": [
+      "マイティ・ソー",
+      "マイティ・ソー バトルロイヤル",
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-thor"
+    ],
+    "classification": "FACT",
+    "source": "マイティ・ソー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "ビフロスト",
+    "aliases": [
+      "Bifrost",
+      "虹の橋"
+    ]
+  },
+  {
+    "id": "mcu-item-mark3",
+    "content": "マーク3はトニー・スタークが完成させた金と赤のアイアンマン・スーツ。マーク2の結氷問題を金チタン合金で解決し、オバディア・ステインの巨大スーツと戦った。アイアンマンの象徴的な配色はこのスーツから。",
+    "related_works": [
+      "アイアンマン"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アイアンマン",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "アイアンマン・スーツ マーク3",
+    "aliases": [
+      "マーク3",
+      "Mark III"
+    ]
+  },
+  {
+    "id": "mcu-item-mark85",
+    "content": "マーク85はエンドゲームでトニーが着たナノテクノロジーのスーツ。インフィニティ・ストーンを奪って指パッチンを行い、サノス軍を消滅させたが、トニー自身も命を落とした。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "アイアンマン・スーツ マーク85",
+    "aliases": [
+      "マーク85",
+      "Mark LXXXV"
+    ]
+  },
+  {
+    "id": "mcu-item-redwing",
+    "content": "レッドウィングはサム・ウィルソンのドローン。偵察や攻撃支援を行い、シビル・ウォーやファルコン＆ウィンター・ソルジャーで活躍した。",
+    "related_works": [
+      "シビル・ウォー／キャプテン・アメリカ",
+      "ファルコン＆ウィンター・ソルジャー"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "シビル・ウォー／キャプテン・アメリカ",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "レッドウィング",
+    "aliases": [
+      "Redwing"
+    ]
+  },
+  {
+    "id": "mcu-item-iron-spider",
+    "content": "アイアン・スパイダーはトニー・スタークがピーター・パーカーに贈ったナノテクノロジーのスーツ。背中から4本の機械アーム（ウォルドー）が展開し、宇宙空間でも活動できる。インフィニティ・ウォーとエンドゲーム、ノー・ウェイ・ホームで使われた。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー",
+      "アベンジャーズ／エンドゲーム",
+      "スパイダーマン：ノー・ウェイ・ホーム"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-20",
+    "name": "アイアン・スパイダー",
+    "aliases": [
+      "Iron Spider"
+    ]
+  },
+  {
+    "id": "mcu-item-mirror-dimension",
+    "name": "ミラー・ディメンション",
+    "content": "ミラー・ディメンション（鏡像次元）は、現実世界の裏側にある次元。カマー・タージの魔術師はここに敵を閉じ込めたり、現実を傷つけずに戦ったりできる。内部では空間や建物の形を折り曲げるような操作が可能で、アンシェント・ワンはこの力を用いていた。ドクター・ストレンジはケイシリアス一派との戦いでミラー・ディメンションに閉じ込められたことがある。",
+    "related_works": [
+      "ドクター・ストレンジ",
+      "スパイダーマン：ノー・ウェイ・ホーム"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-dark-dimension",
+    "name": "ダーク・ディメンション",
+    "content": "ダーク・ディメンションは、ドルマムゥが支配する、時間の概念がないとされる異次元。ケイシリアス一派はその力と永遠の命を求めてドルマムゥと取引した。ドクター・ストレンジはタイム・ストーンで時間のループを作り、ドルマムゥに取引を持ちかけて地球への侵攻を止めさせた。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-astral-dimension",
+    "name": "アストラル次元",
+    "content": "アストラル次元は、肉体から離れたアストラル体（魂のような存在）が活動できる次元。魔術師はアストラル体を肉体から分離して移動や戦闘ができる。スティーヴン・ストレンジは修行中にアンシェント・ワンにアストラル体を押し出され、この次元の存在を知った。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-mark-50",
+    "name": "アイアンマン・スーツ マーク50",
+    "content": "アイアンマン・スーツ マーク50は、トニー・スタークが『アベンジャーズ／インフィニティ・ウォー』で使用したナノテクノロジー製スーツ。胸のアーク・リアクターに収納されたナノ粒子が全身を覆い、盾やブレードなど状況に応じた武器を形成できる。タイタンでのサノスとの戦いで大きな損傷を受けた。",
+    "related_works": [
+      "アベンジャーズ／インフィニティ・ウォー"
+    ],
+    "related_characters": [
+      "mcu-char-tony-stark"
+    ],
+    "classification": "FACT",
+    "source": "アベンジャーズ／インフィニティ・ウォー",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-quantum-realm",
+    "name": "量子領域",
+    "content": "量子領域は、原子より小さいスケールまで縮小した先にある、通常の時間や空間の概念が通用しにくい領域。ジャネット・ヴァン・ダインは長年ここに閉じ込められ、スコット・ラングはタイム泥棒作戦でここを経由して時間を移動した。征服者カーン（追放された変異体）はこの領域に王国を築いていた。",
+    "related_works": [
+      "アントマン＆ワスプ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アントマン＆ワスプ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-multiverse",
+    "name": "マルチバース",
+    "content": "マルチバースは、無数の平行宇宙・時間軸の集合。ロキが在り続ける者を失った後に分岐が解放され、ドクター・ストレンジの呪文の暴走やアメリカ・チャベスの能力によって別宇宙への移動が描かれた。宇宙同士が衝突するインカージョンが大きな脅威とされる。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-incursion",
+    "name": "インカージョン",
+    "content": "インカージョンは、二つの宇宙が衝突して互いを消滅させる現象。別宇宙への干渉が引き金になるとされ、ドクター・ストレンジはアース838で、自分の変異体が引き起こしたインカージョンで滅んだ宇宙の話を聞いた。",
+    "related_works": [
+      "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-sacred-timeline",
+    "name": "神聖時間軸",
+    "content": "神聖時間軸は、在り続ける者がカーンの変異体同士のマルチバース大戦を防ぐため、一本に束ねて管理していた時間軸。TVAはそこから外れた分岐を剪定してきた。シルヴィが在り続ける者を殺したことで分岐が解放され、最終的にロキが無数の分岐を束ねて支える存在となった。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-avengers-initiative",
+    "name": "アベンジャーズ・イニシアティブ",
+    "content": "アベンジャーズ・イニシアティブは、ニック・フューリーが提唱した、突出した能力を持つ者たちを集めて地球を守る計画。トニー・スタークへの勧誘から始まり、ロキの侵攻をきっかけにアベンジャーズが結成された。",
+    "related_works": [
+      "アイアンマン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アイアンマン",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-westview",
+    "name": "ウェストビュー",
+    "content": "ウェストビューは、ニュージャージー州の町。ワンダ・マキシモフが悲しみから現実改変の力で町全体をシットコム風の世界（ヘックス）に変え、住民を操ってヴィジョンや双子との生活を作り出した。アガサ・ハークネスとの対決の末、ワンダはヘックスを解いて町を解放した。",
+    "related_works": [
+      "ワンダヴィジョン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ワンダヴィジョン",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-new-asgard",
+    "name": "ニュー・アスガルド",
+    "content": "ニュー・アスガルドは、ラグナロクとサノスの襲撃を生き延びたアスガルドの民が、ノルウェーの地に築いた新たな故郷。ヴァルキリーが王を務め、ソーはここで隠遁していた時期がある。ゴアの襲撃で子どもたちがさらわれた場所でもある。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-baxter-building",
+    "name": "バクスター・ビル（アース828）",
+    "content": "バクスター・ビルは、アース828におけるファンタスティック4の本拠地。リード・リチャーズらの研究施設と住居を兼ね、未来財団（フューチャー・ファウンデーション）の拠点でもある。",
+    "related_works": [
+      "ファンタスティック4：ファースト・ステップ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ファンタスティック4：ファースト・ステップ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-hala",
+    "name": "ハラ",
+    "content": "ハラは、クリー帝国の首都惑星。キャロル・ダンヴァースは記憶を失った時期にクリーの戦士ヴァースとしてここで暮らしていた。最高知能シュプリーム・インテリジェンスがクリーを統治していた。",
+    "related_works": [
+      "キャプテン・マーベル"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "キャプテン・マーベル",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-contraxia",
+    "name": "コンタークシア",
+    "content": "コンタークシアは、ラヴェジャーズが集う歓楽の惑星。ヨンドゥらが滞在し、スタカー・オゴルドら旧ラヴェジャーズの面々とも関わる場所として描かれた。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー：リミックス"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー：リミックス",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-earth-838",
+    "name": "アース838",
+    "content": "アース838は、ドクター・ストレンジとアメリカ・チャベスが訪れた平行宇宙。イルミナティが存在し、プロフェッサーXやミスター・ファンタスティックらが所属していた。スカーレット・ウィッチがドリームウォークでこの宇宙のワンダの体を乗っ取って襲撃した。",
+    "related_works": [
+      "ドクター・ストレンジ／マルチバース・オブ・マッドネス"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ／マルチバース・オブ・マッドネス",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-earth-828",
+    "name": "アース828",
+    "content": "アース828は、ファンタスティック4が活躍する平行宇宙。リード・リチャーズらが未来財団を通じて世界を導き、ギャラクタスの脅威に直面した。ドゥームズデイではこの宇宙の地球が物語の中心の一つとなった。",
+    "related_works": [
+      "ファンタスティック4：ファースト・ステップ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ファンタスティック4：ファースト・ステップ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-ssr",
+    "name": "SSR（戦略科学予備軍）",
+    "content": "SSR（戦略科学予備軍）は、第二次世界大戦期にスティーブ・ロジャースの超人兵士計画を進めた組織。ハワード・スタークやペギー・カーターが関わり、戦後はS.H.I.E.L.D.の前身の一つとなった。",
+    "related_works": [
+      "キャプテン・アメリカ／ザ・ファースト・アベンジャー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "キャプテン・アメリカ／ザ・ファースト・アベンジャー",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-future-foundation",
+    "name": "フューチャー・ファウンデーション（アース828）",
+    "content": "フューチャー・ファウンデーション（未来財団）は、アース828でリード・リチャーズらが設立した、科学と平和のための組織。バクスター・ビルを拠点に、世界各国と協力して問題解決に当たっている。",
+    "related_works": [
+      "ファンタスティック4：ファースト・ステップ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ファンタスティック4：ファースト・ステップ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-flerken",
+    "name": "フラーケン",
+    "content": "フラーケンは、猫に似た姿の宇宙生物。口の中にポケット次元を持ち、物を飲み込んで収納できるほか、触手で攻撃もできる。キャロル・ダンヴァースの相棒グースが代表例で、テッセラクトを飲み込んだこともある。",
+    "related_works": [
+      "キャプテン・マーベル"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "キャプテン・マーベル",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-clandestine",
+    "name": "クランデスティーン",
+    "content": "クランデスティーンは、ヌール次元から来た存在たち。カマラ・カーンの曾祖母アイシャもその一人で、彼らはバングルの力で故郷へ帰ろうとカマラを狙った。地球ではジンと呼ばれたこともある。",
+    "related_works": [
+      "ミズ・マーベル"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ミズ・マーベル",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-loki-scepter",
+    "name": "ロキの杖（セプター）",
+    "content": "ロキの杖（セプター）は、サノスからロキに与えられた杖で、先端にはマインド・ストーンが埋め込まれていた。触れた相手を洗脳でき、クリント・バートンやエリック・セルヴィグが操られた。後にストラッカー男爵の手に渡り、ワンダとピエトロの能力覚醒の実験に使われた。",
+    "related_works": [
+      "アベンジャーズ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アベンジャーズ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-void",
+    "name": "虚無（ヴォイド）",
+    "content": "虚無（ヴォイド）は、剪定された存在や物が送られる、時間の終わりにある場所。アライオスという雲状の存在がすべてを飲み込んでいた。ロキとシルヴィはここで在り続ける者の城へたどり着いた。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-tempad",
+    "name": "テンパッド",
+    "content": "テンパッドは、TVA職員が使う携帯端末。時間扉を開いて時間軸を移動したり、変異体や分岐の情報を確認したりできる。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-temporal-loom",
+    "name": "時間織機（テンポラル・ルーム）",
+    "content": "時間織機（テンポラル・ルーム）は、神聖時間軸を織り上げて維持していたTVAの装置。分岐が増えすぎて過負荷となり、ロキが破壊して自ら分岐を束ねる存在となった。",
+    "related_works": [
+      "ロキ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ロキ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-anchor-being",
+    "name": "アンカー・ビーイング",
+    "content": "アンカー・ビーイングは、その宇宙の存続に不可欠とされる存在。デッドプール＆ウルヴァリンでは、ローガンの死によってウェイドの宇宙が衰退し始めたとTVAのパラドックスが説明した。ウェイドは代わりになるウルヴァリンを探した。",
+    "related_works": [
+      "デッドプール＆ウルヴァリン"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "デッドプール＆ウルヴァリン",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-kamar-taj",
+    "name": "カマー・タージ",
+    "content": "カマー・タージは、ヒマラヤにある魔術師たちの修行地。アンシェント・ワンが拠点とし、スティーヴン・ストレンジもここで魔術を学んだ。世界各地のサンクトゥムへつながる扉がある。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-sanctum",
+    "name": "サンクトゥム",
+    "content": "サンクトゥムは、ニューヨーク、ロンドン、香港に置かれた魔術師たちの拠点。地球を異次元の脅威から守る結界の要で、ニューヨーク・サンクトゥムはストレンジが守護者を務めた。",
+    "related_works": [
+      "ドクター・ストレンジ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ドクター・ストレンジ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-celestial-island",
+    "name": "セレスティアル島",
+    "content": "セレスティアル島は、インド洋に現れたセレスティアル、ティアマットの遺骸が島のようになった場所。エターナルズがティアマットの出現を止めたことで生まれ、後に各国の関心を集めた。",
+    "related_works": [
+      "エターナルズ"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "エターナルズ",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-kandahar",
+    "name": "カンダハール",
+    "content": "カンダハールは、アフガニスタンの都市。フランク・キャッスルら海兵隊の作戦や、武器密売に関わる事件の舞台として語られる。フランクの過去のトラウマと深く関わる場所。",
+    "related_works": [
+      "パニッシャー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "パニッシャー",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-midtown-high",
+    "name": "ミッドタウン高校",
+    "content": "ミッドタウン高校（ミッドタウン科学技術高校）は、ピーター・パーカーが通う高校。ネッドやMJも在籍し、ピーターはスパイダーマンとしての活動と学生生活を両立させようとしていた。",
+    "related_works": [
+      "スパイダーマン：ホームカミング"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "スパイダーマン：ホームカミング",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-commodore",
+    "name": "コモドール",
+    "content": "コモドールは、グランドマスターが所有していた宇宙船。ソーたちがサカールから脱出する際に奪って使用した。",
+    "related_works": [
+      "マイティ・ソー バトルロイヤル"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "マイティ・ソー バトルロイヤル",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-dark-aster",
+    "name": "ダーク・アスター",
+    "content": "ダーク・アスターは、ロナン・ジ・アキューザーの旗艦。パワー・ストーンを手に入れたロナンがザンダーを滅ぼすために向かったが、ガーディアンズとの戦いで墜落した。",
+    "related_works": [
+      "ガーディアンズ・オブ・ギャラクシー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "ガーディアンズ・オブ・ギャラクシー",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-sanctuary-ii",
+    "name": "サンクチュアリII",
+    "content": "サンクチュアリIIは、サノスの旗艦。エンドゲームでは2014年から来たサノスがこの船でアベンジャーズ本部を攻撃した。",
+    "related_works": [
+      "アベンジャーズ／エンドゲーム"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "アベンジャーズ／エンドゲーム",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-casket",
+    "name": "冬の小箱（カスケット・オブ・エンシェント・ウィンターズ）",
+    "content": "冬の小箱は、フロスト・ジャイアントの王ラウフェイが持っていた、吹雪を起こす古代の武器。オーディンが戦争で奪ってアスガルドの武器庫に保管し、ロキがこれでヘイムダルを凍らせた。",
+    "related_works": [
+      "マイティ・ソー"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "マイティ・ソー",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "id": "mcu-item-web-shooter",
+    "name": "ウェブ・シューター",
+    "content": "ウェブ・シューターは、ピーター・パーカーが自作した、人工のクモ糸（ウェブ）を発射する装置。手首に装着し、ウェブ・カートリッジを交換して使う。壁への移動や敵の拘束に使われる。",
+    "related_works": [
+      "スパイダーマン：ホームカミング"
+    ],
+    "related_characters": [],
+    "classification": "FACT",
+    "source": "スパイダーマン：ホームカミング",
+    "confidence": "high",
+    "updated_at": "2026-12-20"
+  }
+]
